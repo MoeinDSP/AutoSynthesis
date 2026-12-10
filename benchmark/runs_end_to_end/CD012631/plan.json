@@ -1,0 +1,38 @@
+{
+  "research_question": "Among adults aged 18 years or older admitted to an intensive care unit\u2014including patients after cardiac arrest, with acute respiratory failure or ARDS, with septic shock, or receiving mechanical ventilation\u2014what is the effect of assignment to a higher (liberal) fraction of inspired oxygen or arterial oxygenation target versus a lower (conservative or low-normal) target on all-cause mortality at the longest follow-up reported?",
+  "treatment_label": "Higher (liberal) inspired-oxygen fraction or arterial oxygenation target",
+  "control_label": "Lower (conservative or low-normal) inspired-oxygen fraction or arterial oxygenation target",
+  "outcome_description": "All-cause mortality, defined as the number of participants who died from any cause out of the number randomised to each oxygen-target arm, using the longest follow-up with a death count reported by each trial (such as 90 days, 180 days, or hospital discharge; use 28- or 30-day mortality if it is the longest available). Prefer a later all-cause mortality count over ICU mortality. Assign arms according to the oxygen or oxygenation target described rather than column position or the label 'intervention.' Use all randomised participants as denominators for intention-to-treat analyses, even if mortality is reported for fewer participants. In factorial trials, aggregate all participants assigned to the higher oxygen target and all assigned to the lower target across levels of the other randomised factor.",
+  "positive_direction": "A risk ratio greater than 1 means more all-cause deaths in the higher/liberal oxygen-target group than in the lower/conservative group and therefore indicates harm from the higher oxygen target; a risk ratio below 1 favors the higher oxygen target.",
+  "higher_score_is_worse": true,
+  "search_queries": [
+    "intensive care liberal conservative oxygen target randomized trial mortality",
+    "critical illness higher lower oxygenation target controlled trial death",
+    "mechanical ventilation cardiac arrest ARDS septic shock oxygen target randomised mortality"
+  ],
+  "inclusion_criteria": [
+    "Original randomised controlled trials comparing assignment to a higher/liberal oxygen or arterial oxygenation target with a lower/conservative or low-normal target in adults aged 18 years or older admitted to an intensive care unit.",
+    "Trials involving broadly relevant critically ill adult populations, including patients after cardiac arrest, with acute respiratory failure or ARDS, with septic shock, or receiving mechanical ventilation.",
+    "Trials reporting, or providing enough information to derive, all-cause mortality event counts and randomised totals for the two oxygen-target groups at any follow-up; extract the longest available follow-up according to the prespecified hierarchy."
+  ],
+  "exclusion_criteria": [
+    "Not an original empirical randomised study, including systematic reviews, meta-analyses, editorials, opinion pieces, theoretical papers, protocols without results, and non-randomised studies.",
+    "No randomised comparison between a genuinely higher/liberal and lower/conservative oxygen or oxygenation target; this includes hyperbaric oxygen trials, high-flow nasal oxygen trials, and comparisons of oxygen-delivery devices used at the same oxygen target.",
+    "No quantitative all-cause mortality data capable of producing an effect size, such as deaths and randomised totals, proportions with denominators, or a convertible risk ratio or odds ratio; reports limited to serious adverse events, ventilator-free days, organ dysfunction, neurological outcomes, length of stay, or ICU mortality when a later all-cause mortality count exists are insufficient for the target analysis.",
+    "Completely unrelated to the research topic or conducted exclusively in neonates, children, or participants younger than 18 years without separable adult ICU data."
+  ],
+  "moderators_to_extract": [
+    "Clinical population or admission syndrome (post-cardiac arrest, ARDS/acute respiratory failure, septic shock, general mechanically ventilated ICU, or mixed ICU)",
+    "Magnitude and definition of separation between oxygen targets (FiO2, SpO2, PaO2, or combined protocol)",
+    "Achieved oxygenation exposure or between-group separation, where reported",
+    "Mortality follow-up time and setting (28/30 day, 90 day, 180 day, hospital discharge, or other longest follow-up)",
+    "Ventilation status at randomisation and proportion invasively mechanically ventilated",
+    "Trial design characteristics, including factorial versus parallel design, multicentre status, and risk of bias"
+  ],
+  "search_start_year": 1950,
+  "effect_size_note": "Pool trial-level risk ratios using a random-effects model. Calculate deaths/number randomised in the higher-target arm relative to deaths/number randomised in the lower-target arm, so RR > 1 denotes more deaths with higher oxygen. Use the longest reported all-cause mortality follow-up for each trial and do not pool intermediate time points separately. For factorial trials, sum deaths and randomised totals across all cells assigned to the same oxygen target before calculating the RR. Maintain intention-to-treat denominators using all participants randomised. Assess statistical heterogeneity (tau-squared and I-squared), conduct sensitivity analyses for risk of bias and alternative random-effects estimators where feasible, inspect small-study effects when enough studies are available, and report study selection and exclusions in a PRISMA 2020 flow diagram.",
+  "target_effect_measure": "RR",
+  "methodology_effect_measure_hint": null,
+  "split_by_timepoint": false,
+  "single_outcome_target": "all-cause mortality"
+}

@@ -1,0 +1,38 @@
+{
+  "research_question": "Among adults with type 2 diabetes in randomised placebo-controlled trials that enrolled participants with chronic kidney disease, including chronic-kidney-disease trials and cardiovascular outcome trials containing participants with chronic kidney disease across all stages (including preserved kidney function in the overall trial population), what is the effect of SGLT2 inhibitors on kidney failure at the longest reported follow-up?",
+  "treatment_label": "SGLT2 inhibitor (e.g., canagliflozin, dapagliflozin, empagliflozin, ertugliflozin, bexagliflozin, or another drug in the class), with multiple eligible dose arms combined",
+  "control_label": "Placebo",
+  "outcome_description": "Kidney failure, defined as eGFR below 15 mL/min/1.73 m2, initiation of dialysis, or kidney transplantation/end-stage kidney disease. Extract the number of participants with kidney failure and the number randomised in each arm at the longest reported follow-up from the main text, results tables, figures of secondary or exploratory outcomes, or supplementary PDF tables. Use the separately reported kidney-failure component rather than a composite; exclude a trial from this analysis if only a composite kidney outcome is available. Use the whole randomised population when both whole-population and CKD-subgroup results are reported, and combine multiple SGLT2-inhibitor dose arms for comparison with placebo. Do not pool all-cause death, cardiovascular death, myocardial infarction, stroke, heart failure, doubling of serum creatinine, composite kidney outcomes, or adverse events.",
+  "positive_direction": "For standardized effects, a positive value means fewer kidney-failure events with the SGLT2 inhibitor and therefore favors the SGLT2 inhibitor; for the requested risk ratio, RR below 1 indicates benefit and RR above 1 indicates harm.",
+  "higher_score_is_worse": true,
+  "search_queries": [
+    "SGLT2 inhibitor placebo randomized trial type 2 diabetes kidney failure",
+    "canagliflozin dapagliflozin empagliflozin ertugliflozin renal outcome controlled trial",
+    "sodium glucose cotransporter 2 inhibitor chronic kidney disease placebo kidney failure trial"
+  ],
+  "inclusion_criteria": [
+    "Randomised, placebo-controlled trials, including individually randomised or cluster-randomised trials, comparing an SGLT2 inhibitor with placebo; cross-over trials are eligible only if usable randomised-arm kidney-failure data are available for an appropriate period.",
+    "Adults with type 2 diabetes in chronic-kidney-disease trials across any stage of kidney disease, or cardiovascular outcome trials whose population included participants with chronic kidney disease, including trials with preserved kidney function in the overall population.",
+    "Reports a separately extractable quantitative kidney-failure outcome, as defined by eGFR below 15 mL/min/1.73 m2, dialysis, kidney transplantation, or end-stage kidney disease, with events and randomised denominators by arm sufficient to calculate a risk ratio."
+  ],
+  "exclusion_criteria": [
+    "Not an original empirical study: systematic reviews, meta-analyses, editorials, opinion pieces, theoretical papers, protocols without results, and other non-empirical publications are excluded.",
+    "No comparison between an eligible SGLT2-inhibitor treatment arm and a placebo control condition, including active-comparator trials and trials of other drug classes.",
+    "No quantitative outcome data that can produce an effect size; arm-level means and SDs, t/F-values, proportions/events and denominators, or odds ratios are required. Specifically for this analysis, exclude trials that report only a composite kidney outcome without a separately reported kidney-failure component or otherwise lack kidney-failure event counts and randomised denominators.",
+    "Completely unrelated to SGLT2 inhibitors, type 2 diabetes, chronic kidney disease/kidney outcomes, or the specified kidney-failure endpoint."
+  ],
+  "moderators_to_extract": [
+    "Specific SGLT2 inhibitor",
+    "Trial population type (CKD-focused trial versus cardiovascular outcome trial)",
+    "Baseline kidney function and CKD stage distribution",
+    "Duration of longest reported follow-up",
+    "Dose and number of SGLT2-inhibitor arms combined",
+    "Kidney-failure definition used by the trial"
+  ],
+  "search_start_year": 2008,
+  "effect_size_note": "Pool arm-level kidney-failure risks as risk ratios using a random-effects model, based on the number with kidney failure and the number randomised in each arm (intention-to-treat denominator where available). RR < 1 favors the SGLT2 inhibitor. For trials with several eligible SGLT2-inhibitor doses, sum events and randomised denominators across active arms to create one treatment group and avoid double-counting placebo. Use the whole randomised population rather than a CKD subgroup when both are reported, and use the longest follow-up. Keep an explicit exclusion log for trials omitted because only a composite kidney outcome is reported. Conduct study selection and data extraction with duplicate independent review, document the PRISMA 2020 flow, assess risk of bias with RoB 2, quantify heterogeneity (tau-squared and I-squared), report a 95% confidence interval and prediction interval where estimable, examine influence/sensitivity to individual trials and risk of bias, and assess small-study effects only when enough studies are available.",
+  "target_effect_measure": "RR",
+  "methodology_effect_measure_hint": null,
+  "split_by_timepoint": false,
+  "single_outcome_target": "kidney failure"
+}

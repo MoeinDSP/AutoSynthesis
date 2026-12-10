@@ -1,0 +1,38 @@
+{
+  "research_question": "In adults with active systemic lupus erythematosus, does belimumab at the standard approved dose (10 mg/kg intravenous or 200 mg subcutaneous) versus placebo increase the probability of achieving at least a 4-point reduction from baseline in SELENA-SLEDAI score at 52 weeks?",
+  "treatment_label": "Belimumab at the approved regimen (10 mg/kg intravenous or 200 mg subcutaneous) plus background standard therapy",
+  "control_label": "Placebo plus background standard therapy",
+  "outcome_description": "Dichotomous achievement of a reduction of at least 4 points from baseline in SELENA-SLEDAI score at 52 weeks, extracting the number achieving the reduction and total participants per randomized arm. In multi-dose trials, include only the belimumab 10 mg/kg intravenous arm versus placebo; include the 200 mg subcutaneous arm when that is the trial regimen. Do not substitute SLE Responder Index or any other efficacy, safety, continuous-score, or timepoint outcome.",
+  "positive_direction": "A positive treatment effect (risk ratio greater than 1) means that approved-dose belimumab increases the probability of achieving a \u22654-point SELENA-SLEDAI reduction at 52 weeks compared with placebo.",
+  "higher_score_is_worse": false,
+  "search_queries": [
+    "belimumab systemic lupus erythematosus placebo randomized trial SELENA-SLEDAI 52 weeks",
+    "belimumab 10 mg/kg controlled trial SELENA-SLEDAI four point reduction",
+    "belimumab 200 mg subcutaneous placebo trial SELENA-SLEDAI response"
+  ],
+  "inclusion_criteria": [
+    "Randomized controlled trials in adults with active systemic lupus erythematosus comparing belimumab with placebo; eligible randomized designs may be individually randomized, cluster-randomized, or cross-over, although only parallel-arm 52-week data are expected.",
+    "Trials evaluating an approved belimumab regimen: 10 mg/kg intravenous or the equivalent approved 200 mg subcutaneous regimen, generally on a common background of standard SLE therapy; for multi-dose trials, only the 10 mg/kg intravenous arm and placebo arm are eligible.",
+    "Studies reporting, or providing data from which to obtain, the number of participants achieving a \u22654-point reduction from baseline in SELENA-SLEDAI at 52 weeks and the total number analyzed or randomized in each eligible arm."
+  ],
+  "exclusion_criteria": [
+    "Not an original completed empirical randomized trial, including systematic reviews, meta-analyses, editorials, opinion pieces, theoretical papers, trial protocols, and other non-results publications; non-randomized studies are also excluded.",
+    "No comparison between an eligible approved-dose belimumab treatment arm and a placebo control condition.",
+    "No quantitative 52-week dichotomous outcome data capable of producing an effect size\u2014specifically, no event count and denominator per arm (or equivalent proportions recoverable as counts); reports limited to continuous change scores, means and SDs, or other non-target outcomes are excluded.",
+    "Completely unrelated to active adult systemic lupus erythematosus, belimumab, or the prespecified \u22654-point SELENA-SLEDAI reduction outcome; also exclude reports that provide only SRI, BILAG, physician global assessment, quality of life, glucocorticoid reduction, adverse events, infections, withdrawals, or mortality without the target outcome."
+  ],
+  "moderators_to_extract": [
+    "Belimumab route and regimen (10 mg/kg intravenous vs 200 mg subcutaneous)",
+    "Background standard SLE therapy and permitted concomitant medications",
+    "Baseline SELENA-SLEDAI score or baseline disease-activity category",
+    "Trial-level geographic region and racial/ethnic composition",
+    "Risk-of-bias domains, especially allocation concealment, missing outcome data, and selective reporting",
+    "Analysis population and handling of missing 52-week data (e.g., intention-to-treat/nonresponder imputation vs observed cases)"
+  ],
+  "search_start_year": 2000,
+  "effect_size_note": "Pool the 52-week dichotomous event counts using risk ratios (RRs), with RR > 1 favoring belimumab. Use only the approved-dose arm and the shared placebo arm from each trial; do not combine nonapproved belimumab doses. Prefer the randomized/intention-to-treat denominator and the trial's prespecified missing-data rule when available. Use one effect estimate per independent comparison and assess heterogeneity, influence, publication bias when sufficiently many studies, and certainty of evidence in accordance with PRISMA 2020 reporting and standard risk-of-bias/GRADE methods.",
+  "target_effect_measure": "RR",
+  "methodology_effect_measure_hint": null,
+  "split_by_timepoint": false,
+  "single_outcome_target": "\u22654-point reduction in SELENA-SLEDAI at 52 weeks"
+}

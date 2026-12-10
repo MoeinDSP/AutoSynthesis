@@ -1,0 +1,67 @@
+[
+  {
+    "outcome_group_key": "incident eczema::measure=RR",
+    "outcome_family": "incident eczema",
+    "comparison_family": null,
+    "follow_up_timepoint": "12 months",
+    "label": "incident eczema",
+    "k": 3,
+    "n_total": 1484,
+    "study_ids": [
+      "study_1",
+      "study_3",
+      "study_5"
+    ],
+    "insufficient_data": false,
+    "single_effect_g": null,
+    "result": {
+      "pooled_g": 0.9522761638030705,
+      "pooled_effect": 0.9522761638030705,
+      "pooled_se": 0.08825057727258902,
+      "ci_lower": 0.8010209709470507,
+      "ci_upper": 1.1320925731511662,
+      "z_value": -0.5541062703611555,
+      "p_value": 0.5795061191034958,
+      "tau_squared": 0.0,
+      "tau": 0.0004,
+      "i_squared": 0.0,
+      "h_squared": 1.0,
+      "q_statistic": 1.471,
+      "q_df": 2,
+      "q_p_value": 0.4792,
+      "k": 3,
+      "n_total": 1484,
+      "method": "REML",
+      "effect_measure": "RR",
+      "computation_scale": "RR",
+      "effect_measure_source": "explicit_user_request",
+      "effect_measure_conflict": null,
+      "favors_treatment": null
+    },
+    "effect_measure": "RR",
+    "computation_scale": "RR",
+    "effect_measure_source": "explicit_user_request",
+    "effect_measure_conflict": null,
+    "split_reason": "rows in this outcome group report incompatible effect measures (RD, RR); auto-split and pooled separately rather than mixed on a common fallback scale"
+  },
+  {
+    "outcome_group_key": "incident eczema::measure=RD",
+    "outcome_family": "incident eczema",
+    "comparison_family": null,
+    "follow_up_timepoint": "12 months",
+    "label": "incident eczema",
+    "k": 1,
+    "n_total": 1171,
+    "study_ids": [
+      "study_4"
+    ],
+    "insufficient_data": true,
+    "single_effect_g": 0.197022,
+    "result": null,
+    "effect_measure": "RR",
+    "computation_scale": "RR",
+    "effect_measure_source": "explicit_user_request",
+    "effect_measure_conflict": "user requested RR, but the paper(s) explicitly report RD -- user request kept as authoritative",
+    "split_reason": "rows in this outcome group report incompatible effect measures (RD, RR); auto-split and pooled separately rather than mixed on a common fallback scale"
+  }
+]

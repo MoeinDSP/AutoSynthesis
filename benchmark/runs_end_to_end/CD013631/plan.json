@@ -1,0 +1,38 @@
+{
+  "research_question": "Among people with chronic kidney disease of any stage, including diabetic nephropathy and dialysis populations, what is the effect of single-strain or multi-strain probiotics, including probiotic supplements and probiotic-containing foods, versus placebo or no treatment on end-of-treatment serum creatinine after approximately 8 to 24 weeks?",
+  "treatment_label": "Probiotics (single-strain or multi-strain probiotic supplements or probiotic-containing foods such as probiotic yoghurt, soy milk, or honey; excluding prebiotics and synbiotics)",
+  "control_label": "Placebo or no treatment",
+  "outcome_description": "Serum creatinine in mg/dL at the end of treatment, using the last assessment within 8 to 24 weeks. Extract arm-level mean, SD, and number analysed. Prefer end-of-treatment values; if only arm-level change from baseline is reported, use mean change and SD of change for both arms and flag use of change scores. Never mix an end value in one arm with a change score in the other. Convert \u00b5mol/L to mg/dL by dividing by 88.4, recording the original unit and conversion. Convert SE/SEM to SD as SD = SE \u00d7 sqrt(n), after checking table footnotes to determine whether \u00b1 denotes SD or SE. Preserve signs and decimals; change is end minus baseline, so improvement may be negative. Assign arms from group definitions rather than column order and document any inferred arm labels. For multi-arm trials, retain eligible probiotic and placebo/no-treatment arms, combine multiple eligible probiotic arms using standard pooled means and SDs, and exclude arms receiving other supplements. Do not extract or pool GFR/eGFR, albuminuria/proteinuria, inflammatory markers, lipids, glucose, microbiota outcomes, or adverse events.",
+  "positive_direction": "For standardized directional coding, a positive value would indicate lower serum creatinine and therefore favor probiotics; however, the requested native-scale mean difference is defined as probiotic minus control, so MD below 0 mg/dL favors probiotics.",
+  "higher_score_is_worse": true,
+  "search_queries": [
+    "probiotics chronic kidney disease randomized trial serum creatinine",
+    "probiotic yoghurt dialysis controlled trial creatinine",
+    "probiotic diabetic nephropathy placebo quantitative creatinine"
+  ],
+  "inclusion_criteria": [
+    "Randomised controlled trials only, including individually randomised, cluster-randomised, and randomised cross-over trials where eligible-period data can be extracted, in people with chronic kidney disease at any stage, including diabetic nephropathy and dialysis.",
+    "Trials comparing an eligible single-strain or multi-strain probiotic supplement or probiotic-containing food with placebo or no treatment, with treatment lasting approximately 8 to 24 weeks.",
+    "Trials reporting serum creatinine quantitatively at an eligible end-of-treatment assessment, or reporting arm-level change from baseline, with sufficient data to derive a mean difference in mg/dL."
+  ],
+  "exclusion_criteria": [
+    "Not an original empirical randomised study, including systematic reviews, meta-analyses, editorials, opinion pieces, theoretical papers, protocols without results, and other non-original reports.",
+    "No eligible comparison between a probiotic treatment and placebo or no treatment, including comparisons between two probiotics and studies in which the intervention is a prebiotic, synbiotic, or another supplement without a separable probiotic arm.",
+    "No quantitative serum-creatinine outcome data capable of producing an effect size, such as arm-level means and SDs or convertible SE/SEM data; reports providing only GFR/eGFR, albuminuria, proteinuria, or other non-target outcomes are excluded.",
+    "Completely unrelated to the research topic, including studies in participants without kidney disease, non-randomised studies, or trials whose treatment duration/follow-up does not provide an assessment approximately 8 to 24 weeks after treatment initiation."
+  ],
+  "moderators_to_extract": [
+    "CKD population and stage, including diabetic nephropathy and dialysis status/modality",
+    "Probiotic format and composition: supplement versus food, single-strain versus multi-strain, strains and dose",
+    "Treatment duration and exact outcome-assessment week within 8 to 24 weeks",
+    "Comparator type: placebo versus no treatment",
+    "Outcome-data type: end-of-treatment values versus change from baseline",
+    "Risk-of-bias features, including randomisation, allocation concealment, blinding, attrition, and selective reporting"
+  ],
+  "search_start_year": 1990,
+  "effect_size_note": "Pool the arm-level mean difference using a random-effects model, defined as mean serum creatinine in the probiotic arm minus mean serum creatinine in the placebo/no-treatment arm, in mg/dL; MD < 0 favors probiotics. Use the last follow-up within 24 weeks when several eligible follow-ups are reported. Prefer end values, but use change scores when these are the only arm-level data, without mixing score types across arms. Convert \u00b5mol/L to mg/dL by dividing by 88.4 and SE/SEM to SD by multiplying by sqrt(n). Record original units, conversions, score type, and any inferred arm assignments. For multiple eligible probiotic arms sharing one control, combine probiotic-arm means and SDs using standard Cochrane formulas before analysis to avoid double-counting the control. Estimate pooled MD with a random-effects model and report 95% CI, heterogeneity (tau-squared and I-squared), prediction interval where estimable, influence/sensitivity analyses, and risk-of-bias-informed sensitivity analysis. Follow PRISMA 2020 for database searching, deduplication, dual screening, full-text exclusion reasons, extraction, risk-of-bias assessment, synthesis, and flow-diagram/reporting requirements.",
+  "target_effect_measure": "MD",
+  "methodology_effect_measure_hint": null,
+  "split_by_timepoint": false,
+  "single_outcome_target": "serum creatinine"
+}

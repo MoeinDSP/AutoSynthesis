@@ -1,0 +1,51 @@
+[
+  {
+    "outcome_group_key": "activity limitation/function",
+    "outcome_family": "activity limitation/function",
+    "comparison_family": null,
+    "follow_up_timepoint": "Early endpoint (6\u20137 weeks)",
+    "label": "activity limitation/function",
+    "k": 7,
+    "n_total": 1067,
+    "study_ids": [
+      "study_1",
+      "study_2",
+      "study_3",
+      "study_4",
+      "study_6",
+      "study_8",
+      "study_9"
+    ],
+    "insufficient_data": false,
+    "single_effect_g": null,
+    "result": {
+      "pooled_g": 0.28698168486567316,
+      "pooled_effect": 0.28698168486567316,
+      "pooled_se": 0.10254135742211948,
+      "ci_lower": 0.08600431739247005,
+      "ci_upper": 0.48795905233887626,
+      "z_value": 2.798692079765345,
+      "p_value": 0.005131004173551199,
+      "tau_squared": 0.0456,
+      "tau": 0.2135,
+      "i_squared": 62.73,
+      "h_squared": 2.683,
+      "q_statistic": 16.019,
+      "q_df": 6,
+      "q_p_value": 0.0137,
+      "k": 7,
+      "n_total": 1067,
+      "method": "REML",
+      "effect_measure": "SMD",
+      "computation_scale": "SMD",
+      "effect_measure_source": "explicit_user_request",
+      "effect_measure_conflict": "paper(s) explicitly report mean difference, but rows in this group do not share a common outcome_units value -- MD is scale-dependent (unlike RR/OR/HR), so this signal is not trusted alone; falling through to standardized-effect pooling",
+      "favors_treatment": true
+    },
+    "effect_measure": "SMD",
+    "computation_scale": "SMD",
+    "effect_measure_source": "explicit_user_request",
+    "effect_measure_conflict": "paper(s) explicitly report mean difference, but rows in this group do not share a common outcome_units value -- MD is scale-dependent (unlike RR/OR/HR), so this signal is not trusted alone; falling through to standardized-effect pooling",
+    "split_reason": null
+  }
+]

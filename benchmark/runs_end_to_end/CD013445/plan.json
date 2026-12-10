@@ -1,0 +1,38 @@
+{
+  "research_question": "In adults with renal stones, what is the effect of percutaneous nephrolithotomy (PCNL, including standard, mini-, super-mini-, and micro-PCNL) compared with retrograde intrarenal surgery (RIRS; flexible ureteroscopy with laser lithotripsy) on postoperative pain on the day of surgery?",
+  "treatment_label": "PCNL (standard, mini-, super-mini-, or micro-PCNL)",
+  "control_label": "RIRS (flexible ureteroscopy with laser lithotripsy)",
+  "outcome_description": "Postoperative pain intensity measured by visual analogue scale (VAS) on postoperative day 0, extracted as the mean, SD, and number of participants in each arm. Use the first assessment within approximately 24 hours, selecting the earliest assessment at or after 6 hours when several day-0 assessments are reported; use a 1-hour assessment only if it is the only eligible day-0 value. Treat a single postoperative VAS reported without timing as day 0. Exclude values identified as 24 hours, first-postoperative-day morning, 48 hours, or any later day. Harmonise scores to a higher-is-more-pain direction and to a 0\u201310 metric; rescale a 0\u2013100 mm VAS by dividing the mean and SD by 10 and document the conversion. Do not convert non-VAS instruments to VAS. Pool mean differences using a random-effects model, keeping PCNL as treatment and RIRS as control. Verify arm labels and whether reported dispersion is SD rather than SE. In multi-arm trials, include only eligible PCNL-type and RIRS arms. Do not pool later pain, analgesic consumption, hospital stay, stone-free rate, complications, or operating time.",
+  "positive_direction": "A positive mean difference means higher day-of-surgery VAS pain after PCNL than after RIRS and therefore favours RIRS; a negative mean difference means lower pain after PCNL and favours PCNL.",
+  "higher_score_is_worse": true,
+  "search_queries": [
+    "percutaneous nephrolithotomy retrograde intrarenal surgery randomized pain VAS",
+    "mini PCNL flexible ureteroscopy randomized postoperative pain",
+    "micro PCNL super mini PCNL RIRS controlled trial pain"
+  ],
+  "inclusion_criteria": [
+    "Randomised controlled trials in adults (18 years or older), including individually randomised or cluster-randomised trials, that directly compare an eligible PCNL technique (standard, mini-, super-mini-, or micro-PCNL) with RIRS using flexible ureteroscopy and laser lithotripsy for renal stones.",
+    "Studies reporting postoperative day-0 pain using a VAS, with an eligible assessment as defined in the protocol and sufficient quantitative information to obtain or derive the mean, SD, and participant count for each eligible arm.",
+    "Full reports or other original trial records in any language or publication format, provided the eligible comparison and outcome data can be identified."
+  ],
+  "exclusion_criteria": [
+    "Not an original empirical study: systematic reviews, meta-analyses, editorials, opinion pieces, theoretical papers, protocols without results, and narrative reviews are excluded.",
+    "No direct comparison between eligible PCNL and RIRS control conditions; this includes comparisons only with ESWL, open surgery, other non-RIRS procedures, or single-arm studies.",
+    "No quantitative day-0 VAS outcome data capable of producing the requested effect size (arm-level means, SDs, and sample sizes, or convertible statistics such as t/F values); studies reporting only SE without information permitting conversion, medians without convertible data, later-day pain, analgesic use, or non-VAS pain measures are excluded.",
+    "Completely unrelated to the research topic, non-randomised or quasi-randomised studies, paediatric-only studies, or studies in which adult renal-stone results cannot be separated from ineligible populations are excluded."
+  ],
+  "moderators_to_extract": [
+    "PCNL subtype (standard, mini-, super-mini-, or micro-PCNL)",
+    "Timing of the selected day-0 pain assessment (hours after surgery; including untimed postoperative assessment)",
+    "VAS format and rescaling status (0\u201310, 1\u201310, or 0\u2013100 mm converted to 0\u201310)",
+    "Anaesthesia and perioperative analgesia protocol",
+    "Renal-stone characteristics (size, burden, location, and complexity)",
+    "Trial setting and surgical access characteristics (e.g. tract size and tubeless versus nephrostomy drainage)"
+  ],
+  "search_start_year": 1990,
+  "effect_size_note": "For each study calculate MD = mean VAS in PCNL minus mean VAS in RIRS, in points on the harmonised 0\u201310/1\u201310 VAS metric, with positive values indicating more pain after PCNL. Pool MDs using a random-effects model. A 1\u201310 VAS is treated as the requested 10-point VAS metric without conversion; a 0\u2013100 mm VAS is divided by 10 for both mean and SD, with the conversion recorded. Confirm table headers and group definitions because RIRS may be labelled Group 1. Extract SD rather than SE and inspect table footnotes; convert SE to SD only when the arm sample size permits it. For multiple day-0 observations, select the earliest at or after 6 hours; use 1 hour only when it is the sole eligible value. Do not use 24-hour, postoperative-day-1 morning, 48-hour, or later values. For multi-arm trials, use only eligible PCNL and RIRS arms and ignore other techniques.",
+  "target_effect_measure": "MD",
+  "methodology_effect_measure_hint": null,
+  "split_by_timepoint": false,
+  "single_outcome_target": "postoperative day-0 pain VAS"
+}

@@ -432,6 +432,9 @@ class RunRequest(BaseModel):
     prompt: str
     paper_files: list = []    # empty = automatic search mode; server-side PDF paths from /upload
     model: str = ""           # optional: one of config.AVAILABLE_MODELS ids; "" = server default
+    exhaustive_search: bool = False  # opt-in: add the deep, Cochrane-style PubMed search (more records, higher cost)
+    embase_api_key: str = ""  # optional: the user's own Elsevier Embase API key; adds an Embase search to this run.
+                              # Used in memory for this run only: never stored, logged or written to the run's files.
     pooling_model: str = ""   # optional: one of statistics.metafor_engine.POOLING_MODELS keys;
                                # "" = whatever the prompt asks for, else REML random effects
     external_ref: str = ""    # optional Cochrane review id (e.g. "CD013591") -- when set, this run's
@@ -793,11 +796,13 @@ def run_pipeline(req: RunRequest, request: Request):
     if _celery_backend():
         from tasks import run_pipeline_task
         run_pipeline_task.apply_async(
-            args=[req.prompt.strip(), str(output_dir), session_id, files or None, run_id, pooling_model])
+            args=[req.prompt.strip(), str(output_dir), session_id, files or None, run_id, pooling_model,
+                  bool(req.exhaustive_search) and not files, "" if files else req.embase_api_key.strip()])
     else:
         threading.Thread(target=_run_pipeline,
                          args=(req.prompt.strip(), str(output_dir), session_id, files or None, run_id,
-                               pooling_model),
+                               pooling_model, bool(req.exhaustive_search) and not files,
+                               "" if files else req.embase_api_key.strip()),
                          daemon=True).start()
     return {"ok": True, "run_id": run_id}
 
@@ -2491,6 +2496,16 @@ HTML = """<!DOCTYPE html>
         <button id="cancel-btn" class="btn btn-cancel" onclick="cancelRun()" style="display:none"
                 title="Stop this run. It cannot be resumed afterwards.">Cancel run</button>
       </div>
+      <!-- Optional Embase API key (automatic search only): adds an Embase search to this run -->
+      <style>#embase-key::placeholder{color:var(--muted);opacity:.8}</style>
+      <div id="embase-row" style="display:flex;align-items:center;gap:8px;margin-top:8px;flex-wrap:wrap">
+        <label for="embase-key" style="font-size:0.78rem;color:var(--muted);margin:0;text-transform:none;letter-spacing:0"
+               title="If you have an Elsevier Embase API key, the search also runs a Cochrane-style Embase query. The key is used only for this run and is not stored.">
+          Embase API key (optional):</label>
+        <input id="embase-key" type="password" autocomplete="off" spellcheck="false"
+               placeholder="paste your key to also search Embase"
+               style="flex:0 1 360px;width:auto;padding:4px 10px;border-radius:3px;border:1px solid var(--border,#ccc);background:inherit;color:inherit;font:inherit;font-size:0.8rem"/>
+      </div>
       <p class="privacy-note">When you run an analysis, your question, any PDFs you upload and the results are
         stored for research and processed by external AI models. Please do not enter personal or confidential
         information. <a href="/privacy" target="_blank" rel="noopener">Privacy policy</a></p>
@@ -2513,6 +2528,15 @@ HTML = """<!DOCTYPE html>
                 style="padding:4px 10px;border-radius:3px;border:1px solid var(--border,#ccc);background:inherit;color:inherit;font:inherit;font-size:0.8rem">
           <option value="">Automatic (as asked in the question, else random effects REML)</option>
         </select>
+      </div>
+
+      <!-- Opt-in exhaustive search (deep PubMed search; search mode only) -->
+      <div id="exhaustive-row" style="display:flex;align-items:center;gap:8px;margin-top:8px">
+        <input type="checkbox" id="exhaustive-check" style="margin:0;width:auto">
+        <label for="exhaustive-check" style="font-size:0.78rem;color:var(--muted);margin:0;text-transform:none;letter-spacing:0"
+               title="Adds a Cochrane-style PubMed search (MeSH terms, synonyms and the Cochrane RCT filter) and screens all its records by title and abstract. Finds more studies, but takes longer and costs more; at most 100 full texts are read.">
+          Exhaustive search (Cochrane-style PubMed search; slower and more expensive)
+        </label>
       </div>
 
       <!-- PDF upload section (hidden unless manual mode) -->
@@ -2873,6 +2897,7 @@ function setMode(mode) {
   document.getElementById("mode-auto").classList.toggle("mode-active", mode === "auto");
   document.getElementById("mode-pdf").classList.toggle("mode-active", mode === "manual");
   document.getElementById("pdf-section").style.display = mode === "manual" ? "block" : "none";
+  document.getElementById("embase-row").style.display = mode === "manual" ? "none" : "flex";  // search mode only
   updateStage1Label(mode);
 }
 
@@ -3152,7 +3177,9 @@ async function startRun() {
     headers: {"Content-Type": "application/json"},
     body: JSON.stringify({prompt, paper_files: paperFiles, 
                            model: document.getElementById("model-select").value,
-                           pooling_model: document.getElementById("pooling-select").value}),
+                           pooling_model: document.getElementById("pooling-select").value,
+                           exhaustive_search: document.getElementById("exhaustive-check").checked,
+                           embase_api_key: document.getElementById("embase-key").value.trim()}),
   });
   const data = await resp.json();
   if (!data.ok && data.busy) { stopTimer(); unlockUI(); document.getElementById("status-text").textContent = "Ready"; showBusyPopup(data.error); return; }
@@ -3891,6 +3918,8 @@ function lockUI() {
   document.getElementById("prompt").disabled           = true;
   document.getElementById("model-select").disabled     = true;
   document.getElementById("pooling-select").disabled   = true;
+  document.getElementById("exhaustive-check").disabled = true;
+  document.getElementById("embase-key").disabled       = true;
   document.querySelector(".spinner").style.display = "";
   document.getElementById("status-bar").classList.add("visible");
 }
@@ -3899,6 +3928,8 @@ function unlockUI() {
   document.getElementById("prompt").disabled           = false;
   document.getElementById("model-select").disabled     = false;
   document.getElementById("pooling-select").disabled   = false;
+  document.getElementById("exhaustive-check").disabled = false;
+  document.getElementById("embase-key").disabled       = false;
   document.querySelector(".spinner").style.display = "none";
 }
 

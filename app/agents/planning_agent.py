@@ -28,8 +28,21 @@ SYSTEM_PROMPT = (
     "or 'effect'. Avoid queries that mainly retrieve reviews or meta-analyses.\n"
     "  - inclusion_criteria: 2-3 BROAD, permissive criteria. Keep them general — "
     "err heavily on the side of inclusion. A paper only needs to be broadly related "
-    "to the topic and report some quantitative outcome. Do NOT add strict design, "
-    "sample-size, or journal-quality requirements.\n"
+    "to the topic and report some quantitative outcome. Do NOT add sample-size or "
+    "journal-quality requirements.\n"
+    "    STUDY DESIGN -- always state the eligible study designs explicitly in one "
+    "inclusion criterion:\n"
+    "      • If the user's question names the eligible designs (e.g. randomised trials only, "
+    "or also non-randomised / observational studies), use exactly those.\n"
+    "      • If it names none and the question asks about the EFFECT of an intervention "
+    "(a treatment, programme, service or other exposure that investigators can assign), "
+    "follow the Cochrane Handbook default for reviews of interventions: randomised "
+    "controlled trials (individually randomised, cluster-randomised or cross-over) and "
+    "quasi-randomised trials; non-randomised, observational, cohort, case-control and "
+    "before-after studies are excluded.\n"
+    "      • If it names none and the question is not about the effect of an assignable "
+    "intervention (e.g. an association, prevalence or prognosis question), do not "
+    "restrict the design.\n"
     "  - exclusion_criteria: 3-4 exclusion reasons that MUST include: "
     "(1) not an original empirical study (systematic reviews, meta-analyses, "
     "editorials, opinion pieces, and theoretical papers are excluded); "
@@ -215,6 +228,8 @@ def plan_node(state: GraphState) -> dict:
         logger.warning(f"[PlanningAgent] Ignoring unrecognised pooling_model={chosen!r} -- using the default (REML).")
         chosen = None
     args["pooling_model"] = chosen
+    # exhaustive_search: only the dashboard's opt-in checkbox sets it, never the LLM.
+    args["exhaustive_search"] = bool(state.get("exhaustive_search"))
     plan = MetaAnalysisPlan(**args)
     if plan.pooling_model:
         logger.info(f"[PlanningAgent] Pooling model: {POOLING_MODELS[plan.pooling_model]}")

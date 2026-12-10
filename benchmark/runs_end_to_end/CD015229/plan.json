@@ -1,0 +1,38 @@
+{
+  "research_question": "Among patients receiving treatment for a painful condition, what is the effect of a single sympathetic nerve block, compared with standard care, on pain score measured at 14 days?",
+  "treatment_label": "Single sympathetic nerve block",
+  "control_label": "Standard care without sympathetic nerve block",
+  "outcome_description": "Pain intensity score measured at 14 days after the intervention; exclude pain outcomes measured at all other follow-up times from this analysis.",
+  "positive_direction": "A positive effect means that a single sympathetic nerve block reduces pain at 14 days compared with standard care (i.e. favors the nerve block), after orienting mean differences so that pain reduction is positive.",
+  "higher_score_is_worse": true,
+  "search_queries": [
+    "sympathetic nerve block pain controlled trial",
+    "sympathetic blockade pain randomized trial",
+    "single sympathetic block pain standard care comparison"
+  ],
+  "inclusion_criteria": [
+    "Randomised controlled trials (individually randomised, cluster-randomised, or cross-over) and quasi-randomised trials comparing a single sympathetic nerve block with standard care.",
+    "Participants with any painful condition for which a sympathetic nerve block is administered, using any sympathetic block site, technique, or injectate.",
+    "Reports a quantitative pain-intensity outcome at 14 days, or at a clearly equivalent assessment window, for both intervention and control groups."
+  ],
+  "exclusion_criteria": [
+    "Not an original empirical study; systematic reviews, meta-analyses, editorials, opinion pieces, and theoretical papers are excluded.",
+    "No comparison between a single sympathetic nerve block and a standard-care control condition.",
+    "No quantitative outcome data that can produce an effect size; means and SDs, t/F-values, proportions, or odds ratios are required.",
+    "Completely unrelated to sympathetic nerve block treatment or pain outcomes; studies reporting pain only at timepoints other than 14 days are also excluded from this analysis."
+  ],
+  "moderators_to_extract": [
+    "Underlying pain condition or clinical indication",
+    "Anatomical type/site of sympathetic block",
+    "Block technique and injectate",
+    "Pain scale and its range",
+    "Randomisation design and risk-of-bias level",
+    "Definition and exact timing of the 14-day assessment window"
+  ],
+  "search_start_year": 1946,
+  "effect_size_note": "Pool mean differences for pain at 14 days only. Prefer post-intervention pain means at 14 days; convert linearly equivalent scales to a common metric where valid (for example, 0\u2013100 to 0\u201310) and reverse the conventional MD sign as needed so positive values favor the block. Do not combine non-equivalent pain scales using MD. For cross-over trials, use paired data when available. Do not substitute pain measurements from other timepoints such as 1 month.",
+  "target_effect_measure": "MD",
+  "methodology_effect_measure_hint": null,
+  "split_by_timepoint": true,
+  "single_outcome_target": "pain score at 14 days"
+}

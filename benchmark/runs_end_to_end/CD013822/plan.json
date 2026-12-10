@@ -1,0 +1,38 @@
+{
+  "research_question": "Among women eligible for breast cancer screening, what is the effect of randomised communication-only interventions that provide information about mammography benefits and harms, without an explicit values-clarification exercise, compared with usual information, a standard leaflet, or no intervention, on continuous knowledge scores at the first post-intervention assessment (immediately after intervention to approximately one month)?",
+  "treatment_label": "Communication-only breast cancer screening intervention (e.g., decision aid, leaflet, or consultation presenting mammography benefits and harms without explicit values clarification)",
+  "control_label": "Usual information, standard leaflet, or no intervention",
+  "outcome_description": "Continuous knowledge about breast cancer screening/mammography, such as correct answers concerning benefits, harms, overdiagnosis, and screening intervals, measured at the first assessment after intervention from immediately post-intervention through approximately one month. Extract the post-intervention mean, SD, and number analysed per arm. Select one overall knowledge score per trial, preferring a total score (including combined conceptual and numerical knowledge) over subscales; orient all measures so higher scores indicate greater knowledge. Do not include informed choice, decisional conflict, anxiety, screening intention, screening uptake, or any other outcome.",
+  "positive_direction": "A positive Hedges' g means women receiving the communication-only intervention had better knowledge about breast cancer screening than women receiving usual information or control, and therefore favours the intervention.",
+  "higher_score_is_worse": false,
+  "search_queries": [
+    "breast cancer screening mammography decision aid knowledge randomized trial",
+    "mammography benefits harms communication knowledge controlled trial",
+    "breast screening information leaflet consultation knowledge experiment"
+  ],
+  "inclusion_criteria": [
+    "Randomised controlled trials, including individually randomised and cluster-randomised trials, conducted among women eligible for breast cancer screening.",
+    "Interventions focused only on improving communication or providing information about mammography benefits and harms, such as decision aids, leaflets, or consultations, without an explicit exercise to clarify the woman's values or preferences; eligible comparators are usual information, a standard leaflet, or no intervention.",
+    "Trials reporting a continuous breast cancer screening knowledge score at the first post-intervention assessment, from immediately after the intervention through approximately one month, with quantitative data from which an effect size can be calculated or derived."
+  ],
+  "exclusion_criteria": [
+    "Not an original empirical study: systematic reviews, meta-analyses, editorials, opinion pieces, theoretical papers, protocols without results, and other non-empirical reports are excluded.",
+    "No comparison between an eligible communication-only treatment condition and a usual-information, standard-leaflet, or no-intervention control condition; this includes interventions containing an explicit values-and-preferences clarification exercise and non-randomised studies.",
+    "No quantitative continuous knowledge outcome data capable of producing an effect size, such as means and SDs, t/F values, mean differences with confidence intervals or p-values, or other sufficient statistics; studies reporting only informed choice, decisional conflict, anxiety, screening intention, uptake, or other outcomes are excluded.",
+    "Completely unrelated to communication or information about breast cancer screening/mammography knowledge, or not conducted in women eligible for breast cancer screening."
+  ],
+  "moderators_to_extract": [
+    "intervention format (decision aid, leaflet, consultation, digital or other)",
+    "information content and risk presentation format (benefits, harms, overdiagnosis, numerical versus conceptual information)",
+    "control condition (usual information, standard leaflet, or no intervention)",
+    "timing of the first post-intervention assessment",
+    "randomisation unit (individual versus cluster)",
+    "participant screening context or eligibility characteristics (age range, screening programme, country)"
+  ],
+  "search_start_year": 1990,
+  "effect_size_note": "Pool standardised mean differences as bias-corrected Hedges' g using a random-effects model because knowledge instruments differ across trials. Use one overall score per trial, preferring the total score to subscales, and reverse the sign of any oppositely oriented scale. Extract post-intervention mean, SD, and number analysed per arm at the earliest eligible assessment; if only the number randomised is available for this outcome, use it and report that decision. Convert SE/SEM to SD as SD = SE \u00d7 sqrt(n), checking table footnotes to establish whether values following \u00b1 are SDs or SEs. If a mean difference and confidence interval or p-value are reported without SDs, derive variability from the confidence interval or p-value and sample sizes; where appropriate for two groups use the requested approximation SD \u2248 sqrt(n) \u00d7 CI width / 3.92 for each group, and flag derived SDs. For cluster-randomised trials, reduce effective sample sizes using design effect = 1 + (average cluster size \u2212 1) \u00d7 ICC, using a reported ICC or a stated assumed ICC. For multi-arm trials, include eligible communication-only arms and the control; combine multiple eligible communication arms into one intervention group using standard pooled-mean and pooled-SD formulas so the control is not double-counted. Do not use assessments later than approximately one month and do not pool non-knowledge outcomes.",
+  "target_effect_measure": "SMD",
+  "methodology_effect_measure_hint": null,
+  "split_by_timepoint": false,
+  "single_outcome_target": "knowledge about breast cancer screening"
+}

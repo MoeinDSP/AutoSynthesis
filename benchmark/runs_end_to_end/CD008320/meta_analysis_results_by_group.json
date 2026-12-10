@@ -1,0 +1,49 @@
+[
+  {
+    "outcome_group_key": "pruritus severity",
+    "outcome_family": "pruritus severity",
+    "comparison_family": null,
+    "follow_up_timepoint": "Later (8-12 weeks)",
+    "label": "pruritus severity",
+    "k": 5,
+    "n_total": 423,
+    "study_ids": [
+      "study_1",
+      "study_5",
+      "study_6",
+      "study_7",
+      "study_9"
+    ],
+    "insufficient_data": false,
+    "single_effect_g": null,
+    "result": {
+      "pooled_g": -8.857499165929937,
+      "pooled_effect": -8.857499165929937,
+      "pooled_se": 3.499711660916045,
+      "ci_lower": -15.716807977600238,
+      "ci_upper": -1.998190354259636,
+      "z_value": -2.530922551377132,
+      "p_value": 0.011376296512093938,
+      "tau_squared": 9.174892,
+      "tau": 3.029,
+      "i_squared": 21.55,
+      "h_squared": 1.275,
+      "q_statistic": 2.252,
+      "q_df": 2,
+      "q_p_value": 0.3244,
+      "k": 3,
+      "n_total": 215,
+      "method": "REML",
+      "effect_measure": "MD",
+      "computation_scale": "MD",
+      "effect_measure_source": "explicit_user_request",
+      "effect_measure_conflict": "2 row(s) excluded from native MD pooling for lacking raw inputs: ['study_5', 'study_6']",
+      "favors_treatment": true
+    },
+    "effect_measure": "MD",
+    "computation_scale": "MD",
+    "effect_measure_source": "explicit_user_request",
+    "effect_measure_conflict": "2 row(s) excluded from native MD pooling for lacking raw inputs: ['study_5', 'study_6']",
+    "split_reason": null
+  }
+]

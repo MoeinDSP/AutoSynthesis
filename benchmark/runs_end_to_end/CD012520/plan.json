@@ -1,0 +1,38 @@
+{
+  "research_question": "Among patients receiving acute stroke care during hospital admission, what is the effect of multifaceted implementation interventions, compared with no implementation intervention or usual practice, on adherence to evidence-based recommendations, measured by the trial's primary patient-level process-of-care adherence outcome at the end of the intervention period?",
+  "treatment_label": "Multifaceted implementation intervention for evidence-based acute stroke care (two or more components, such as education, audit and feedback, local champions, protocols or clinical pathways, with or without care-delivery changes)",
+  "control_label": "No implementation intervention, usual care, or practice as normal",
+  "outcome_description": "Primary adherence or quality-of-care process measure: the post-intervention proportion of patients, or eligible patients, who received the recommended evidence-based process of acute stroke care during the hospital admission, using patient counts as events and totals. Extract the trial-designated primary process measure; if no measure is explicitly designated primary, use the measure most clearly presented as the main process-of-care outcome and document the choice. Examples include receipt of thrombolysis among eligible patients or receipt of a defined care protocol. Use follow-up after implementation began, not baseline; for trials reporting before-and-after periods, use only the post-intervention period. Exclude patient clinical outcomes, costs, staff knowledge or satisfaction, and adherence measured after discharge. Pool intervention divided by control as a random-effects model on the log risk-ratio scale. For cluster-randomised trials, preferentially use a reported cluster-adjusted RR and its confidence interval; use a cluster-adjusted OR only when baseline risk permits conversion to RR. Otherwise adjust the standard error using design effect 1 + (average cluster size - 1) \u00d7 ICC, using the reported ICC or an explicitly assumed ICC of 0.05. For multi-arm trials, retain the eligible multifaceted-intervention and control comparisons and combine multiple eligible intervention arms to avoid double-counting the control.",
+  "positive_direction": "A positive effect (RR greater than 1; equivalently, a positive log RR) means that the multifaceted implementation intervention increased adherence to the recommended acute-stroke process of care compared with control.",
+  "higher_score_is_worse": false,
+  "search_queries": [
+    "acute stroke multifaceted implementation intervention randomized trial adherence",
+    "stroke hospital care audit feedback education clinical pathway cluster randomized trial",
+    "acute stroke quality improvement implementation controlled trial process of care adherence"
+  ],
+  "inclusion_criteria": [
+    "Randomised controlled trials only, including individually randomised and cluster-randomised trials, conducted in acute stroke hospital settings.",
+    "Trials comparing a multifaceted implementation intervention containing at least two implementation components with no implementation intervention, usual care, or practice as normal.",
+    "Trials reporting a quantitative, patient-level post-intervention measure of adherence to an evidence-based process of acute stroke care delivered during the hospital admission."
+  ],
+  "exclusion_criteria": [
+    "Not an original empirical randomised study (including systematic reviews, meta-analyses, editorials, opinion pieces, theoretical papers, non-randomised studies, and uncontrolled before-and-after studies).",
+    "No eligible comparison between a multifaceted implementation intervention and a control receiving no implementation intervention, usual care, or practice as normal; this includes single-component interventions and controls receiving another implementation strategy.",
+    "No quantitative post-intervention adherence outcome capable of producing an effect size (such as adherent events and patient totals, or an adjusted ratio with uncertainty); studies reporting only patient clinical outcomes, costs, staff knowledge or satisfaction, or post-discharge adherence are excluded.",
+    "Completely unrelated to acute stroke inpatient care or to implementation of evidence-based process-of-care recommendations, including studies conducted only in other conditions or non-acute/non-hospital settings."
+  ],
+  "moderators_to_extract": [
+    "Implementation components and number of components",
+    "Randomisation unit (individual versus cluster)",
+    "Primary process-of-care domain (for example thrombolysis, swallowing assessment, antithrombotic care, or composite protocol adherence)",
+    "Hospital and health-system setting, including country and hospital type",
+    "Intervention duration and timing of outcome assessment",
+    "Cluster-analysis method, reported or assumed ICC, average cluster size, and whether the estimate was cluster-adjusted"
+  ],
+  "search_start_year": 1990,
+  "effect_size_note": "Use RR = post-intervention adherence risk in the intervention arm divided by that in control and pool log RRs with a random-effects model. Extract patient-level adherent events and eligible-patient totals, never numbers of hospitals or clusters. Use the trial's primary adherence/process measure and record which measure was selected. For cluster trials, derive SE(log RR) from a reported cluster-adjusted RR confidence interval when available. If only a cluster-adjusted OR is reported, convert it to RR only when the control/baseline risk is available; otherwise do not treat it as an RR. If no adjusted ratio is reported, calculate the patient-level log RR and inflate its standard error by sqrt[1 + (average cluster size - 1) \u00d7 ICC], using the trial ICC or an assumed ICC of 0.05. Use post-intervention data only. For eligible multi-arm studies, combine multiple multifaceted-intervention arms into one comparison with the control.",
+  "target_effect_measure": "RR",
+  "methodology_effect_measure_hint": null,
+  "split_by_timepoint": false,
+  "single_outcome_target": "adherence to evidence-based acute stroke care recommendations"
+}

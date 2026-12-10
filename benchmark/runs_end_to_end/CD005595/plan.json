@@ -1,0 +1,38 @@
+{
+  "research_question": "Among patients undergoing surgical management of an ankle fracture, what is the effect of a removable ankle support compared with a non-removable ankle support (such as a cast) on activity limitation/function at the end of treatment?",
+  "treatment_label": "Removable ankle support after surgical ankle fracture management",
+  "control_label": "Non-removable ankle support (e.g. cast) after surgical ankle fracture management",
+  "outcome_description": "Patient activity limitation or ankle-related function measured at the end of the allocated treatment period using validated continuous instruments such as the Olerud-Molander Ankle Score (OMAS), Mazur score, or comparable scales. Scores will be harmonized so that higher values consistently indicate better activity/function.",
+  "positive_direction": "A positive standardized mean difference means better activity/function (less activity limitation) with a removable ankle support than with a non-removable ankle support.",
+  "higher_score_is_worse": false,
+  "search_queries": [
+    "surgical ankle fracture removable support cast randomized trial function",
+    "ankle fracture fixation removable brace non-removable cast controlled outcome",
+    "postoperative ankle fracture orthosis cast comparison activity function"
+  ],
+  "inclusion_criteria": [
+    "Participants underwent surgical management of an ankle fracture and received postoperative ankle support or immobilization.",
+    "Eligible designs are individually randomized, cluster-randomized, cross-over, or quasi-randomized controlled trials comparing a removable ankle support with a non-removable ankle support such as a cast.",
+    "The study reports a quantitative end-of-treatment measure of activity limitation or ankle-related function using OMAS, the Mazur score, or another comparable continuous instrument."
+  ],
+  "exclusion_criteria": [
+    "Not an original empirical study; systematic reviews, meta-analyses, editorials, opinion pieces, and theoretical papers are excluded.",
+    "No comparison between a removable ankle support treatment condition and a non-removable ankle support control condition.",
+    "No quantitative outcome data that can produce an effect size; usable means and standard deviations, t/F-values, proportions, or odds ratios are required.",
+    "Completely unrelated to postoperative support following surgical ankle fracture management or to activity/function outcomes."
+  ],
+  "moderators_to_extract": [
+    "type of removable support or orthosis",
+    "type of non-removable support or cast",
+    "duration of immobilization and timing of end-of-treatment assessment",
+    "weight-bearing protocol",
+    "activity/function measurement instrument",
+    "participant and fracture characteristics, including age and fracture severity"
+  ],
+  "search_start_year": 1980,
+  "effect_size_note": "Pool end-of-treatment activity/function outcomes as standardized mean differences, preferably Hedges g with small-sample correction. Orient all scales so that higher scores represent better function before pooling. When multiple eligible instruments are reported for the same participants at the same endpoint, apply a prespecified hierarchy or combine correlated measures to avoid double-counting. Use change scores only when compatible end scores are unavailable, and do not mix multiple effect estimates from the same comparison without accounting for dependence.",
+  "target_effect_measure": "SMD",
+  "methodology_effect_measure_hint": null,
+  "split_by_timepoint": false,
+  "single_outcome_target": "activity limitation/function"
+}

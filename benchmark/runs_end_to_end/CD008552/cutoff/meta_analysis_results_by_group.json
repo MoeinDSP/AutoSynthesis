@@ -1,0 +1,50 @@
+[
+  {
+    "outcome_group_key": "children's vegetable intake",
+    "outcome_family": "children's vegetable intake",
+    "comparison_family": null,
+    "follow_up_timepoint": "End of intervention / immediate (\u22642 weeks)",
+    "label": "children's vegetable intake",
+    "k": 6,
+    "n_total": 1063,
+    "study_ids": [
+      "study_1",
+      "study_3",
+      "study_4",
+      "study_8",
+      "study_10",
+      "study_18"
+    ],
+    "insufficient_data": false,
+    "single_effect_g": null,
+    "result": {
+      "pooled_g": 0.43363961874921,
+      "pooled_effect": 0.43363961874921,
+      "pooled_se": 0.12113034974249626,
+      "ci_lower": 0.19622849581917673,
+      "ci_upper": 0.6710507416792433,
+      "z_value": 3.579941935865441,
+      "p_value": 0.00034367056421085075,
+      "tau_squared": 0.053641,
+      "tau": 0.2316,
+      "i_squared": 66.66,
+      "h_squared": 2.999,
+      "q_statistic": 14.995,
+      "q_df": 5,
+      "q_p_value": 0.0104,
+      "k": 6,
+      "n_total": 1063,
+      "method": "REML",
+      "effect_measure": "SMD",
+      "computation_scale": "SMD",
+      "effect_measure_source": "explicit_user_request",
+      "effect_measure_conflict": "paper(s) explicitly report mean difference, but rows in this group do not share a common outcome_units value -- MD is scale-dependent (unlike RR/OR/HR), so this signal is not trusted alone; falling through to standardized-effect pooling",
+      "favors_treatment": true
+    },
+    "effect_measure": "SMD",
+    "computation_scale": "SMD",
+    "effect_measure_source": "explicit_user_request",
+    "effect_measure_conflict": "paper(s) explicitly report mean difference, but rows in this group do not share a common outcome_units value -- MD is scale-dependent (unlike RR/OR/HR), so this signal is not trusted alone; falling through to standardized-effect pooling",
+    "split_reason": null
+  }
+]

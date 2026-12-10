@@ -1,0 +1,71 @@
+[
+  {
+    "outcome_group_key": "self-reported improvement in constipation::measure=OR",
+    "outcome_family": "self-reported improvement in constipation",
+    "comparison_family": null,
+    "follow_up_timepoint": "Short-term (approximately 3-4 weeks)",
+    "label": "self-reported improvement in constipation",
+    "k": 7,
+    "n_total": 416,
+    "study_ids": [
+      "study_10",
+      "study_15",
+      "study_1",
+      "study_6",
+      "study_8",
+      "study_9",
+      "study_16"
+    ],
+    "insufficient_data": false,
+    "single_effect_g": null,
+    "result": {
+      "pooled_g": 1.1104504285757075,
+      "pooled_effect": 1.1104504285757075,
+      "pooled_se": 0.21276725711427505,
+      "ci_lower": 0.7317982362810361,
+      "ci_upper": 1.6850275023762407,
+      "z_value": 0.49239589748770685,
+      "p_value": 0.6224394989158281,
+      "tau_squared": 0.195659,
+      "tau": 0.4423,
+      "i_squared": 84.06,
+      "h_squared": 6.272,
+      "q_statistic": 22.402,
+      "q_df": 5,
+      "q_p_value": 0.0004,
+      "k": 6,
+      "n_total": 296,
+      "method": "REML",
+      "effect_measure": "RR",
+      "computation_scale": "RR",
+      "effect_measure_source": "explicit_user_request",
+      "effect_measure_conflict": "user requested RR, but the paper(s) explicitly report OR -- user request kept as authoritative; 1 row(s) excluded from native RR pooling for lacking raw inputs: ['study_10']",
+      "favors_treatment": null
+    },
+    "effect_measure": "RR",
+    "computation_scale": "RR",
+    "effect_measure_source": "explicit_user_request",
+    "effect_measure_conflict": "user requested RR, but the paper(s) explicitly report OR -- user request kept as authoritative; 1 row(s) excluded from native RR pooling for lacking raw inputs: ['study_10']",
+    "split_reason": "rows in this outcome group report incompatible effect measures (OR, RR); auto-split and pooled separately rather than mixed on a common fallback scale"
+  },
+  {
+    "outcome_group_key": "self-reported improvement in constipation::measure=RR",
+    "outcome_family": "self-reported improvement in constipation",
+    "comparison_family": null,
+    "follow_up_timepoint": "Longer-term (approximately 3 months)",
+    "label": "self-reported improvement in constipation",
+    "k": 1,
+    "n_total": 38,
+    "study_ids": [
+      "study_12"
+    ],
+    "insufficient_data": true,
+    "single_effect_g": 0.707646,
+    "result": null,
+    "effect_measure": "RR",
+    "computation_scale": "RR",
+    "effect_measure_source": "explicit_user_request",
+    "effect_measure_conflict": null,
+    "split_reason": "rows in this outcome group report incompatible effect measures (OR, RR); auto-split and pooled separately rather than mixed on a common fallback scale"
+  }
+]

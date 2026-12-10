@@ -14,6 +14,15 @@ MODEL_NAME = os.getenv("MODEL_NAME", "openai/gpt-5.6-sol")
 # for effect sizes and MD pooling whenever no other statistic works. Kept
 # behind a switch so the published benchmark runs stay reproducible.
 DIFF_FALLBACK = os.getenv("AUTOSYN_DIFF_FALLBACK", "").strip() == "1"
+# Standard Cochrane Handbook (chapter 6) conversions for results that are reported in a
+# different but convertible form: event counts from a reported percentage and group size,
+# SDs from the SE of a between-group difference (via DIFF_FALLBACK), and equal arm sizes
+# from a reported total N when the arm Ns are missing. Every conversion is written to the
+# row's Comment. Off by default, like DIFF_FALLBACK, so the published benchmark stays
+# reproducible; turning it on also turns on DIFF_FALLBACK.
+HANDBOOK_CONVERSIONS = os.getenv("AUTOSYN_HANDBOOK_CONVERSIONS", "").strip() == "1"
+if HANDBOOK_CONVERSIONS:
+    DIFF_FALLBACK = True
 # Models a user can pick per run in the dashboard (the three used for the
 # Cochrane benchmark). The first is the default.
 _ALL_MODELS = [
@@ -100,6 +109,8 @@ MANUAL_IMPORT_PATHS = tuple(
 # (agents/screening_agent.py). On by default; set to 0 to skip it.
 TITLE_ABSTRACT_SCREENING = os.getenv("TITLE_ABSTRACT_SCREENING", "1").strip().lower() in ("1", "true", "yes", "on")
 SCREENING_WORKERS = int(os.getenv("SCREENING_WORKERS", "8"))
+# Records per screening LLM call (the deep PubMed search can return thousands).
+SCREENING_BATCH_SIZE = int(os.getenv("SCREENING_BATCH_SIZE", "20"))
 FULL_TEXT_FETCH_BUDGET = int(os.getenv("FULL_TEXT_FETCH_BUDGET", "40"))
 # Hard wall-clock cap (seconds) on how long fetch_fulltext_node's retrieval
 # cascade may spend on a single paper. Each paper's cascade runs in its own
@@ -142,6 +153,21 @@ USE_LLM_SEARCH_QUERY_VARIANTS = (
 SEARCH_QUERY_VARIANT_MODEL = os.getenv("SEARCH_QUERY_VARIANT_MODEL", "openai/gpt-5.6-sol")
 if SEARCH_QUERY_VARIANT_MODEL not in ENABLED_MODELS:
     SEARCH_QUERY_VARIANT_MODEL = AVAILABLE_MODELS[0]["id"]   # see ENABLED_MODELS above
+# Deep PubMed search (utils/deep_pubmed_search.py): one Cochrane-style query (condition AND intervention AND RCT
+# filter, MeSH + free text) written by the search-query LLM and checked by PubMed, taking ALL its records instead of
+# the top MAX_PAPERS_PER_QUERY. Off by default: it adds hundreds to thousands of records per review, which a full run
+# would send to the full-text stage.
+DEEP_PUBMED_SEARCH = os.getenv("DEEP_PUBMED_SEARCH", "false").strip().lower() in {"1", "true", "yes", "on"}
+DEEP_PUBMED_MAX_RECORDS = int(os.getenv("DEEP_PUBMED_MAX_RECORDS", "20000"))
+# Per-run opt-in (dashboard checkbox "exhaustive PubMed search"): such a run also uses the deep PubMed search
+# and reads at most this many full texts, even when FULL_TEXT_FETCH_BUDGET is unlimited (-1).
+EXHAUSTIVE_FULL_TEXT_BUDGET = int(os.getenv("EXHAUSTIVE_FULL_TEXT_BUDGET", "100"))
+# Embase search (utils/embase_search.py): an Embase.com-syntax query (Emtree + free text + Cochrane Embase RCT filter)
+# written by the search-query LLM and run through Elsevier's Embase API. It runs only when an Embase API key is given:
+# per run in the dashboard box, or server-wide here. EMBASE_INSTTOKEN is the optional institutional token.
+EMBASE_API_KEY = os.getenv("EMBASE_API_KEY", "").strip()
+EMBASE_INSTTOKEN = os.getenv("EMBASE_INSTTOKEN", "").strip()
+EMBASE_MAX_RECORDS = int(os.getenv("EMBASE_MAX_RECORDS", "20000"))
 DEEP_RESEARCH_MODEL = os.getenv("DEEP_RESEARCH_MODEL", "openai/gpt-5.6-sol")
 DEEP_RESEARCH_MAX_TOOL_CALLS = int(os.getenv("DEEP_RESEARCH_MAX_TOOL_CALLS", "10"))
 DEEP_RESEARCH_TIMEOUT_SECONDS = int(os.getenv("DEEP_RESEARCH_TIMEOUT_SECONDS", "240"))

@@ -1,0 +1,27 @@
+{
+  "query": "(\"Atorvastatin\"[Mesh] OR atorvastatin*[tiab] OR \"atorvastatin calcium\"[tiab] OR \"atorvastatin calcium trihydrate\"[tiab] OR \"CI-981\"[tiab] OR \"CI 981\"[tiab] OR CI981[tiab] OR Lipitor[tiab] OR Sortis[tiab] OR Tahor[tiab] OR Zarator[tiab] OR Atorlip[tiab] OR Atorva[tiab] OR Atoris[tiab] OR Storvas[tiab] OR Lipicure[tiab] OR Atorcor[tiab] OR Cardyl[tiab] OR Liptonorm[tiab] OR Torvacard[tiab]) AND ((randomized controlled trial[pt] OR controlled clinical trial[pt] OR randomized[tiab] OR placebo[tiab] OR drug therapy[sh] OR randomly[tiab] OR trial[tiab] OR groups[tiab]) NOT (animals[mh] NOT humans[mh]))",
+  "count": 6902,
+  "not_found": [
+    "Torvacard"
+  ],
+  "blocks": {
+    "population": "",
+    "intervention": "(\"Atorvastatin\"[Mesh] OR atorvastatin*[tiab] OR \"atorvastatin calcium\"[tiab] OR \"atorvastatin calcium trihydrate\"[tiab] OR \"CI-981\"[tiab] OR \"CI 981\"[tiab] OR CI981[tiab] OR Lipitor[tiab] OR Sortis[tiab] OR Tahor[tiab] OR Zarator[tiab] OR Atorlip[tiab] OR Atorva[tiab] OR Atoris[tiab] OR Storvas[tiab] OR Lipicure[tiab] OR Atorcor[tiab] OR Cardyl[tiab] OR Liptonorm[tiab] OR Torvacard[tiab])",
+    "design": "(randomized controlled trial[pt] OR controlled clinical trial[pt] OR randomized[tiab] OR placebo[tiab] OR drug therapy[sh] OR randomly[tiab] OR trial[tiab] OR groups[tiab]) NOT (animals[mh] NOT humans[mh])"
+  },
+  "notes": "Replaced the invalid MeSH heading with \"Atorvastatin\"[Mesh] and removed the terms PubMed reported as unfound. The broad adult population block was omitted. Comparator and withdrawal/adverse-effect outcome terms were not included, and no date or language limits were applied.",
+  "first_attempt": {
+    "query": "(\"Atorvastatin Calcium\"[Mesh] OR atorvastatin*[tiab] OR \"atorvastatin calcium\"[tiab] OR \"atorvastatin calcium trihydrate\"[tiab] OR \"CI-981\"[tiab] OR CI981[tiab] OR Lipitor[tiab] OR Sortis[tiab] OR Tahor[tiab] OR Zarator[tiab] OR Totalip[tiab] OR Torvast[tiab] OR Atorlip[tiab] OR Atorva[tiab] OR Aztor[tiab] OR Storvas[tiab] OR Lipicure[tiab] OR Atocor[tiab] OR Atorcor[tiab] OR Cardyl[tiab]) AND ((randomized controlled trial[pt] OR controlled clinical trial[pt] OR randomized[tiab] OR placebo[tiab] OR drug therapy[sh] OR randomly[tiab] OR trial[tiab] OR groups[tiab]) NOT (animals[mh] NOT humans[mh]))",
+    "count": 6235,
+    "not_found": [
+      "\"Atorvastatin Calcium\"[Mesh]",
+      "Totalip",
+      "Torvast",
+      "Aztor",
+      "Atocor"
+    ]
+  },
+  "revised": true,
+  "n_fetched": 6902,
+  "model": "openai/gpt-5.6-sol"
+}

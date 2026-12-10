@@ -1,0 +1,38 @@
+{
+  "research_question": "Among family caregivers of people with schizophrenia or related psychosis, what is the effect of a structured family-based intervention (including psychoeducation, family support groups, family therapy, or another structured programme for relatives), compared with standard care or treatment as usual, on validated caregiver-burden scores at the first post-intervention assessment occurring no more than one month after the intervention ended?",
+  "treatment_label": "Structured family-based intervention for relatives of people with schizophrenia or related psychosis",
+  "control_label": "Standard care or treatment as usual for the patient and family, with no active family intervention",
+  "outcome_description": "Family caregiver burden measured with a validated burden scale, using the first assessment after the intervention ended that falls within one month. Extract the end-of-intervention mean, SD, and number of family caregivers in each arm; if only change from baseline is reported, use mean change and SD of change for both arms and identify the analysis as change-score based, without mixing end values and change scores across arms. Select one burden measure per trial, preferring the total burden score, and use the main caregiver when several caregivers are reported. Higher scores are harmonised to indicate greater burden; reverse the sign of any oppositely oriented scale. Convert SE/SEM to SD using SD = SE \u00d7 sqrt(n), checking table footnotes to determine whether \u00b1 denotes SD or SE. Use the randomised or analysed denominator as reported. Assign arms from treatment descriptions rather than column position. For multi-arm trials, retain the standard-care arm and combine eligible family-intervention arms into one group using standard formulas. Pool raw mean differences in burden-scale points, defined as intervention minus control, so MD < 0 favours the family intervention. Use a fixed-effect model when available; otherwise use a random-effects model. Do not include assessments later than one month or outcomes such as relapse, patient symptoms, patient functioning, family knowledge, expressed emotion, family coping, or any other construct.",
+  "positive_direction": "For sign-harmonised standardized effects, a positive Hedges g would mean lower caregiver burden with the family intervention than with standard care; for the explicitly requested raw mean difference (intervention minus control), the equivalent favourable result is MD < 0.",
+  "higher_score_is_worse": true,
+  "search_queries": [
+    "schizophrenia psychosis family intervention caregiver burden randomized trial",
+    "schizophrenia family psychoeducation caregiver burden controlled trial",
+    "psychosis family therapy support group caregiver burden randomised"
+  ],
+  "inclusion_criteria": [
+    "Randomised controlled trials, including individually randomised, cluster-randomised, or randomised cross-over trials where eligible parallel-period data can be isolated, involving families or family caregivers of people with schizophrenia or related psychosis.",
+    "Trials comparing psychoeducation, family support groups, family therapy, or another structured programme delivered to relatives against standard care or treatment as usual without another active family intervention.",
+    "Trials reporting a validated quantitative family-caregiver burden measure for the main caregiver at the first post-intervention assessment within one month of programme completion, with sufficient arm-level data to calculate a mean difference or data obtainable from study authors."
+  ],
+  "exclusion_criteria": [
+    "Not an original empirical study: systematic reviews, meta-analyses, editorials, opinion pieces, protocols without results, and theoretical papers are excluded.",
+    "No eligible comparison between a family-based intervention and standard care or treatment as usual; this includes single-arm studies and trials whose control group receives another active family intervention.",
+    "No quantitative caregiver-burden outcome data capable of producing an effect size, such as means with SDs or convertible SEs/SEMs, relevant t/F statistics, or other sufficient numerical data; studies reporting only patient outcomes or only relapse, symptoms, functioning, family knowledge, expressed emotion, coping, or other non-burden outcomes are excluded.",
+    "Completely unrelated to structured family interventions for relatives of people with schizophrenia or related psychosis, or not randomised; burden assessments only beyond one month after intervention completion are also ineligible for this analysis."
+  ],
+  "moderators_to_extract": [
+    "family-intervention type (psychoeducation, support group, family therapy, or other structured programme)",
+    "intervention format and intensity (individual-family vs multifamily/group; number and duration of sessions)",
+    "psychosis diagnosis and illness stage (schizophrenia-spectrum composition; first episode vs established illness)",
+    "burden scale and score type used (total vs subscale; end value vs change score)",
+    "timing of the eligible assessment after intervention completion",
+    "risk-of-bias features and randomisation unit (individual vs cluster)"
+  ],
+  "search_start_year": 1960,
+  "effect_size_note": "Target estimand is the raw mean difference in validated caregiver-burden scale points, calculated as intervention minus control. Thus MD < 0 indicates less burden and favours intervention. Because raw MD assumes a common scale or directly comparable scale points, do not combine numerically non-equivalent burden instruments in a single MD pool; form instrument-specific MD syntheses where necessary. Prefer total burden scores. Use end values for both arms unless only change scores are available for both arms; label change-score analyses and never mix score types between arms. Apply a fixed-effect model when available, otherwise random effects. For multi-arm studies, combine eligible intervention arms and include the standard-care arm once. Account for cluster randomisation using an effective sample size or reported cluster-adjusted estimate where required.",
+  "target_effect_measure": "MD",
+  "methodology_effect_measure_hint": null,
+  "split_by_timepoint": false,
+  "single_outcome_target": "family caregiver burden"
+}

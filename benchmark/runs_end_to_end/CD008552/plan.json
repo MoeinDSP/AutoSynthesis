@@ -1,0 +1,38 @@
+{
+  "research_question": "Among children, what is the short-term effect (measured less than 12 months after intervention completion) of a child-feeding intervention, compared with a no-intervention control, on children's vegetable intake?",
+  "treatment_label": "Child-feeding intervention",
+  "control_label": "No-intervention control",
+  "outcome_description": "Children's vegetable intake assessed at a short-term follow-up occurring less than 12 months after intervention completion, using any quantitative intake measure (for example grams, servings, frequency, or a validated vegetable-intake score). Where a study reports multiple eligible short-term follow-ups, apply a prespecified rule to avoid double-counting participants, preferably selecting the follow-up closest to but still less than 12 months after intervention completion. Longer-term follow-up data (12 months or more after intervention completion) are not included in this outcome.",
+  "positive_direction": "A positive standardized mean difference means that the child-feeding intervention increased children's vegetable intake relative to no intervention.",
+  "higher_score_is_worse": false,
+  "search_queries": [
+    "child feeding intervention vegetable intake children trial",
+    "vegetable consumption children feeding program controlled experiment",
+    "child vegetable intake feeding intervention randomized trial"
+  ],
+  "inclusion_criteria": [
+    "Original studies of children, or child-caregiver/family settings, evaluating a child-feeding intervention intended to influence children's feeding, diet, or vegetable consumption and reporting children's vegetable intake less than 12 months after intervention completion.",
+    "Eligible designs are randomised controlled trials (individually randomised, cluster-randomised, or cross-over trials) and quasi-randomised trials comparing the intervention with a no-intervention control.",
+    "Studies reporting a quantitative measure of children's vegetable intake with sufficient information to calculate or obtain a standardized mean difference."
+  ],
+  "exclusion_criteria": [
+    "Not an original empirical study; systematic reviews, meta-analyses, editorials, opinion pieces, and theoretical papers are excluded.",
+    "No comparison between a child-feeding intervention and a no-intervention control condition.",
+    "No quantitative outcome data that can produce an effect size; studies lacking extractable means and SDs, t/F-values, proportions, odds ratios, or equivalent convertible statistics are excluded.",
+    "Completely unrelated to child-feeding interventions or children's vegetable intake; follow-up observations made 12 months or more after intervention completion are also excluded from this short-term outcome."
+  ],
+  "moderators_to_extract": [
+    "Intervention type and components (for example repeated exposure, caregiver education, school-based feeding, or multicomponent program)",
+    "Intervention setting (home, school, childcare, clinic, or community)",
+    "Child age or developmental stage",
+    "Follow-up interval after intervention completion",
+    "Study design and randomisation unit (individual, cluster, cross-over, or quasi-randomised)",
+    "Vegetable-intake measurement method (direct observation/weighed intake, dietary recall, food-frequency questionnaire, or other scale)"
+  ],
+  "search_start_year": 1990,
+  "effect_size_note": "Pool eligible short-term vegetable-intake outcomes as standardized mean differences because instruments and units differ. Orient all measures so higher values indicate greater vegetable intake, apply small-sample correction where appropriate, and account for clustering or cross-over dependence in the variance. Use one independent effect per study/comparison in the primary pool; if multiple eligible vegetable measures are reported at the selected follow-up, use a prespecified hierarchy favoring direct or weighed intake over recalls, questionnaires, or proxy scales, or combine correlated measures when sufficient information is available.",
+  "target_effect_measure": "SMD",
+  "methodology_effect_measure_hint": null,
+  "split_by_timepoint": false,
+  "single_outcome_target": "children's vegetable intake"
+}

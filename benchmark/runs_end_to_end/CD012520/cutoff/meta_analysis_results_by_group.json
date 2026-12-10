@@ -1,0 +1,73 @@
+[
+  {
+    "outcome_group_key": "adherence to evidence-based acute stroke care recommendations::measure=OR",
+    "outcome_family": "adherence to evidence-based acute stroke care recommendations",
+    "comparison_family": null,
+    "follow_up_timepoint": null,
+    "label": "adherence to evidence-based acute stroke care recommendations",
+    "k": 9,
+    "n_total": 15463,
+    "study_ids": [
+      "study_7",
+      "study_8",
+      "study_9",
+      "study_10",
+      "study_1",
+      "study_2",
+      "study_3",
+      "study_5",
+      "study_11"
+    ],
+    "insufficient_data": false,
+    "single_effect_g": null,
+    "result": {
+      "pooled_g": 2.074524536045695,
+      "pooled_effect": 2.074524536045695,
+      "pooled_se": 0.2689478455521443,
+      "ci_lower": 1.2245873096677264,
+      "ci_upper": 3.5143693035846826,
+      "z_value": 2.7132843792559127,
+      "p_value": 0.006661990781045679,
+      "tau_squared": 0.534856,
+      "tau": 0.7313,
+      "i_squared": 98.11,
+      "h_squared": 53.034,
+      "q_statistic": 108.752,
+      "q_df": 7,
+      "q_p_value": 0.0,
+      "k": 8,
+      "n_total": 13829,
+      "method": "REML",
+      "effect_measure": "RR",
+      "computation_scale": "RR",
+      "effect_measure_source": "explicit_user_request",
+      "effect_measure_conflict": "user requested RR, but the paper(s) explicitly report OR -- user request kept as authoritative; 1 row(s) excluded from native RR pooling for lacking raw inputs: ['study_11']",
+      "favors_treatment": null
+    },
+    "effect_measure": "RR",
+    "computation_scale": "RR",
+    "effect_measure_source": "explicit_user_request",
+    "effect_measure_conflict": "user requested RR, but the paper(s) explicitly report OR -- user request kept as authoritative; 1 row(s) excluded from native RR pooling for lacking raw inputs: ['study_11']",
+    "split_reason": "rows in this outcome group report incompatible effect measures (OR, RR); auto-split and pooled separately rather than mixed on a common fallback scale"
+  },
+  {
+    "outcome_group_key": "adherence to evidence-based acute stroke care recommendations::measure=RR",
+    "outcome_family": "adherence to evidence-based acute stroke care recommendations",
+    "comparison_family": null,
+    "follow_up_timepoint": null,
+    "label": "adherence to evidence-based acute stroke care recommendations",
+    "k": 1,
+    "n_total": 17641,
+    "study_ids": [
+      "study_4"
+    ],
+    "insufficient_data": true,
+    "single_effect_g": 0.173557,
+    "result": null,
+    "effect_measure": "RR",
+    "computation_scale": "RR",
+    "effect_measure_source": "explicit_user_request",
+    "effect_measure_conflict": null,
+    "split_reason": "rows in this outcome group report incompatible effect measures (OR, RR); auto-split and pooled separately rather than mixed on a common fallback scale"
+  }
+]

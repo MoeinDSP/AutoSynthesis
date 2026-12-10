@@ -1,0 +1,38 @@
+{
+  "research_question": "Among participants with uremic pruritus, what is the effect of kappa-opioid agonists (including difelikefalin, nalbuphine, nalfurafine, and other eligible agents), pooled as one drug class, compared with placebo on pruritus severity measured using a 0\u201310 cm visual analogue scale in parallel-group studies?",
+  "treatment_label": "Kappa-opioid agonist drug class (all eligible agents pooled together)",
+  "control_label": "Placebo",
+  "outcome_description": "Pruritus severity measured on a 0\u201310 cm visual analogue scale (VAS), analyzed as a continuous outcome; lower raw scores indicate less severe pruritus and a better outcome.",
+  "positive_direction": "A positive pooled effect means lower pruritus severity on the 0\u201310 cm VAS with a kappa-opioid agonist than with placebo, and therefore favors the kappa-opioid agonist class.",
+  "higher_score_is_worse": true,
+  "search_queries": [
+    "uremic pruritus kappa opioid agonist placebo trial",
+    "difelikefalin nalbuphine nalfurafine uremic pruritus controlled study",
+    "chronic kidney disease pruritus kappa agonist parallel group experiment"
+  ],
+  "inclusion_criteria": [
+    "Parallel-group randomized controlled trials (individually randomized or cluster-randomized) and quasi-randomized trials comparing an eligible kappa-opioid agonist with placebo; crossover-design studies are not eligible.",
+    "Participants with uremic pruritus associated with chronic kidney disease, including dialysis and non-dialysis populations.",
+    "Studies reporting quantitative pruritus severity on a 0\u201310 cm VAS, or data that can be validly converted to that scale and used to estimate a between-group mean difference."
+  ],
+  "exclusion_criteria": [
+    "Not an original empirical study; systematic reviews, meta-analyses, editorials, opinion pieces, theoretical papers, protocols without results, and other non-empirical reports are excluded.",
+    "No comparison between a kappa-opioid agonist treatment condition and a placebo control condition.",
+    "No quantitative outcome data capable of producing an effect size; usable means and SDs, change-score data, t/F statistics, proportions, odds ratios, or equivalent convertible information are required.",
+    "Completely unrelated to kappa-opioid agonist treatment of uremic pruritus, or uses an ineligible crossover design."
+  ],
+  "moderators_to_extract": [
+    "Specific kappa-opioid agonist used",
+    "Dose and route of administration",
+    "Treatment duration and outcome-assessment time point",
+    "Dialysis status and modality",
+    "Baseline pruritus severity",
+    "Randomization unit and risk-of-bias profile"
+  ],
+  "search_start_year": 1990,
+  "effect_size_note": "Pool all eligible kappa-opioid agonists as one treatment class rather than estimating drug-specific subgroups. Use the mean difference on the common 0\u201310 cm VAS and orient effects so positive values favor treatment despite lower raw scores being better. Include parallel-group data only and exclude crossover-design studies. Use a random-effects primary model; do not conduct or include the fixed-effect sensitivity analysis specified as separate in the review. Prefer change-from-baseline or endpoint data according to a prespecified hierarchy and avoid double-counting shared placebo groups or multiple eligible treatment arms.",
+  "target_effect_measure": "MD",
+  "methodology_effect_measure_hint": null,
+  "split_by_timepoint": false,
+  "single_outcome_target": "pruritus severity"
+}

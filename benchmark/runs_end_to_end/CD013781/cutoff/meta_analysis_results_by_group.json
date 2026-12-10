@@ -1,0 +1,47 @@
+[
+  {
+    "outcome_group_key": "all-cause mortality",
+    "outcome_family": "all-cause mortality",
+    "comparison_family": null,
+    "follow_up_timepoint": "Early postoperative (through 30 days)",
+    "label": "all-cause mortality",
+    "k": 3,
+    "n_total": 360,
+    "study_ids": [
+      "study_1",
+      "study_4",
+      "study_5"
+    ],
+    "insufficient_data": false,
+    "single_effect_g": null,
+    "result": {
+      "pooled_g": 0.31433200363534786,
+      "pooled_effect": 0.31433200363534786,
+      "pooled_se": 0.41884397191169637,
+      "ci_lower": 0.13831458104343042,
+      "ci_upper": 0.7143470179647071,
+      "z_value": -2.7630945957269564,
+      "p_value": 0.005725616997474154,
+      "tau_squared": 0.0,
+      "tau": 0.0,
+      "i_squared": 0.0,
+      "h_squared": 1.0,
+      "q_statistic": 0.007,
+      "q_df": 2,
+      "q_p_value": 0.9967,
+      "k": 3,
+      "n_total": 360,
+      "method": "REML",
+      "effect_measure": "RR",
+      "computation_scale": "RR",
+      "effect_measure_source": "explicit_user_request",
+      "effect_measure_conflict": null,
+      "favors_treatment": null
+    },
+    "effect_measure": "RR",
+    "computation_scale": "RR",
+    "effect_measure_source": "explicit_user_request",
+    "effect_measure_conflict": null,
+    "split_reason": null
+  }
+]

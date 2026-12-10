@@ -1,0 +1,38 @@
+{
+  "research_question": "Among people of any age requiring a peripherally inserted central catheter (PICC), what is the effect of PICCs without a valve, compared with PICCs incorporating proximal or distal integrated valve technology, on the risk of catheter occlusion during catheter dwell time? The dichotomous endpoint is the number of participants or catheters experiencing at least one occlusion; where a trial includes multiple eligible valved-catheter arms, those arms will be combined to form a single comparator.",
+  "treatment_label": "PICC without a valve (no-valve PICC)",
+  "control_label": "PICC with integrated valve technology (proximal or distal valve; multiple eligible valved arms combined)",
+  "outcome_description": "Catheter occlusion during the PICC dwell time, measured dichotomously as the number of participants or catheters with at least one catheter occlusion out of the corresponding number assessed. Use the study's reported analysis unit and avoid mixing participant-level and catheter-level denominators without appropriate handling. Do not pool catheter failure, venous thromboembolism, infection, breakage, or any other outcome.",
+  "positive_direction": "A positive standardized effect, if calculated for harmonization, means that no-valve PICCs reduce catheter occlusion compared with integrated-valve PICCs; for the requested risk ratio, RR < 1 favors no-valve PICCs and RR > 1 favors valved PICCs.",
+  "higher_score_is_worse": true,
+  "search_queries": [
+    "peripherally inserted central catheter valve no valve occlusion randomized trial",
+    "PICC proximal distal integrated valve catheter occlusion controlled comparison",
+    "valved nonvalved PICC occlusion trial quantitative outcome"
+  ],
+  "inclusion_criteria": [
+    "Randomised controlled trials (individually randomised, cluster-randomised, or cross-over) and quasi-randomised trials that assign eligible PICCs or participants to a no-valve PICC versus a PICC with an integrated proximal or distal valve.",
+    "People of any age and in any clinical setting who require a PICC, with no restriction by diagnosis, indication, dwell duration, or inpatient/outpatient status.",
+    "Studies reporting the number of participants or catheters with catheter occlusion during catheter dwell time, with sufficient group-specific quantitative data to calculate a risk ratio."
+  ],
+  "exclusion_criteria": [
+    "Not an original empirical study: systematic reviews, meta-analyses, editorials, opinion pieces, theoretical papers, protocols without results, and other non-empirical reports are excluded.",
+    "No comparison between a no-valve PICC treatment condition and an integrated-valve PICC control condition; this includes single-arm studies and studies comparing only different valved devices.",
+    "No quantitative outcome data that can produce an effect size; eligible data include group-specific event counts and denominators, proportions, odds ratios, or other statistics permitting recovery of a 2\u00d72 table (and, where applicable, means plus SDs or t/F-values), but catheter-occlusion data must ultimately support a dichotomous risk ratio.",
+    "Completely unrelated to the research topic, including comparisons that differ only in catheter material, tip design, or taper, and reports limited to catheter failure, venous thromboembolism, infection, breakage, or outcomes other than catheter occlusion."
+  ],
+  "moderators_to_extract": [
+    "Valve location (proximal versus distal)",
+    "Age group (neonatal, pediatric, adult, or mixed)",
+    "Clinical setting and indication for PICC use",
+    "Unit of analysis (participant versus catheter) and whether repeated catheters per participant were possible",
+    "Catheter dwell time or follow-up duration",
+    "Study design and randomisation unit (individual, catheter, cluster, cross-over, or quasi-randomised)"
+  ],
+  "search_start_year": 1970,
+  "effect_size_note": "Pool dichotomous catheter-occlusion data as risk ratios comparing no-valve with valved PICCs. For trials with more than one eligible valved-catheter arm, sum events and denominators across those arms to create one comparator, taking care not to double-count any shared participants. Use the longest or complete catheter-dwell observation reported for each trial as the single endpoint, without pooling other outcomes. Preserve the reported analysis unit (participants or catheters), assess unit-of-analysis issues where multiple catheters occur within participants, and use an appropriate continuity correction for zero cells; studies with zero occlusions in both groups are non-informative for conventional RR estimation and should be described separately or handled with a method explicitly capable of retaining double-zero studies.",
+  "target_effect_measure": "RR",
+  "methodology_effect_measure_hint": null,
+  "split_by_timepoint": false,
+  "single_outcome_target": "catheter occlusion"
+}

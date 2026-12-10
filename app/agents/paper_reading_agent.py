@@ -24,6 +24,7 @@ import requests as _requests
 from config import (
     DOWNLOADED_PDF_DIR,
     FULL_TEXT_FETCH_BUDGET,
+    EXHAUSTIVE_FULL_TEXT_BUDGET,
     FULL_TEXT_PER_PAPER_TIMEOUT_SECONDS,
     FULL_TEXT_USE_BROWSER_FALLBACKS,
     FULL_TEXT_USE_DATABASE_FALLBACKS,
@@ -1036,6 +1037,12 @@ def fetch_fulltext_node(state: GraphState) -> dict:
         os.makedirs(_pdf_output_dir(output_dir), exist_ok=True)
     fetched = 0
     attempted = 0
+    # A run with the opt-in exhaustive search screens many more records: cap its full-text reads.
+    budget = FULL_TEXT_FETCH_BUDGET
+    plan = state.get("plan")
+    exhaustive = plan.get("exhaustive_search") if isinstance(plan, dict) else getattr(plan, "exhaustive_search", False)
+    if exhaustive and (budget < 0 or budget > EXHAUSTIVE_FULL_TEXT_BUDGET):
+        budget = EXHAUSTIVE_FULL_TEXT_BUDGET
     kept: List[PaperRecord] = []
     no_fulltext: List[str] = []  # paper_ids dropped because no full text could be found
     no_fulltext_reasons: dict[str, str] = {}
@@ -1047,15 +1054,15 @@ def fetch_fulltext_node(state: GraphState) -> dict:
 
         pid = paper.id
 
-        if FULL_TEXT_FETCH_BUDGET >= 0 and attempted >= FULL_TEXT_FETCH_BUDGET:
+        if budget >= 0 and attempted >= budget:
             no_fulltext.append(pid)
             no_fulltext_reasons[pid] = (
                 f"full-text fetch budget exhausted before attempt "
-                f"(budget={FULL_TEXT_FETCH_BUDGET})"
+                f"(budget={budget})"
             )
             logger.info(
                 f"[FetchFulltext] [{pid}] skipped — full-text fetch budget "
-                f"exhausted ({FULL_TEXT_FETCH_BUDGET} attempted)."
+                f"exhausted ({budget} attempted)."
             )
             continue
 
@@ -1115,7 +1122,7 @@ def fetch_fulltext_node(state: GraphState) -> dict:
 
     logger.info(
         f"[FetchFulltext] {fetched}/{len(papers)} papers got full text "
-        f"({attempted} fetch attempts, budget={FULL_TEXT_FETCH_BUDGET}; "
+        f"({attempted} fetch attempts, budget={budget}; "
         f"{len(no_fulltext)} dropped — no full text available or budgeted out)."
     )
     return {

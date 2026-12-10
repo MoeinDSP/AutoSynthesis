@@ -1,0 +1,38 @@
+{
+  "research_question": "Among children with otitis media with effusion (OME), what is the effect of intranasal corticosteroids (including mometasone, beclomethasone, budesonide, or fluticasone), given alone or with co-treatments administered equally in both arms, compared with no steroid treatment or the same co-treatment alone, on persistent middle ear effusion at the first assessment up to 1 month (operationally no later than 6 weeks) after treatment begins?",
+  "treatment_label": "Intranasal corticosteroid, alone or with an equally administered co-treatment",
+  "control_label": "No steroid/no treatment, or the same co-treatment alone (excluding placebo nasal spray controls)",
+  "outcome_description": "Binary persistence of middle ear effusion at the first post-baseline assessment occurring no later than 6 weeks after treatment initiation, extracted as events and total participants or ears in each arm. Persistence includes effusion still present, type-B tympanogram, type-C2 or non-type-A tympanogram when defined by the study as failure, not cured, no improvement, or persistent effusion. When resolution, cure, improvement, type-A tympanogram, or complete clearance is reported, derive persistence as total minus resolved. For ordinal or multi-category headline outcomes, seek arm-level tympanogram or cure/no-cure tables and derive persistence rather than excluding the study. Prefer child-level data; when only ear-level data are reported, sum events and totals across right and left ears and never select one ear alone. Pool the risk ratio using a random-effects model, with RR below 1 indicating less persistence and therefore benefit from intranasal steroids.",
+  "positive_direction": "A positive standardized effect direction means fewer children or ears have persistent middle ear effusion in the intranasal-steroid arm than in the matched no-steroid control arm (favours intranasal steroids); for the requested risk-ratio analysis, the corresponding beneficial result is RR < 1.",
+  "higher_score_is_worse": true,
+  "search_queries": [
+    "intranasal corticosteroid otitis media with effusion children randomized trial",
+    "mometasone beclomethasone budesonide fluticasone glue ear controlled trial",
+    "nasal steroid middle ear effusion pediatric tympanogram treatment comparison"
+  ],
+  "inclusion_criteria": [
+    "Randomised controlled trials (individually randomised, cluster-randomised, or cross-over) and quasi-randomised trials enrolling children with OME; for cross-over studies, use eligible pre-cross-over data where available.",
+    "Trials comparing an intranasal corticosteroid with no steroid/no treatment, or comparing the steroid plus a co-treatment against the same co-treatment alone, provided the control is not a placebo nasal spray; in multi-arm trials, retain only the intranasal-steroid arm and the matched no-steroid arm receiving the same co-treatment.",
+    "Trials reporting, or permitting derivation of, arm-level event counts and totals for persistent middle ear effusion at the first assessment no later than 6 weeks after treatment begins, whether measured per child or across both ears combined."
+  ],
+  "exclusion_criteria": [
+    "Not an original empirical study: systematic reviews, meta-analyses, editorials, opinion pieces, theoretical papers, protocols without results, and other non-empirical reports are excluded; completely unrelated studies, including those not concerning childhood OME, are also excluded.",
+    "No eligible comparison between an intranasal-steroid treatment and a matched no-steroid control condition; specifically exclude oral/systemic steroid trials, placebo nasal-spray controls, and comparisons in which co-treatments differ between the retained arms. In multi-arm studies, ignore oral-steroid, montelukast, antihistamine-only, and other unmatched active-treatment arms.",
+    "No quantitative outcome data capable of producing an effect size\u2014specifically, no usable or derivable events and totals, proportions, odds ratios, means and SDs, or t/F statistics\u2014and no obtainable arm-level persistence/resolution data from tympanogram or cure/no-cure categories.",
+    "No eligible persistence outcome at the first assessment through 6 weeks; exclude data reported only after 6 weeks and outcomes limited to hearing thresholds/air-bone gap, symptoms or parent-reported improvement, quality of life, or adverse events."
+  ],
+  "moderators_to_extract": [
+    "Intranasal corticosteroid molecule, dose, and treatment duration",
+    "Follow-up timing within the eligible window",
+    "Outcome definition or diagnostic criterion for persistence (e.g. type B, type C2/non-type-A, not cured)",
+    "Unit of analysis (children versus ears)",
+    "Presence and type of equally administered co-treatment",
+    "Randomisation design and risk-of-bias features"
+  ],
+  "search_start_year": 1960,
+  "effect_size_note": "Extract persistent-effusion events and totals for each retained arm and pool risk ratios with a random-effects model. Code persistence as the event, so RR < 1 favours intranasal steroids. If only resolution/improvement is reported, calculate persistence as total minus resolved/improved. Use the first assessment at no more than 6 weeks. Prefer child-level counts; if only ear-level results are available, sum right- and left-ear events and totals, recognizing the potential within-child dependence during risk-of-bias and sensitivity assessment. For eligible multi-arm trials, select only the intranasal-steroid arm and the no-steroid arm with identical co-treatment.",
+  "target_effect_measure": "RR",
+  "methodology_effect_measure_hint": null,
+  "split_by_timepoint": false,
+  "single_outcome_target": "persistent middle ear effusion"
+}

@@ -1,0 +1,38 @@
+{
+  "research_question": "Among non-pregnant adult women with a history of recurrent urinary tract infections, what is the effect of cranberry products (juice, capsules, tablets, or powder, at any dose), compared with placebo, no treatment, or another non-active control, on the risk of having at least one symptomatic, culture-verified UTI during the longest on-treatment follow-up?",
+  "treatment_label": "Cranberry products (juice, capsules, tablets, or powder, at any dose)",
+  "control_label": "Placebo, no treatment, or non-active control",
+  "outcome_description": "Dichotomous participant-level outcome: number of women with at least one symptomatic UTI confirmed by positive urine culture during the full study period (longest follow-up on treatment), divided by the number analysed in each arm. Use the paper's primary UTI definition combining symptoms with a positive culture. Use intention-to-treat denominators when reported; otherwise use the reported analysed sample and record which denominator was used. Do not convert episode counts or incidence rates to participant counts. For multi-arm trials, combine all eligible cranberry arms by summing events and participants; use only eligible placebo/no-treatment/non-active control arms, excluding other active-agent arms. Pool risk ratios with a random-effects model; RR below 1 favours cranberry.",
+  "positive_direction": "A positive standardized treatment effect means cranberry reduces the occurrence of symptomatic, culture-verified UTI compared with a non-active control; for the requested risk-ratio analysis, benefit is represented by RR < 1.",
+  "higher_score_is_worse": true,
+  "search_queries": [
+    "cranberry recurrent urinary tract infection women randomized trial",
+    "cranberry juice capsules recurrent UTI placebo controlled women",
+    "cranberry products symptomatic culture verified UTI randomised women"
+  ],
+  "inclusion_criteria": [
+    "Randomised controlled trials, including individually randomised, cluster-randomised, or randomised cross-over trials where eligible comparative data can be extracted, comparing cranberry with placebo, no treatment, or a non-active control.",
+    "Women with a history of recurrent UTIs (for example, at least two episodes in one year or at least three in two years), whether currently infected or infection-free at baseline, receiving cranberry juice, capsules, tablets, or powder at any dose.",
+    "Reports participant-level quantitative data for at least one symptomatic, culture-verified UTI during study follow-up in an eligible cranberry arm and an eligible non-active control arm."
+  ],
+  "exclusion_criteria": [
+    "Not an original empirical study: systematic reviews, meta-analyses, editorials, opinion pieces, protocols without results, and theoretical papers are excluded.",
+    "No eligible comparison between cranberry treatment and placebo, no treatment, or a non-active control; this includes cranberry-versus-antibiotic or cranberry-versus-probiotic trials with no eligible non-active control arm.",
+    "No quantitative participant-level outcome data capable of producing an effect size (arm-level events and totals, or other usable data such as means with SDs, t/F values, proportions, or odds ratios); studies reporting only UTI episode counts or incidence rates are excluded because these must not be converted to participant counts.",
+    "Completely unrelated to the review topic, or conducted only in excluded populations (children, pregnant women, institutionalised older people, or people with neurogenic bladder or urinary catheters); also exclude outcomes limited to asymptomatic bacteriuria, bacteriuria alone, symptoms without culture confirmation when a culture-verified definition is available, adverse effects, adherence, dropouts, urinary E. coli counts, or antibiotic use."
+  ],
+  "moderators_to_extract": [
+    "Cranberry formulation (juice, capsule, tablet, or powder)",
+    "Cranberry dose and dosing frequency, including proanthocyanidin content when reported",
+    "Control type (placebo, no treatment, or other non-active control)",
+    "Baseline status (currently infected versus infection-free) and operational definition/frequency of recurrent UTI",
+    "Length of on-treatment follow-up",
+    "Risk-of-bias features, including allocation concealment, blinding, attrition, and use of intention-to-treat versus analysed-sample denominators"
+  ],
+  "search_start_year": 1970,
+  "effect_size_note": "Primary synthesis: random-effects risk ratio using participant-level events and totals. RR < 1 indicates fewer women with at least one symptomatic, culture-verified UTI in the cranberry arm. Use intention-to-treat data when available; otherwise use the reported analysed sample and identify it explicitly. Use the total over the longest on-treatment follow-up rather than separate time points. Combine multiple eligible cranberry arms by summing events and totals; exclude arms receiving another active agent. Do not pool episode counts, incidence rates, asymptomatic bacteriuria, adverse effects, adherence, dropouts, urinary E. coli counts, or antibiotic use.",
+  "target_effect_measure": "RR",
+  "methodology_effect_measure_hint": null,
+  "split_by_timepoint": false,
+  "single_outcome_target": "symptomatic, culture-verified urinary tract infection"
+}

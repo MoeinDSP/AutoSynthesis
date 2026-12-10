@@ -1,0 +1,71 @@
+[
+  {
+    "outcome_group_key": "incidence of acute kidney injury::measure=RR",
+    "outcome_family": "incidence of acute kidney injury",
+    "comparison_family": null,
+    "follow_up_timepoint": null,
+    "label": "incidence of acute kidney injury",
+    "k": 7,
+    "n_total": 643,
+    "study_ids": [
+      "study_8",
+      "study_2",
+      "study_3",
+      "study_4",
+      "study_5",
+      "study_6",
+      "study_7"
+    ],
+    "insufficient_data": false,
+    "single_effect_g": null,
+    "result": {
+      "pooled_g": 0.8544345538191895,
+      "pooled_effect": 0.8544345538191895,
+      "pooled_se": 0.1771717686686869,
+      "ci_lower": 0.603767761956921,
+      "ci_upper": 1.2091708977537086,
+      "z_value": -0.8879257150954134,
+      "p_value": 0.37458071124911874,
+      "tau_squared": 0.084847,
+      "tau": 0.2913,
+      "i_squared": 42.79,
+      "h_squared": 1.748,
+      "q_statistic": 10.217,
+      "q_df": 6,
+      "q_p_value": 0.1158,
+      "k": 7,
+      "n_total": 643,
+      "method": "REML",
+      "effect_measure": "RR",
+      "computation_scale": "RR",
+      "effect_measure_source": "explicit_user_request",
+      "effect_measure_conflict": null,
+      "favors_treatment": null
+    },
+    "effect_measure": "RR",
+    "computation_scale": "RR",
+    "effect_measure_source": "explicit_user_request",
+    "effect_measure_conflict": null,
+    "split_reason": "rows in this outcome group report incompatible effect measures (HR, RR); auto-split and pooled separately rather than mixed on a common fallback scale"
+  },
+  {
+    "outcome_group_key": "incidence of acute kidney injury::measure=HR",
+    "outcome_family": "incidence of acute kidney injury",
+    "comparison_family": null,
+    "follow_up_timepoint": null,
+    "label": "incidence of acute kidney injury",
+    "k": 1,
+    "n_total": 603,
+    "study_ids": [
+      "study_1"
+    ],
+    "insufficient_data": true,
+    "single_effect_g": -0.005541,
+    "result": null,
+    "effect_measure": "RR",
+    "computation_scale": "RR",
+    "effect_measure_source": "explicit_user_request",
+    "effect_measure_conflict": "user requested RR, but the paper(s) explicitly report HR -- user request kept as authoritative; 1 row(s) excluded from native RR pooling for lacking raw inputs: ['study_1']",
+    "split_reason": "rows in this outcome group report incompatible effect measures (HR, RR); auto-split and pooled separately rather than mixed on a common fallback scale"
+  }
+]

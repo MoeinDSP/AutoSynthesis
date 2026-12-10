@@ -1,0 +1,38 @@
+{
+  "research_question": "Among trainees in randomised controlled trials, what is the effect of Mental Health First Aid (MHFA) training, compared with a waiting-list, no-training, or unrelated-activity control, on correct recognition of depression in a case vignette at the first follow-up occurring six months or longer after training?",
+  "treatment_label": "Mental Health First Aid (MHFA) training, including any eligible delivery format or MHFA variant",
+  "control_label": "Waiting-list control, no training, or an unrelated control activity",
+  "outcome_description": "Binary correct recognition of depression in a vignette: the participant names depression or an equivalent diagnostic label (for example, major depression), assessed by an open-ended response or closed choice. Extract the proportion or count correctly recognising depression in each arm at the first follow-up at or after six months; do not use immediate post-training outcomes. If several eligible follow-ups are reported, select the first at or after six months. Extract the log odds ratio and its standard error. Exclude recognition of other disorders and all other outcomes such as general knowledge, treatment beliefs, stigma, helping confidence or behaviour, and outcomes among recipients of help.",
+  "positive_direction": "A positive effect (log OR > 0; OR > 1) means that correct recognition of depression is more likely after MHFA training than under the control condition and therefore favours MHFA.",
+  "higher_score_is_worse": false,
+  "search_queries": [
+    "Mental Health First Aid depression recognition vignette randomized trial",
+    "MHFA depression identification controlled trial follow-up",
+    "Mental Health First Aid diagnostic recognition experiment quantitative outcome"
+  ],
+  "inclusion_criteria": [
+    "Randomised controlled trials only, including individually randomised and cluster-randomised trials, in which participants are allocated to MHFA training or an eligible control condition; cross-over trials are eligible only if uncontaminated pre-cross-over data meet the follow-up requirement.",
+    "Participants received MHFA training in any eligible format, and the comparator was a waiting list, no training, or an unrelated activity.",
+    "The study quantitatively assessed correct recognition of depression from a depression case vignette at a follow-up of at least six months and supplied, or permitted derivation of, an odds ratio and standard error; use the first assessment at or after six months."
+  ],
+  "exclusion_criteria": [
+    "Not an original empirical study: systematic reviews, meta-analyses, editorials, opinion pieces, theoretical papers, protocols without results, and other non-empirical reports are excluded.",
+    "No comparison between an MHFA treatment condition and an eligible control condition, including uncontrolled studies and single-group studies; non-randomised studies are also excluded.",
+    "No quantitative outcome data capable of producing an effect size: no usable means and standard deviations, t/F statistics, event counts or proportions, odds ratio, or equivalent information from which the depression-recognition effect and its uncertainty can be derived.",
+    "Completely unrelated to MHFA training or to correct recognition of depression in a depression vignette at follow-up of six months or longer; this includes studies reporting only other-disorder recognition, knowledge scores, beliefs, stigma, helping confidence or behaviour, immediate post-training outcomes, or outcomes among people receiving help."
+  ],
+  "moderators_to_extract": [
+    "Randomisation unit and design (individual versus cluster randomisation)",
+    "MHFA delivery format (for example face-to-face, e-learning, or blended)",
+    "Trainee population or setting (for example community, workplace, education, or health services)",
+    "Length of follow-up in months",
+    "Recognition assessment format (open-ended versus closed choice)",
+    "Effect-estimation method (author-reported adjusted OR, calculated binary OR, or OR converted from a continuous score)"
+  ],
+  "search_start_year": 2000,
+  "effect_size_note": "Use a random-effects meta-analysis of log odds ratios, then exponentiate the pooled estimate and confidence interval to report an OR. For arm-level binary data, calculate the OR and standard error from counts correct and numbers analysed in each arm; derive event counts from percentages where necessary. If the number analysed at follow-up is unclear, use the number randomised and flag this assumption. If an OR and 95% CI are reported, preferentially use the estimate adjusted for clustering or baseline and calculate SE(log OR) = [log(upper CI) - log(lower CI)]/(2 \u00d7 1.96). If only a continuous recognition score is available, calculate the SMD, convert it using log OR = SMD \u00d7 \u03c0/\u221a3, transform its standard error by the same multiplier, and explicitly flag the conversion. For trials with multiple eligible MHFA groups, combine training arms into one group by summing events and participants and compare that combined group with the control only once; for continuous data, use standard combined-group formulas before conversion. For cluster-randomised trials, use the authors' cluster-adjusted OR when reported; otherwise inflate the unadjusted log-OR standard error using the design effect, based on the reported or otherwise justifiably imputed intracluster correlation and average cluster size, and document assumptions. Apply an appropriate continuity correction if a study arm has zero events; studies with zero events in both arms do not provide a conventional OR and should be handled in sensitivity analysis rather than assigned an artificial effect. Use the first eligible follow-up at or after six months, without pooling multiple time points from the same trial. Assess heterogeneity with tau-squared and I-squared, inspect influence and outliers, and conduct sensitivity analyses for cluster adjustment, converted continuous outcomes, imputed denominators/ICC values, continuity corrections, and risk of bias where data permit. Assess risk of bias with RoB 2, including the cluster-randomised extension when applicable; examine small-study effects only if the number of studies is sufficient. Report study selection with a PRISMA 2020 flow diagram, document full-text exclusions, present study characteristics, and grade certainty of evidence using GRADE.",
+  "target_effect_measure": "OR",
+  "methodology_effect_measure_hint": null,
+  "split_by_timepoint": false,
+  "single_outcome_target": "correct recognition of depression"
+}

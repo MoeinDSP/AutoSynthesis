@@ -1,0 +1,38 @@
+{
+  "research_question": "Among young people aged up to 25 years in education settings who already show early signs or symptoms of suicide risk (such as current suicidal ideation or a history of self-harm), what is the effect of indicated interventions, compared with control conditions, on suicidal ideation measured immediately at the end of the intervention?",
+  "treatment_label": "Indicated interventions for young people with existing suicidal ideation, self-harm history, or other early suicide-risk symptoms in education settings",
+  "control_label": "Control condition (e.g., usual care, waitlist, attention control, minimal intervention, or no intervention)",
+  "outcome_description": "Suicidal ideation measured immediately at intervention completion (postintervention) using a validated continuous scale or other quantitative measure convertible to a standardised mean difference. Exclude measurements at 1\u20133 months, 4\u201312 months, and longest follow-up from this outcome. For multi-arm trials with multiple eligible indicated-intervention arms and one shared control, extract each eligible intervention-versus-control comparison as a separate row without merging or discarding intervention arms; account for the resulting shared-control dependence in the statistical analysis (preferably by a multilevel/robust-variance model or, if necessary, by appropriately splitting the shared control contribution). If a randomized trial reports only the total sample size and gives no group-specific allocation, assume an even allocation across randomized groups unless stated otherwise and explicitly flag this imputation.",
+  "positive_direction": "A positive Hedges' g means the indicated intervention produced a greater reduction in postintervention suicidal ideation than the control condition.",
+  "higher_score_is_worse": true,
+  "search_queries": [
+    "suicidal ideation indicated intervention school student randomized trial",
+    "self-harm suicide risk intervention college university controlled trial",
+    "youth suicidal ideation education setting prevention experiment outcome"
+  ],
+  "inclusion_criteria": [
+    "Participants are young people up to age 25 in a school, college, university, or other education setting who are already symptomatic or have early signs of suicide risk (e.g., suicidal ideation or self-harm history), and the intervention is indicated rather than universal or selective prevention; include mixed samples only when eligible data are separately extractable or the sample is substantively within the target age range.",
+    "Eligible designs are randomized controlled trials (individually randomized, cluster-randomized, or cross-over trials with usable eligible-period data) and quasi-randomized trials comparing an indicated intervention with a control condition.",
+    "The study reports suicidal ideation quantitatively at immediate postintervention, or reports sufficient information from which the immediate-postintervention effect can be obtained or calculated."
+  ],
+  "exclusion_criteria": [
+    "Not an original empirical study; systematic reviews, meta-analyses, editorials, opinion pieces, protocols without results, and theoretical papers are excluded.",
+    "No comparison between an eligible indicated-intervention condition and a control condition; this includes uncontrolled studies and studies solely of universal interventions or selective interventions for participants who are not yet symptomatic.",
+    "No quantitative immediate-postintervention suicidal ideation data capable of producing an effect size; usable information may include means and standard deviations, change-score statistics, t/F statistics, proportions or other convertible statistics, or odds ratios.",
+    "Completely unrelated to indicated suicide-risk intervention, suicidal ideation, young people up to age 25, or education settings; also exclude non-randomized observational, cohort, case-control, and uncontrolled before-after studies."
+  ],
+  "moderators_to_extract": [
+    "Education setting and participant age group (school, college/university, other; mean age/range)",
+    "Eligibility/risk criterion at baseline (suicidal ideation, self-harm history, or other symptomatic risk)",
+    "Intervention type or therapeutic modality",
+    "Intervention intensity and duration",
+    "Control-condition type",
+    "Randomization unit and study design (individual, cluster, cross-over, or quasi-randomized)"
+  ],
+  "search_start_year": 1980,
+  "effect_size_note": "Pool immediate-postintervention effects as standardized mean differences corrected to Hedges' g. Reverse signs where necessary so positive values always favor the indicated intervention, because lower suicidal ideation is better. Use postintervention data only; do not substitute or combine 1\u20133-month, 4\u201312-month, or longest-follow-up values. Treat each eligible intervention arm in a multi-arm trial as a separate comparison against the shared control while accounting for non-independence. For randomized studies lacking group-specific sample sizes, impute equal allocation across randomized groups unless contrary information is reported, and document this assumption explicitly. Prefer intention-to-treat data where available and record the suicidal-ideation instrument and any score-direction transformations.",
+  "target_effect_measure": "HEDGES_G",
+  "methodology_effect_measure_hint": null,
+  "split_by_timepoint": false,
+  "single_outcome_target": "suicidal ideation"
+}

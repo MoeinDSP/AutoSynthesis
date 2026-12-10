@@ -1,0 +1,38 @@
+{
+  "research_question": "Among women with early-stage triple-negative breast cancer receiving neoadjuvant chemotherapy before surgery, what is the effect on disease-free survival of adding carboplatin or cisplatin to the same platinum-free neoadjuvant chemotherapy regimen?",
+  "treatment_label": "Neoadjuvant chemotherapy plus platinum (carboplatin or cisplatin)",
+  "control_label": "The same neoadjuvant chemotherapy regimen without platinum",
+  "outcome_description": "Disease-free survival, including synonymous or closely corresponding time-to-event outcomes reported as disease-free survival, event-free survival, relapse-free survival, or invasive disease-free survival. Prefer disease-free survival when both disease-free and event-free survival are reported, particularly when event-free survival includes progression before surgery. Extract the longest-follow-up, paper-reported hazard ratio and 95% confidence interval for platinum versus control; prioritize a later long-term survival analysis over an earlier pathological-complete-response report. Do not include any other outcomes.",
+  "positive_direction": "A positive harmonized treatment effect means longer disease-free survival with platinum than with the same chemotherapy without platinum; for the requested hazard-ratio analysis, this benefit corresponds to HR < 1.",
+  "higher_score_is_worse": false,
+  "search_queries": [
+    "triple-negative breast cancer neoadjuvant platinum randomized trial disease-free survival",
+    "carboplatin cisplatin neoadjuvant chemotherapy controlled trial event-free survival TNBC",
+    "early triple negative breast cancer platinum randomized relapse-free invasive disease-free survival"
+  ],
+  "inclusion_criteria": [
+    "Randomised controlled trials (including individually randomised, cluster-randomised, or randomised multi-arm trials) comparing neoadjuvant chemotherapy plus carboplatin or cisplatin with the same neoadjuvant chemotherapy without platinum; treatment must be delivered before surgery.",
+    "Women with early-stage triple-negative breast cancer; mixed-population trials are eligible only when a separately extractable randomised triple-negative subgroup is reported.",
+    "A disease-free survival, event-free survival, relapse-free survival, or invasive disease-free survival hazard ratio with a 95% confidence interval is reported for the eligible platinum-versus-control comparison."
+  ],
+  "exclusion_criteria": [
+    "Not an original empirical randomised study: systematic reviews, meta-analyses, editorials, opinion pieces, theoretical papers, and non-randomised studies are excluded.",
+    "No eligible comparison between a platinum treatment condition and a platinum-free control receiving the same neoadjuvant regimen, including single-arm studies and trials without a platinum-free control arm.",
+    "No quantitative disease-free-survival-type outcome data that can produce the prespecified effect size: exclude reports lacking a hazard ratio and 95% confidence interval, including those providing only event counts, Kaplan-Meier curves, or numbers at risk; do not substitute means/SDs, t/F-values, proportions, or odds ratios, and do not reconstruct an HR.",
+    "Completely unrelated to the research topic or clinically ineligible, including other cancers, trials restricted to HER2-positive or non-triple-negative disease without separable TNBC data, platinum given only after surgery, mixed neoadjuvant/adjuvant platinum strategies, or reports limited to pathological complete response, overall survival, or toxicity."
+  ],
+  "moderators_to_extract": [
+    "Platinum agent (carboplatin or cisplatin) and dose/schedule",
+    "Backbone neoadjuvant chemotherapy regimen",
+    "Disease-free-survival outcome definition (DFS, EFS, RFS, or iDFS)",
+    "Median follow-up duration and analysis/report time point",
+    "Trial design and number of eligible platinum arms, including shared-control status",
+    "Patient and disease characteristics, including stage distribution, nodal status, and germline BRCA status when reported"
+  ],
+  "search_start_year": 1990,
+  "effect_size_note": "Use the reported HR and 95% CI, never an HR reconstructed from event counts or Kaplan-Meier curves. Convert to log(HR) and SE = [ln(upper CI) - ln(lower CI)]/(2\u00d71.96). Orient every estimate as platinum versus control; if reported as control versus platinum, use 1/HR and swap/invert the CI limits accordingly. Pool log HRs using a fixed-effect inverse-variance model; use a random-effects model only if the fixed-effect model is unavailable. Exponentiate the pooled log HR and confidence limits. HR < 1 favours platinum. Use the longest follow-up reported and the long-term survival HR rather than an earlier pathological-complete-response analysis. For trials with two eligible platinum arms sharing one control, include both comparisons separately and flag the shared control; assess and report the resulting non-independence rather than treating it as an unnoted duplication.",
+  "target_effect_measure": "HR",
+  "methodology_effect_measure_hint": null,
+  "split_by_timepoint": false,
+  "single_outcome_target": "disease-free survival"
+}

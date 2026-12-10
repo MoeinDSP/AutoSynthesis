@@ -1,0 +1,32 @@
+{
+  "query": "(((\"First Aid\"[Mesh] AND \"Mental Health\"[Mesh]) OR \"mental health first aid\"[tiab] OR \"mental-health first aid\"[tiab] OR \"mental health first-aid\"[tiab] OR \"mental-health first-aid\"[tiab] OR \"mental health first aider\"[tiab] OR \"mental health first aiders\"[tiab] OR \"mental-health first aider\"[tiab] OR \"mental-health first aiders\"[tiab] OR MHFA[tiab] OR MHFA*[tiab] OR YMHFA[tiab] OR YMHFA*[tiab] OR tMHFA[tiab] OR tMHFA*[tiab] OR eMHFA[tiab] OR eMHFA*[tiab] OR \"youth mental health first aid\"[tiab] OR \"teen mental health first aid\"[tiab] OR \"mental health first aid training\"[tiab] OR \"mental health first aid program\"[tiab] OR ALGEE[tiab] OR (\"mental health literacy\"[tiab] AND (\"first aid\"[tiab] OR first-aid[tiab])))) AND ((randomized controlled trial[pt] OR controlled clinical trial[pt] OR randomized[tiab] OR placebo[tiab] OR drug therapy[sh] OR randomly[tiab] OR trial[tiab] OR groups[tiab]) NOT (animals[mh] NOT humans[mh]))",
+  "count": 152,
+  "not_found": [],
+  "blocks": {
+    "population": "",
+    "intervention": "((\"First Aid\"[Mesh] AND \"Mental Health\"[Mesh]) OR \"mental health first aid\"[tiab] OR \"mental-health first aid\"[tiab] OR \"mental health first-aid\"[tiab] OR \"mental-health first-aid\"[tiab] OR \"mental health first aider\"[tiab] OR \"mental health first aiders\"[tiab] OR \"mental-health first aider\"[tiab] OR \"mental-health first aiders\"[tiab] OR MHFA[tiab] OR MHFA*[tiab] OR YMHFA[tiab] OR YMHFA*[tiab] OR tMHFA[tiab] OR tMHFA*[tiab] OR eMHFA[tiab] OR eMHFA*[tiab] OR \"youth mental health first aid\"[tiab] OR \"teen mental health first aid\"[tiab] OR \"mental health first aid training\"[tiab] OR \"mental health first aid program\"[tiab] OR ALGEE[tiab] OR (\"mental health literacy\"[tiab] AND (\"first aid\"[tiab] OR first-aid[tiab])))",
+    "design": "(randomized controlled trial[pt] OR controlled clinical trial[pt] OR randomized[tiab] OR placebo[tiab] OR drug therapy[sh] OR randomly[tiab] OR trial[tiab] OR groups[tiab]) NOT (animals[mh] NOT humans[mh])"
+  },
+  "notes": "The phrases reported as absent from PubMed were removed. Their substantive variants remain captured by the broader phrase \"mental health first aid\" and its hyphenated forms. The broad, intervention-defined population block was omitted. No outcome, comparator, follow-up, date, or language restrictions were added.",
+  "first_attempt": {
+    "query": "(((\"First Aid\"[Mesh] AND \"Mental Health\"[Mesh]) OR \"mental health first aid\"[tiab] OR \"mental-health first aid\"[tiab] OR \"mental health first-aid\"[tiab] OR \"mental-health first-aid\"[tiab] OR \"first aid for mental health\"[tiab] OR \"mental health first aider\"[tiab] OR \"mental health first aiders\"[tiab] OR \"mental-health first aider\"[tiab] OR \"mental-health first aiders\"[tiab] OR MHFA*[tiab] OR YMHFA*[tiab] OR tMHFA*[tiab] OR eMHFA*[tiab] OR \"youth mental health first aid\"[tiab] OR \"teen mental health first aid\"[tiab] OR \"adult mental health first aid\"[tiab] OR \"standard mental health first aid\"[tiab] OR \"Aboriginal mental health first aid\"[tiab] OR \"Indigenous mental health first aid\"[tiab] OR \"older person mental health first aid\"[tiab] OR \"workplace mental health first aid\"[tiab] OR \"blended mental health first aid\"[tiab] OR \"online mental health first aid\"[tiab] OR \"mental health first aid training\"[tiab] OR \"mental health first aid course\"[tiab] OR \"mental health first aid program\"[tiab] OR \"mental health first aid programme\"[tiab] OR ALGEE[tiab] OR \"ALGEE action plan\"[tiab] OR (\"mental health literacy\"[tiab] AND (\"first aid\"[tiab] OR first-aid[tiab])))) AND ((randomized controlled trial[pt] OR controlled clinical trial[pt] OR randomized[tiab] OR placebo[tiab] OR drug therapy[sh] OR randomly[tiab] OR trial[tiab] OR groups[tiab]) NOT (animals[mh] NOT humans[mh]))",
+    "count": 152,
+    "not_found": [
+      "\"first aid for mental health\"[tiab]",
+      "\"adult mental health first aid\"[tiab]",
+      "\"standard mental health first aid\"[tiab]",
+      "\"Aboriginal mental health first aid\"[tiab]",
+      "\"Indigenous mental health first aid\"[tiab]",
+      "\"older person mental health first aid\"[tiab]",
+      "\"workplace mental health first aid\"[tiab]",
+      "\"blended mental health first aid\"[tiab]",
+      "\"online mental health first aid\"[tiab]",
+      "\"mental health first aid course\"[tiab]",
+      "\"mental health first aid programme\"[tiab]",
+      "\"ALGEE action plan\"[tiab]"
+    ]
+  },
+  "revised": true,
+  "n_fetched": 152,
+  "model": "openai/gpt-5.6-sol"
+}

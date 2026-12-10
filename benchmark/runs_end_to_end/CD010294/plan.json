@@ -1,0 +1,38 @@
+{
+  "research_question": "Among people with autosomal dominant polycystic kidney disease (ADPKD), what is the effect of vasopressin type 2 receptor (V2R) antagonists, compared with placebo or standard therapy, on serious adverse events?",
+  "treatment_label": "Vasopressin type 2 receptor (V2R) antagonist therapy (e.g., tolvaptan)",
+  "control_label": "Placebo or standard therapy without a V2R antagonist",
+  "outcome_description": "Participants experiencing one or more serious adverse events, using each trial's reported serious adverse event event count and the total number randomized in each arm. Pool the treatment-versus-control contrast as a Risk Ratio using an intention-to-treat denominator where available; count participants with at least one serious adverse event rather than the total number of serious adverse event episodes when both are reported.",
+  "positive_direction": "After direction harmonization, a positive effect means V2R antagonists are safer than control, with fewer participants experiencing serious adverse events; for the requested raw Risk Ratio, RR below 1 favors V2R antagonists and RR above 1 favors control.",
+  "higher_score_is_worse": true,
+  "search_queries": [
+    "autosomal dominant polycystic kidney disease V2 receptor antagonist randomized trial serious adverse events",
+    "ADPKD tolvaptan placebo controlled trial serious adverse events",
+    "polycystic kidney disease vasopressin antagonist trial safety outcomes"
+  ],
+  "inclusion_criteria": [
+    "Participants diagnosed with autosomal dominant polycystic kidney disease, without restriction by age, sex, disease stage, kidney function, or care setting.",
+    "Randomized controlled trials (individually randomized, cluster-randomized, or cross-over) and quasi-randomized trials comparing a V2R antagonist with placebo or standard therapy; for cross-over trials, use appropriately paired data or first-period data when carryover cannot be excluded.",
+    "Reports quantitative serious adverse event data, or sufficient numerical information obtainable from reports or investigators to identify the number of participants with at least one serious adverse event and the total randomized per study arm."
+  ],
+  "exclusion_criteria": [
+    "Not an original empirical study; systematic reviews, meta-analyses, editorials, opinion pieces, protocols without results, and theoretical papers are excluded.",
+    "No comparison between a V2R-antagonist treatment condition and a placebo or standard-therapy control condition.",
+    "No quantitative outcome data capable of producing an effect size; serious adverse event counts with arm denominators, proportions, or other convertible statistics such as means and SDs, t/F-values, or odds ratios are required.",
+    "Completely unrelated to V2R antagonists, serious adverse events, or autosomal dominant polycystic kidney disease."
+  ],
+  "moderators_to_extract": [
+    "Specific V2R antagonist and dose regimen",
+    "Control type (placebo versus standard therapy)",
+    "Treatment and follow-up duration",
+    "Baseline ADPKD severity or kidney function",
+    "Trial design and randomization unit",
+    "Participant age group (pediatric versus adult)"
+  ],
+  "search_start_year": 1990,
+  "effect_size_note": "Use the Risk Ratio (RR) calculated from each trial's number of participants with at least one serious adverse event and total randomized per arm. Prefer the randomized/intent-to-treat population and the trial-defined serious adverse event classification. Avoid double-counting multiple events in the same participant. For multi-arm trials, combine eligible V2R-antagonist arms when clinically appropriate or split the shared control to avoid unit-of-analysis errors. Address zero-event arms using a prespecified continuity-correction method and report sensitivity analyses for double-zero studies or alternative zero-event methods. Pool log RRs with 95% confidence intervals and assess heterogeneity, risk of bias, and certainty of evidence in accordance with PRISMA 2020 and standard systematic-review methods.",
+  "target_effect_measure": "RR",
+  "methodology_effect_measure_hint": null,
+  "split_by_timepoint": false,
+  "single_outcome_target": "serious adverse events"
+}

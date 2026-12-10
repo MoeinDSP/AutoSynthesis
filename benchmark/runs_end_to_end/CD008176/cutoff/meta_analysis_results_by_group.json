@@ -1,0 +1,46 @@
+[
+  {
+    "outcome_group_key": "cardiovascular death",
+    "outcome_family": "cardiovascular death",
+    "comparison_family": null,
+    "follow_up_timepoint": null,
+    "label": "cardiovascular death",
+    "k": 2,
+    "n_total": 2381,
+    "study_ids": [
+      "study_1",
+      "study_2"
+    ],
+    "insufficient_data": false,
+    "single_effect_g": null,
+    "result": {
+      "pooled_g": 0.9758043198783457,
+      "pooled_effect": 0.9758043198783457,
+      "pooled_se": 0.4230541387385842,
+      "ci_lower": 0.425851715054134,
+      "ci_upper": 2.235975662496037,
+      "z_value": -0.05789614698296886,
+      "p_value": 0.9538313522382539,
+      "tau_squared": 0.238692,
+      "tau": 0.4886,
+      "i_squared": 66.07,
+      "h_squared": 2.947,
+      "q_statistic": 2.947,
+      "q_df": 1,
+      "q_p_value": 0.086,
+      "k": 2,
+      "n_total": 2381,
+      "method": "REML",
+      "effect_measure": "RR",
+      "computation_scale": "RR",
+      "effect_measure_source": "explicit_user_request",
+      "effect_measure_conflict": "user requested RR, but the paper(s) explicitly report HR -- user request kept as authoritative",
+      "favors_treatment": null
+    },
+    "effect_measure": "RR",
+    "computation_scale": "RR",
+    "effect_measure_source": "explicit_user_request",
+    "effect_measure_conflict": "user requested RR, but the paper(s) explicitly report HR -- user request kept as authoritative",
+    "split_reason": null
+  }
+]

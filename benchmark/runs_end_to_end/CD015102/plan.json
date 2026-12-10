@@ -1,0 +1,38 @@
+{
+  "research_question": "Among non-hospitalised adults with COVID-19, including community outpatients and adults after hospital discharge, what is the effect of prophylactic anticoagulants or similar thromboprophylactic agents versus placebo or no anticoagulant/standard care on the risk of experiencing at least one adverse event during trial follow-up?",
+  "treatment_label": "Prophylactic anticoagulant or thromboprophylactic therapy (e.g., low-molecular-weight heparin, rivaroxaban, apixaban, aspirin, or a similar agent intended to prevent thrombosis)",
+  "control_label": "Placebo or no anticoagulant (standard care)",
+  "outcome_description": "Dichotomous trial-level safety outcome: number of randomised participants with at least one adverse event of any type during the reported follow-up period, divided by the number randomised in each arm. Prefer the broadest overall 'any adverse event' participant count. If unavailable, use participants with serious adverse events or participants with bleeding events (major, clinically relevant non-major, or any bleeding), documenting the definition used. If several categories are reported, sum them only when the trial explicitly defines them as non-overlapping. Count participants, not adverse-event episodes; exclude a trial from this outcome if only numbers of episodes are available. Do not treat death, hospitalisation, venous thromboembolism, other efficacy outcomes, symptom resolution, or quality of life as adverse events. Use intention-to-treat denominators (number randomised); use a smaller safety population only if the randomised denominator is unavailable and flag this substitution.",
+  "positive_direction": "Because the requested measure is a risk ratio rather than Hedges g, RR greater than 1 indicates more participants with adverse events in the prophylactic-anticoagulant group (harm), whereas RR less than 1 indicates fewer adverse events with prophylaxis. If a standardized effect were derived for harmonisation, a positive Hedges g would likewise mean more adverse events with prophylactic anticoagulation and would therefore favour control.",
+  "higher_score_is_worse": true,
+  "search_queries": [
+    "COVID-19 outpatient anticoagulant prophylaxis randomized trial adverse events",
+    "COVID-19 post-discharge thromboprophylaxis controlled trial safety bleeding",
+    "COVID-19 ambulatory heparin rivaroxaban apixaban aspirin randomized adverse events"
+  ],
+  "inclusion_criteria": [
+    "Randomised controlled trials, including individually randomised, cluster-randomised, or randomised cross-over trials where eligible parallel-period data can be obtained, enrolling non-hospitalised adults with COVID-19; eligible settings include community/outpatient care and prophylaxis initiated for people after hospital discharge.",
+    "Trials comparing a prophylactic anticoagulant or similar thromboprophylactic agent intended to prevent thrombosis (including low-molecular-weight heparin, rivaroxaban, apixaban, aspirin, or a similar agent) with placebo or no anticoagulant/standard care.",
+    "Trials reporting, or permitting extraction of, the number of participants with at least one eligible adverse event and an arm-level denominator during follow-up; multiple reports or duplicate PDFs from the same underlying trial will be linked and treated as one study."
+  ],
+  "exclusion_criteria": [
+    "Not an original empirical study: exclude systematic reviews, meta-analyses, editorials, opinion pieces, theoretical papers, protocols without results, and other non-empirical publications.",
+    "No eligible comparison between prophylactic treatment and placebo or no anticoagulant/standard care; specifically exclude active-control trials comparing different anticoagulants or different doses of the same anticoagulant without an eligible placebo/no-anticoagulant arm.",
+    "No quantitative participant-level adverse-event outcome capable of producing an effect size: arm-level events and totals, proportions, or equivalent recoverable data are required; exclude reports giving only numbers of adverse-event episodes rather than numbers of affected participants.",
+    "Completely unrelated to the research topic, or an ineligible population/design, including trials confined to currently hospitalised patients and all non-randomised, observational, cohort, case-control, or uncontrolled before-after studies."
+  ],
+  "moderators_to_extract": [
+    "Care setting/population (community outpatient versus post-hospital-discharge)",
+    "Prophylactic agent and drug class",
+    "Adverse-event definition used (any adverse event, serious adverse event, or bleeding category)",
+    "Follow-up duration",
+    "Control type (placebo versus no treatment/standard care)",
+    "Denominator basis (number randomised versus substituted safety population)"
+  ],
+  "search_start_year": 2019,
+  "effect_size_note": "Pool arm-level participant risks using a random-effects risk-ratio model with 95% confidence intervals; RR > 1 indicates more adverse events with prophylactic treatment. Use each trial's follow-up-period count once and do not separately pool mortality, thrombosis, hospitalisation, symptom resolution, or quality of life. For multi-arm trials, retain eligible prophylactic and placebo/no-treatment arms; when several eligible anticoagulant dose arms share one eligible control, combine the anticoagulant arms by summing affected participants and randomised totals, provided groups are mutually exclusive. Use intention-to-treat randomised denominators, substituting the safety population only when randomised totals are unavailable and documenting this. Link journal, publisher, repository, preprint, or other duplicate reports to a single trial record and select the most complete non-duplicated data. Record the adverse-event definition selected for every trial. Assess heterogeneity with tau-squared and I-squared, inspect influence and zero-event handling in sensitivity analyses, and report risk of bias using an appropriate randomised-trial tool in accordance with PRISMA 2020.",
+  "target_effect_measure": "RR",
+  "methodology_effect_measure_hint": null,
+  "split_by_timepoint": false,
+  "single_outcome_target": "participants with at least one adverse event"
+}

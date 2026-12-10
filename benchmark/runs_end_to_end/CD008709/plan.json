@@ -1,0 +1,38 @@
+{
+  "research_question": "Among women undergoing surgery for stress urinary incontinence or stress-predominant mixed urinary incontinence, what is the effect of an eligible single-incision mid-urethral sling (SIS; any commercial device except TVT-Secur, including Ajust, Needleless/Contasure, MiniArc, Ophira, Altis, or Solyx) compared with a transobturator mid-urethral sling (TOT/TVT-O; inside-out or outside-in) on patient-reported subjective cure or improvement at 12 months?",
+  "treatment_label": "Single-incision mid-urethral sling (SIS), excluding TVT-Secur",
+  "control_label": "Transobturator mid-urethral sling (TOT/TVT-O), inside-out or outside-in",
+  "outcome_description": "Dichotomous patient-reported subjective cure or improvement of stress urinary incontinence: number of women reporting cure or improvement (events) divided by number analysed (total) in each arm at 12 months. Accept each paper's patient-reported definition, such as no stress leakage on a questionnaire, 'very much improved' or 'much improved' on a global impression scale, or satisfaction-based success. Exclude objective definitions based on cough stress testing, pad testing, or urodynamics. Use the 12-month assessment even when reported in a longer-term publication; if 12 months is unavailable, use the closest earlier assessment of at least 6 months.",
+  "positive_direction": "An RR greater than 1 favors SIS and means that a larger proportion of women reported subjective cure or improvement with the single-incision sling than with the transobturator sling.",
+  "higher_score_is_worse": false,
+  "search_queries": [
+    "single-incision sling transobturator sling randomized trial subjective cure",
+    "mini-sling TOT TVT-O controlled trial urinary incontinence improvement",
+    "Ajust MiniArc Ophira Altis Solyx Needleless transobturator trial outcome"
+  ],
+  "inclusion_criteria": [
+    "Women undergoing surgical treatment for stress urinary incontinence or stress-predominant mixed urinary incontinence, with an eligible non-TVT-Secur single-incision/mini-sling arm and a transobturator mid-urethral sling arm (inside-out or outside-in).",
+    "Randomised controlled trials (individually randomised, including eligible multi-arm trials) and quasi-randomised controlled trials comparing SIS with TOT/TVT-O.",
+    "Reports quantitative patient-reported subjective cure or improvement data at 12 months, or\u2014if 12-month data are unavailable\u2014the closest earlier assessment at least 6 months after surgery, with events and analysed totals available or derivable for each eligible arm."
+  ],
+  "exclusion_criteria": [
+    "Not an original empirical study: systematic reviews, meta-analyses, editorials, opinion pieces, theoretical papers, protocols without results, and other non-empirical publications are excluded; duplicate reports of the same trial are not counted separately.",
+    "No eligible comparison between a treatment and control condition: exclude studies with no TOT/TVT-O arm, trials containing only TVT-Secur as the single-incision device, and comparisons solely against colposuspension, bulking agents, or retropubic slings; in otherwise eligible multi-arm trials, ignore ineligible arms such as TVT-Secur.",
+    "No quantitative outcome data that can produce an effect size: arm-level events and totals, means and SDs, t/F-values, proportions, or odds ratios are required; for this binary RR analysis, subjective cure/improvement events and analysed totals must ultimately be obtainable or derivable.",
+    "Completely unrelated to surgical treatment of female stress or stress-predominant urinary incontinence, or reports only non-target outcomes such as objective cure, quality-of-life scores, complications, operating time, pain, reoperation, or outcomes later than the prespecified assessment without extractable eligible follow-up data."
+  ],
+  "moderators_to_extract": [
+    "SIS commercial device/model",
+    "TOT approach and device (inside-out versus outside-in)",
+    "subjective cure/improvement definition and measurement instrument",
+    "follow-up time used (12 months versus closest earlier assessment of at least 6 months)",
+    "incontinence population (pure stress urinary incontinence versus stress-predominant mixed urinary incontinence)",
+    "trial design and randomisation type"
+  ],
+  "search_start_year": 2005,
+  "effect_size_note": "Pool arm-level proportions as risk ratios, calculated as (SIS events/SIS total) divided by (TOT events/TOT total), keeping SIS as the treatment numerator regardless of arm order in the report. Assign arms from device descriptions rather than table or column position. For trials with multiple eligible SIS arms and one shared TOT arm, retain each eligible SIS comparison separately and divide the shared TOT events and total equally across comparisons to prevent double-counting. Ignore any TVT-Secur arm while retaining other eligible SIS arms. Link multiple publications from the same trial, extract the trial only once, and prefer the report with the 12-month subjective result. Use the reported 12-month patient-reported cure/improvement result; in longer follow-up reports retrieve 12-month figures from tables or figures rather than using 24- or 36-month outcomes. If 12 months is absent, use the closest earlier assessment of at least 6 months. Do not pool objective cure or any excluded secondary outcome.",
+  "target_effect_measure": "RR",
+  "methodology_effect_measure_hint": null,
+  "split_by_timepoint": false,
+  "single_outcome_target": "subjective cure or improvement of stress urinary incontinence"
+}

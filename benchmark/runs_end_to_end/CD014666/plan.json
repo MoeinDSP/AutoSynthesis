@@ -1,0 +1,38 @@
+{
+  "research_question": "Among community-dwelling adults aged 60 years or older, what is the effect at the first post-intervention assessment of CBT or behaviour-change interventions delivered alone or with exercise (including multicomponent programmes, motivational support, or Tai Chi plus CBT), compared with usual care, no intervention, or attention/discussion/education control, on fear of falling or falls-related self-efficacy? Pool post-intervention scores using a random-effects standardised mean difference (Hedges' g), with negative values indicating less fear of falling and therefore benefit from intervention.",
+  "treatment_label": "CBT or behaviour-change intervention, alone or combined with exercise, Tai Chi, or another eligible multicomponent falls programme",
+  "control_label": "Usual care, no intervention, wait-list, or attention/discussion/education control",
+  "outcome_description": "Fear of falling or falls-related self-efficacy at the first assessment after intervention completion, preferably within approximately one month. Extract post-intervention mean, SD, and analysed participant count per arm rather than change scores. Harmonise scales so lower values indicate less fear: retain the direction of FES-I and similar concern scales, and multiply confidence scales such as FES-S, mFES, and ABC by -1 before calculating the SMD. If several eligible measures are reported, select one per study in this order: FES-I or short FES-I; modified FES, FES, Swedish FES-S, or ABC; then a single-item fear question. If only later follow-up is available, use the earliest reported follow-up, but do not use a 6-month-or-longer assessment when an earlier post-intervention assessment exists. Do not pool later follow-up timepoints or outcomes of activity avoidance, depression, anxiety, quality of life, fall counts, or adverse events. For multi-arm trials, include each arm containing a CBT or behaviour-change component and split a shared control sample size equally across eligible comparisons. For cluster trials, use cluster-adjusted results where reported; otherwise apply an effective-sample-size adjustment for clustering and document the assumed/reported ICC and design effect. Link multiple reports and extract each trial once, prioritising the short-term or primary report.",
+  "positive_direction": "A positive Hedges' g means greater fear of falling (or lower falls-related confidence after direction harmonisation) in the intervention arm than in the control arm and therefore favours control; a negative Hedges' g means less fear and favours the intervention, as prespecified by the review question.",
+  "higher_score_is_worse": true,
+  "search_queries": [
+    "cognitive behavioural therapy fear of falling older adults randomized trial",
+    "behaviour change exercise fear of falling community older people controlled trial",
+    "Matter of Balance Tai Chi CBT falls self efficacy randomized"
+  ],
+  "inclusion_criteria": [
+    "Randomised controlled trials, including individually randomised, cluster-randomised, and randomised cross-over trials where eligible post-intervention parallel-group data can be extracted; quasi-randomised and non-randomised studies are not eligible.",
+    "Community-dwelling participants aged 60 years or older receiving CBT or a programme with an explicit cognitive-behavioural, behaviour-change, or motivational component, either alone or combined with exercise, Tai Chi, or a multicomponent intervention, compared with usual care, no intervention, wait-list, or an attention/discussion/education control.",
+    "Reports a quantitative measure of fear of falling or falls-related self-efficacy at the first available assessment after the intervention, with sufficient arm-level or equivalent statistics to calculate an effect size."
+  ],
+  "exclusion_criteria": [
+    "Not an original empirical study; systematic reviews, meta-analyses, editorials, opinion pieces, protocols without results, and theoretical papers are excluded.",
+    "No comparison between an eligible treatment and a control condition.",
+    "No quantitative outcome data capable of producing an effect size, such as means and SDs, convertible t/F statistics, proportions, or odds ratios, including data unobtainable after reasonable author contact.",
+    "Completely unrelated to the research topic, or evaluates only exercise, education, home modification, or hip protectors without a CBT, behaviour-change, or motivational component; studies not restricted to community-dwelling adults aged 60 years or older are also excluded unless separable eligible data are available."
+  ],
+  "moderators_to_extract": [
+    "Intervention composition (CBT only, CBT plus exercise, CBT plus Tai Chi, motivational/behaviour-change plus exercise, or other multicomponent programme)",
+    "Control type (usual care/no intervention/wait-list versus attention/discussion/education control)",
+    "Delivery format and setting (individual versus group; in-person, remote, home-based, or mixed)",
+    "Intervention duration, session frequency, and total contact dose",
+    "Fear-of-falling instrument selected and whether scale direction was reversed",
+    "Trial design and analysis features (individual versus cluster randomisation, number of arms, clustering adjustment, and first post-intervention assessment timing)"
+  ],
+  "search_start_year": 1990,
+  "effect_size_note": "Use a random-effects model to pool Hedges' g standardised mean differences from post-intervention means, SDs, and participant counts. Calculate effects as intervention minus control after coding every measure so lower scores indicate less fear; thus SMD < 0 favours intervention. Prefer post-intervention scores to change scores. Use one fear measure per trial according to the prespecified hierarchy. Include all eligible CBT/behaviour-change arms; when multiple eligible arms share a control, divide the control sample size equally to prevent double counting. Use reported cluster-adjusted estimates when available or reduce to effective sample sizes using the design effect when clustering was ignored. Deduplicate multiple reports of the same trial. Estimate between-study variance under a random-effects model and report the pooled SMD with 95% CI, tau-squared, and I-squared; assess influence/sensitivity to multi-arm and cluster adjustments where feasible.",
+  "target_effect_measure": "SMD",
+  "methodology_effect_measure_hint": null,
+  "split_by_timepoint": false,
+  "single_outcome_target": "fear of falling"
+}

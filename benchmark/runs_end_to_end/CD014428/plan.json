@@ -1,0 +1,38 @@
+{
+  "research_question": "In adults with chronic neck pain, what is the effect of telerehabilitation that delivers exercise or physical activity, compared with a genuine minimal/no-active-rehabilitation control (advice, educational materials, usual care without active rehabilitation, wait-list, or no active care), on pain intensity at short-term follow-up (>2 weeks and no later than 3 months after randomisation)?",
+  "treatment_label": "Telerehabilitation-delivered exercise or physical activity",
+  "control_label": "Minimal/no-active-rehabilitation control (advice, educational materials, usual care without active rehabilitation, wait-list, or no active care)",
+  "outcome_description": "Pain intensity measured at one eligible short-term endpoint per study, occurring more than 2 weeks and no later than 3 months after randomisation, transformed where necessary to a common 0-to-100 pain scale. No functional, quality-of-life, psychological, fear-avoidance, adherence, or other outcomes will be extracted or pooled. If several eligible pain endpoints are reported, use the latest eligible endpoint so that each study contributes only once.",
+  "positive_direction": "A positive pooled effect means that telerehabilitation-delivered exercise reduces pain intensity more than the minimal/no-active-rehabilitation control.",
+  "higher_score_is_worse": true,
+  "search_queries": [
+    "chronic neck pain telerehabilitation exercise randomized trial pain",
+    "chronic cervical pain remote rehabilitation physical activity controlled trial",
+    "neck pain digital physiotherapy exercise telehealth pain outcome trial"
+  ],
+  "inclusion_criteria": [
+    "Adults with chronic neck pain, using the study authors' definition of chronicity, who receive telerehabilitation that delivers exercise or physical activity and are compared with advice, educational materials, usual care without active rehabilitation, wait-list, or no active care.",
+    "Randomised controlled trials (individually randomised, cluster-randomised, or cross-over) and quasi-randomised trials; for cross-over trials, use only first-period data when available to avoid carry-over.",
+    "Studies reporting a quantitative pain-intensity outcome at an eligible follow-up occurring more than 2 weeks and no later than 3 months after randomisation, with sufficient information to derive a pairwise effect and transform the result to a 0-to-100 scale."
+  ],
+  "exclusion_criteria": [
+    "Not an original empirical study; systematic reviews, meta-analyses, editorials, opinion pieces, protocols without results, and theoretical papers are excluded.",
+    "No valid pairwise comparison between a telerehabilitation-exercise treatment arm and a genuine minimal/no-active-rehabilitation control arm; comparisons between two active interventions and omnibus statistics spanning multiple groups are excluded.",
+    "No quantitative pain-intensity data capable of producing an effect size, such as means with SDs or convertible SEs/CIs, relevant t/F statistics for the isolated pairwise comparison, proportions, or odds ratios; a result is also unusable when the paper's reported numbers appear to contradict its own stated direction of effect.",
+    "Completely unrelated to chronic neck pain, telerehabilitation-delivered exercise or physical activity, the specified minimal/no-active-rehabilitation comparator, or pain intensity within the eligible short-term window."
+  ],
+  "moderators_to_extract": [
+    "Follow-up time within the eligible short-term window",
+    "Telerehabilitation delivery mode (synchronous, asynchronous, or hybrid)",
+    "Exercise or physical-activity type and dose",
+    "Control type (advice, education, usual care without active rehabilitation, wait-list, or no care)",
+    "Trial design and unit of randomisation",
+    "Baseline pain intensity and chronicity definition"
+  ],
+  "search_start_year": 1990,
+  "effect_size_note": "Pool mean differences after linearly rescaling all pain-intensity measures to a common 0-to-100 metric. Because higher pain scores are worse, orient effects as control minus telerehabilitation so positive values favor telerehabilitation. Use one endpoint per study: the latest eligible assessment occurring >2 weeks and <=3 months after randomisation. In multi-arm studies, extract only the isolated pairwise comparison between the telerehabilitation-exercise arm and the genuine minimal/no-intervention control arm; do not use active-versus-active comparisons or omnibus multi-group statistics. Do not extract a result when the paper's own reported values appear inconsistent with its stated direction of effect. Account for clustering in cluster trials using adjusted estimates or an effective-sample-size correction when required. Do not extract or pool any outcome other than pain intensity.",
+  "target_effect_measure": "MD",
+  "methodology_effect_measure_hint": null,
+  "split_by_timepoint": false,
+  "single_outcome_target": "pain intensity"
+}

@@ -1,0 +1,38 @@
+{
+  "research_question": "In adults aged 55 years or older with an anxiety or related disorder, does cognitive behavioural therapy (CBT), compared with minimal management, reduce cumulative dropout/discontinuation measured 3\u20136 months after treatment? Only dropout/discontinuation in this follow-up window will be evaluated; when multiple eligible follow-ups occur, the latest will be used.",
+  "treatment_label": "Cognitive behavioural therapy (CBT)",
+  "control_label": "Minimal management (waiting list, usual care, supportive/attention control, or medication without active psychological therapy)",
+  "outcome_description": "Cumulative all-cause dropout/discontinuation at the latest reported follow-up within 3\u20136 months after treatment, represented by dropout events and total participants per randomized arm. Do not use immediate post-treatment dropout as the outcome. Search narrative Results, Attrition, participant-flow, and Sample-Selection sections as well as tables. If authors explicitly report dropout over sequential intervals (for example, X by post-treatment plus Y additional dropouts by 6 months), add the stated interval counts to obtain cumulative dropout; this is direct arithmetic rather than imputation. Extract no other outcome.",
+  "positive_direction": "A positive treatment-oriented effect means that CBT results in less dropout/discontinuation than minimal management (for the requested RR, this corresponds to RR below 1 before any treatment-favoring reorientation).",
+  "higher_score_is_worse": true,
+  "search_queries": [
+    "older adults anxiety cognitive behavioral therapy randomized controlled trial dropout follow-up",
+    "late life anxiety CBT trial attrition discontinuation",
+    "older people anxiety related disorder cognitive behavioural therapy controlled trial 3 month 6 month dropout"
+  ],
+  "inclusion_criteria": [
+    "Completed randomized controlled trials, including individually randomized and cluster-randomized trials, that assign participants to CBT or an eligible minimal-management control; non-randomized and quasi-randomized studies are not eligible.",
+    "Participants are aged at least 55 years and have an anxiety or related disorder; include studies with broader age samples only when eligible data for participants aged 55 years or older are separately extractable.",
+    "The trial compares CBT with waiting list, usual care, supportive/attention control, or medication without active psychological therapy and reports enough arm-level information to determine cumulative dropout/discontinuation events and randomized totals at a post-treatment follow-up from 3 through 6 months."
+  ],
+  "exclusion_criteria": [
+    "Not an original, completed randomized empirical study: exclude non-RCTs, quasi-randomized studies, protocols, systematic reviews, meta-analyses, editorials, opinion pieces, and theoretical papers.",
+    "No eligible comparison between CBT and minimal management, including studies in which the comparator is another active psychological therapy.",
+    "No quantitative dropout data capable of producing an effect size\u2014specifically, dropout events and total participants per arm cannot be extracted or derived from explicitly stated counts; other effect-size inputs such as usable proportions or odds ratios are also absent.",
+    "Completely unrelated to the research topic, including an ineligible population or disorder, or no dropout/discontinuation assessment within 3\u20136 months after treatment."
+  ],
+  "moderators_to_extract": [
+    "Anxiety or related disorder diagnosis",
+    "Minimal-management comparator type",
+    "CBT delivery format (individual, group, guided self-help, remote/digital)",
+    "Follow-up timing within the 3\u20136 month window",
+    "Participant age characteristics (mean age and age range)",
+    "Definition and ascertainment of dropout/discontinuation"
+  ],
+  "search_start_year": 1970,
+  "effect_size_note": "Pool arm-level cumulative dropout risk using risk ratios (RR), with dropout as the adverse event. Use randomized totals per arm as denominators where reported and record any departures from this basis. Use the latest eligible follow-up when more than one falls within 3\u20136 months. Sum explicitly reported sequential dropout counts to obtain cumulative events, but do not estimate unstated counts. Handle zero-event arms with a prespecified standard continuity-correction method and report double-zero studies separately or using a method that can retain them, as appropriate. Extract no efficacy, symptom, functioning, or immediate post-treatment attrition outcomes.",
+  "target_effect_measure": "RR",
+  "methodology_effect_measure_hint": null,
+  "split_by_timepoint": false,
+  "single_outcome_target": "dropout/discontinuation"
+}

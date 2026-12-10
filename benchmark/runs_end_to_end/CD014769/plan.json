@@ -1,0 +1,38 @@
+{
+  "research_question": "Among participants receiving primary prevention of venous thromboembolism, what is the effect of rosuvastatin, atorvastatin, or pravastatin versus placebo on incident deep vein thrombosis, with odds ratios pooled separately by statin type and no overall estimate combining the three statins?",
+  "treatment_label": "Statin therapy, analyzed as three separate subgroups: rosuvastatin, atorvastatin, and pravastatin",
+  "control_label": "Placebo",
+  "outcome_description": "Incident deep vein thrombosis during the randomized follow-up period, using each trial's reported number of participants with DVT events and total number randomized in each arm. Pool odds ratios separately for rosuvastatin, atorvastatin, and pravastatin; do not calculate an overall pooled estimate across statin types. Prefer intention-to-treat randomized denominators and the trial's prespecified or primary DVT definition where multiple definitions are reported.",
+  "positive_direction": "A favorable treatment effect means fewer DVT events and lower odds of DVT with the statin than with placebo; on the requested odds-ratio scale this corresponds to OR < 1 (if represented as a signed standardized effect, a positive value would favor the statin).",
+  "higher_score_is_worse": true,
+  "search_queries": [
+    "statin placebo deep vein thrombosis randomized trial",
+    "rosuvastatin atorvastatin pravastatin DVT placebo controlled trial",
+    "statin primary prevention venous thromboembolism DVT events randomized"
+  ],
+  "inclusion_criteria": [
+    "Randomized controlled trials (individually randomized, cluster-randomized, or cross-over) and quasi-randomized trials comparing an eligible statin with placebo; non-randomized and observational designs are not eligible.",
+    "Participants are receiving primary prevention of venous thromboembolism, and the intervention is rosuvastatin, atorvastatin, or pravastatin administered as the randomized treatment.",
+    "The study reports incident DVT quantitatively, or provides sufficient trial-level information to derive DVT events and randomized totals for the statin and placebo arms."
+  ],
+  "exclusion_criteria": [
+    "Not an original empirical study; systematic reviews, meta-analyses, editorials, opinion pieces, theoretical papers, protocols without results, and narrative reviews are excluded.",
+    "No comparison between an eligible statin treatment and a placebo control condition.",
+    "No quantitative outcome data capable of producing an effect size; in particular, DVT event counts and total randomized per arm (or equivalent recoverable proportions, odds ratios, or test statistics) are unavailable.",
+    "Completely unrelated to statins, primary prevention of venous thromboembolism, or deep vein thrombosis."
+  ],
+  "moderators_to_extract": [
+    "Statin type (rosuvastatin, atorvastatin, or pravastatin)",
+    "Statin dose and dosing schedule",
+    "Duration of randomized follow-up",
+    "Population or clinical setting and baseline VTE risk",
+    "DVT definition and ascertainment method (symptomatic, screening-detected, objectively confirmed, or composite-derived)",
+    "Trial design and unit of randomization"
+  ],
+  "search_start_year": 1987,
+  "effect_size_note": "Calculate a trial-level odds ratio from reported DVT events and total randomized per arm, using randomized intention-to-treat denominators where available. Conduct three distinct subgroup meta-analyses\u2014rosuvastatin versus placebo, atorvastatin versus placebo, and pravastatin versus placebo\u2014and do not combine these subgroups into a single overall statin estimate because materially different and potentially opposite-direction effects are anticipated. Document handling of zero-event cells and avoid effect-size double counting when a trial reports multiple DVT definitions or follow-up reports.",
+  "target_effect_measure": "OR",
+  "methodology_effect_measure_hint": null,
+  "split_by_timepoint": false,
+  "single_outcome_target": "deep vein thrombosis"
+}

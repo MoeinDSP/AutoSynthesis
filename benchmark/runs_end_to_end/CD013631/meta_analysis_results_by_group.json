@@ -1,0 +1,49 @@
+[
+  {
+    "outcome_group_key": "serum creatinine",
+    "outcome_family": "serum creatinine",
+    "comparison_family": null,
+    "follow_up_timepoint": null,
+    "label": "serum creatinine",
+    "k": 5,
+    "n_total": 385,
+    "study_ids": [
+      "study_1",
+      "study_2",
+      "study_3",
+      "study_5",
+      "study_7"
+    ],
+    "insufficient_data": false,
+    "single_effect_g": null,
+    "result": {
+      "pooled_g": -0.12550249943776332,
+      "pooled_effect": -0.12550249943776332,
+      "pooled_se": 0.02581915668439036,
+      "ci_lower": -0.17610711665036502,
+      "ci_upper": -0.07489788222516161,
+      "z_value": -4.860828762607847,
+      "p_value": 1.1689533663598424e-06,
+      "tau_squared": 0.0,
+      "tau": 0.0,
+      "i_squared": 0.0,
+      "h_squared": 1.0,
+      "q_statistic": 0.314,
+      "q_df": 2,
+      "q_p_value": 0.8546,
+      "k": 3,
+      "n_total": 287,
+      "method": "REML",
+      "effect_measure": "MD",
+      "computation_scale": "MD",
+      "effect_measure_source": "explicit_user_request",
+      "effect_measure_conflict": "2 row(s) excluded from native MD pooling for lacking raw inputs: ['study_1', 'study_3']",
+      "favors_treatment": true
+    },
+    "effect_measure": "MD",
+    "computation_scale": "MD",
+    "effect_measure_source": "explicit_user_request",
+    "effect_measure_conflict": "2 row(s) excluded from native MD pooling for lacking raw inputs: ['study_1', 'study_3']",
+    "split_reason": null
+  }
+]

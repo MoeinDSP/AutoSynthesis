@@ -1,0 +1,38 @@
+{
+  "research_question": "Among neonates up to 28 days of age (term or preterm) with clinically or electrographically diagnosed seizures, what is the effect of phenobarbital/phenobarbitone versus levetiracetam, when assigned as first-line anti-seizure medication, on all-cause mortality from randomisation through discharge from the initial hospital or NICU stay?",
+  "treatment_label": "Phenobarbital (phenobarbitone) assigned as first-line anti-seizure medication",
+  "control_label": "Levetiracetam assigned as first-line anti-seizure medication",
+  "outcome_description": "All-cause mortality before discharge: the number of randomised infants who died from any cause between randomisation and discharge from the initial hospital or NICU stay, divided by the number randomised in each eligible arm (or the number analysed if randomised denominators are unavailable). Do not include deaths occurring only after discharge or mortality reported at 3, 6, or 12 months. A reported zero-death arm remains zero events with its arm denominator; absence of mortality reporting is not interpreted as zero. For cross-over, rescue, or add-on after nonresponse, analyse infants in their originally assigned first-line group. In multi-arm trials, retain only the phenobarbital and levetiracetam arms.",
+  "positive_direction": "An RR greater than 1.0 means that pre-discharge mortality is higher with phenobarbital than with levetiracetam and therefore favours levetiracetam; an RR below 1.0 favours phenobarbital.",
+  "higher_score_is_worse": true,
+  "search_queries": [
+    "neonatal seizures phenobarbital levetiracetam randomized trial mortality",
+    "newborn seizures phenobarbitone levetiracetam controlled comparison deaths",
+    "neonate first-line antiseizure phenobarbital levetiracetam trial hospital outcome"
+  ],
+  "inclusion_criteria": [
+    "Randomised controlled trials (including individually randomised, cluster-randomised, or cross-over trials) and quasi-randomised trials that assign phenobarbital/phenobarbitone versus levetiracetam as first-line treatment for neonatal seizures.",
+    "Participants are neonates up to 28 days of age, term or preterm, with clinically or electrographically diagnosed seizures; mixed-age studies are eligible only if neonatal-arm data are separately extractable.",
+    "The study reports all-cause deaths during the initial hospital or NICU stay, with arm-specific event counts and denominators sufficient to calculate a risk ratio; reported zero-event arms are eligible."
+  ],
+  "exclusion_criteria": [
+    "Not an original empirical study: systematic reviews, meta-analyses, editorials, opinion pieces, theoretical papers, protocols without results, and other non-empirical reports are excluded.",
+    "No eligible comparison between phenobarbital/phenobarbitone and levetiracetam as first-line treatment, including trials in which neither eligible drug forms an arm, seizure-prophylaxis trials, comparisons solely as add-on therapy after failure of another first drug, and arms involving only other drugs.",
+    "No quantitative pre-discharge all-cause mortality data capable of producing an effect size (arm-specific events and totals, or equivalent proportions/odds-ratio data); mortality not reported is not assumed to be zero, and mortality only after discharge or at later follow-up is excluded.",
+    "Completely unrelated to neonatal seizure treatment, or not restricted to neonates and lacking separately extractable neonatal data; non-randomised observational, cohort, case-control, and uncontrolled before-after studies are also excluded."
+  ],
+  "moderators_to_extract": [
+    "Gestational-age composition (term, preterm, or mixed)",
+    "Seizure ascertainment method (clinical, electrographic, or both)",
+    "Predominant seizure aetiology (e.g., hypoxic-ischaemic encephalopathy, stroke, haemorrhage, infection, mixed)",
+    "Allocation design (randomised versus quasi-randomised; parallel versus cross-over/rescue design)",
+    "Phenobarbital and levetiracetam loading and maintenance dose regimens",
+    "Mortality denominator type (number randomised versus number analysed)"
+  ],
+  "search_start_year": 1990,
+  "effect_size_note": "Pool risk ratios calculated as risk of death in the phenobarbital arm divided by risk of death in the levetiracetam arm. Assign arms by the stated drug/group definitions rather than table or figure column order, always treating phenobarbital/phenobarbitone as the numerator group. Prefer intention-to-treat denominators (number randomised); use number analysed only when randomised arm sizes are unavailable. Preserve reported zero-event arms and apply an appropriate zero-cell method when needed; do not impute unreported mortality as zero. In cross-over, rescue, or add-on-after-nonresponse trials, retain original randomised assignment. In multi-arm studies, use only the eligible phenobarbital and levetiracetam arms. Do not extract or pool seizure control, time to seizure cessation, EEG outcomes, adverse events, neurodevelopment, or mechanical ventilation.",
+  "target_effect_measure": "RR",
+  "methodology_effect_measure_hint": null,
+  "split_by_timepoint": false,
+  "single_outcome_target": "all-cause mortality before hospital discharge"
+}

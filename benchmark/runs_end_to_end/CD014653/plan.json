@@ -1,0 +1,38 @@
+{
+  "research_question": "Among adults receiving maintenance haemodialysis or peritoneal dialysis, what is the effect of structured exercise training (aerobic, resistance, combined, or other structured exercise delivered during or between dialysis sessions), compared with usual care/no exercise or placebo/sham exercise, on lower-limb functional strength measured as the time in seconds to complete a five-repetition (or eligible five-to-ten-repetition) timed sit-to-stand test at the end of the intervention?",
+  "treatment_label": "Structured exercise training during or between dialysis sessions",
+  "control_label": "Usual care/no exercise or placebo/sham exercise (for example, stretching)",
+  "outcome_description": "Time in seconds to complete the eligible five-repetition (or five-to-ten-repetition) timed sit-to-stand test. Extract end-of-intervention mean, SD, and participant number per arm; if only change from baseline is reported, use mean change and SD of change for both arms and identify this explicitly, without mixing endpoint and change values. Select the assessment at the end of the exercise programme and exclude post-programme follow-up. Convert all times to seconds and convert SE/SEM to SD using SD = SE \u00d7 sqrt(n), after checking table footnotes. Exclude fixed-duration repetition-count tests (30- or 60-second sit-to-stand) and all non-sit-to-stand outcomes. For multi-arm/factorial trials, combine eligible exercise arms and eligible control arms using pooled means and SDs with summed participant numbers, or select the uniquely relevant arm and document the choice; count a shared control only once. Use the reported randomised or analysed denominator and classify arms by treatment description rather than column order.",
+  "positive_direction": "For a direction-harmonised standardized effect, a positive value would indicate better performance with exercise (a shorter sit-to-stand completion time); for the specifically requested raw mean difference calculated as exercise minus control, values below zero favour exercise.",
+  "higher_score_is_worse": true,
+  "search_queries": [
+    "dialysis exercise randomized trial sit-to-stand seconds",
+    "haemodialysis resistance aerobic training controlled sit-to-stand test",
+    "peritoneal dialysis structured exercise trial five repetition chair stand"
+  ],
+  "inclusion_criteria": [
+    "Randomised controlled trials in adults receiving maintenance haemodialysis or peritoneal dialysis, including individually randomised, cluster-randomised, or randomised cross-over trials where eligible comparative data can be extracted; theses and dissertations reporting eligible randomised trials are included.",
+    "Trials comparing structured aerobic, resistance, combined, or other exercise training delivered during or between dialysis sessions against usual care/no exercise or a placebo/sham exercise condition.",
+    "Trials reporting quantitative timed sit-to-stand data in seconds for five repetitions, or an eligible timed five-to-ten-repetition version, with endpoint or within-arm change data sufficient to derive an arm-level mean, SD, and participant number."
+  ],
+  "exclusion_criteria": [
+    "Not an original empirical study; systematic reviews, meta-analyses, editorials, opinion pieces, and theoretical papers are excluded.",
+    "No comparison between an eligible exercise treatment and an eligible control condition, including trials whose control group performs a different active exercise or receives another active intervention.",
+    "No quantitative outcome data that can produce an effect size; studies lacking usable means and SDs (or convertible SE/SEM), t/F-values, proportions, or odds ratios are excluded from quantitative synthesis.",
+    "Completely unrelated to the research topic, including non-randomised studies, populations consisting of kidney transplant recipients or people with non-dialysis kidney disease, fixed-duration 30- or 60-second sit-to-stand repetition counts, repetitions-per-time results, timed up-and-go, six-minute walk, and outcomes other than the eligible timed sit-to-stand test."
+  ],
+  "moderators_to_extract": [
+    "Dialysis modality (haemodialysis versus peritoneal dialysis)",
+    "Exercise modality (aerobic, resistance, combined, or other structured exercise)",
+    "Exercise timing (intradialytic versus interdialytic/non-dialysis-session)",
+    "Programme duration and weekly exercise frequency",
+    "Control type (usual care/no exercise versus placebo/sham exercise)",
+    "Sit-to-stand version and data type (five versus five-to-ten repetitions; endpoint versus change score)"
+  ],
+  "search_start_year": 1980,
+  "effect_size_note": "Pool raw mean differences in seconds using a random-effects model, calculated as exercise minus control. MD < 0 indicates a shorter completion time and therefore better performance favouring exercise. Use end-of-intervention endpoint means and SDs; use change-score means and SDs only when endpoint data are unavailable and both arms are represented by change scores, and state this choice. Do not mix endpoint and change values across arms. Convert SE/SEM to SD as SD = SE \u00d7 sqrt(n) and convert all time units to seconds. Combine eligible multi-arm groups using standard pooled-mean and pooled-SD formulas, summing sample sizes and ensuring a shared control is used only once. Do not pool fixed-duration repetition counts or any non-sit-to-stand outcome.",
+  "target_effect_measure": "MD",
+  "methodology_effect_measure_hint": null,
+  "split_by_timepoint": false,
+  "single_outcome_target": "timed five-repetition sit-to-stand performance"
+}

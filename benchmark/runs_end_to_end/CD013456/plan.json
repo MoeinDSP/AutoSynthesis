@@ -1,0 +1,38 @@
+{
+  "research_question": "Among adults aged 18 years or older who experienced rape or sexual assault in adulthood, what is the effect of eligible psychosocial interventions, compared with an inactive control, on continuous PTSD symptom severity at the first assessment immediately after treatment?",
+  "treatment_label": "Psychosocial interventions for rape- or sexual-assault-related PTSD, including cognitive behavioural therapy (such as prolonged exposure, cognitive processing therapy, and stress inoculation), behavioural or exposure-based therapy, eye-movement approaches, memory-reconsolidation approaches, neurofeedback, narrative exposure therapy, and brief or low-intensity video or computerised interventions",
+  "control_label": "Inactive control: wait-list, usual care, no treatment, or assessment only",
+  "outcome_description": "PTSD symptom severity measured on a continuous total-score scale at the first assessment after the intervention ended. Extract post-treatment mean, SD, and number randomised or analysed per arm, preferring intention-to-treat data when available. If multiple PTSD measures are reported, select one per trial: clinician-administered total score (for example, CAPS) first; otherwise the trial's primary self-report total score (for example, PDS, PCL, PSS-SR, or IES-R). Do not use subscales. Use end-of-treatment values rather than change scores unless only change scores are available. Convert arm-level SE/SEM to SD using SD = SE \u00d7 sqrt(n), after checking table footnotes. Pool standardised mean differences as Hedges' g under a random-effects model. For eligible multi-arm trials, include each eligible active arm as a separate comparison with the shared inactive control and divide the control sample size equally across comparisons; exclude active-comparator arms.",
+  "positive_direction": "Under the requested coding, a positive Hedges' g means greater (worse) post-treatment PTSD symptom severity with the psychosocial intervention than with inactive control; a negative Hedges' g means fewer PTSD symptoms and favours the psychosocial intervention.",
+  "higher_score_is_worse": true,
+  "search_queries": [
+    "rape sexual assault PTSD psychosocial intervention randomized controlled trial",
+    "sexual assault posttraumatic stress cognitive behavioral exposure therapy randomized trial",
+    "rape PTSD EMDR narrative neurofeedback computerized intervention controlled trial"
+  ],
+  "inclusion_criteria": [
+    "Original randomised controlled trials enrolling adults aged 18 years or older who experienced rape or sexual assault in adulthood and evaluating a broadly eligible psychosocial intervention for PTSD symptoms.",
+    "Trials comparing at least one eligible psychosocial intervention arm with an inactive control such as wait-list, usual care, no treatment, or assessment only.",
+    "Trials reporting continuous PTSD total symptom severity at the first post-treatment assessment with quantitative data sufficient to calculate an effect size, including convertible variance statistics when necessary."
+  ],
+  "exclusion_criteria": [
+    "Not an original empirical study: systematic reviews, meta-analyses, editorials, opinion pieces, protocols without results, and theoretical papers are excluded.",
+    "No comparison between an eligible psychosocial treatment and an inactive control condition; this includes non-randomised studies and comparisons only against an active treatment.",
+    "No quantitative continuous PTSD outcome data that can produce an effect size, such as arm-level means with SDs or convertible SEs, t/F statistics, or other sufficient statistics; studies reporting only unusable qualitative or graphical results are excluded.",
+    "Completely unrelated to the research topic, including childhood sexual abuse-only samples, military or combat-trauma samples without sexual assault, participants younger than 18 years, outcomes other than PTSD symptom severity, or PTSD assessed only at later follow-up rather than immediately post-treatment."
+  ],
+  "moderators_to_extract": [
+    "Intervention type and therapeutic model",
+    "Delivery format and intensity (individual/group; therapist-led/self-guided; in-person/video/computerised; number of sessions)",
+    "PTSD measurement type (clinician-administered versus self-report) and instrument",
+    "Control condition type (wait-list, usual care, no treatment, or assessment only)",
+    "Sample characteristics, including mean age, sex/gender composition, and time since adult sexual assault",
+    "Risk-of-bias features, including allocation concealment, missing outcome data, and intention-to-treat analysis"
+  ],
+  "search_start_year": 1980,
+  "effect_size_note": "Calculate Hedges' g from end-of-treatment arm means, SDs, and sample sizes using intervention minus control, with small-sample correction. Preserve the requested direction so g < 0 indicates lower PTSD symptom severity and favours intervention. Reverse any unusually scored measure so higher values consistently represent worse symptoms. Use a random-effects model and report the pooled estimate with 95% CI, heterogeneity (tau-squared and I-squared), and prediction interval when estimable. Use post-treatment values, not 3-, 6-, or 12-month follow-up. For multi-arm studies sharing an inactive control, split the control n equally across eligible comparisons while retaining its mean and SD.",
+  "target_effect_measure": "SMD",
+  "methodology_effect_measure_hint": null,
+  "split_by_timepoint": false,
+  "single_outcome_target": "PTSD symptom severity"
+}

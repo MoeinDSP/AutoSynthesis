@@ -1,0 +1,46 @@
+[
+  {
+    "outcome_group_key": "kidney failure",
+    "outcome_family": "kidney failure",
+    "comparison_family": null,
+    "follow_up_timepoint": null,
+    "label": "kidney failure",
+    "k": 2,
+    "n_total": 20066,
+    "study_ids": [
+      "study_1",
+      "study_2"
+    ],
+    "insufficient_data": false,
+    "single_effect_g": null,
+    "result": {
+      "pooled_g": -0.43044040847424714,
+      "pooled_effect": -0.43044040847424714,
+      "pooled_se": 0.21654950791436672,
+      "ci_lower": -0.8548696448562773,
+      "ci_upper": -0.006011172092217021,
+      "z_value": -1.9877228658698332,
+      "p_value": 0.046842348588878854,
+      "tau_squared": 0.092976,
+      "tau": 0.3049,
+      "i_squared": 99.13,
+      "h_squared": 115.117,
+      "q_statistic": 115.117,
+      "q_df": 1,
+      "q_p_value": 0.0,
+      "k": 2,
+      "n_total": 20066,
+      "method": "REML",
+      "effect_measure": "RR",
+      "computation_scale": "HEDGES_G",
+      "effect_measure_source": "unresolved_fallback",
+      "effect_measure_conflict": "user requested RR, but the paper(s) explicitly report HR -- user request kept as authoritative; only 1/2 row(s) had raw inputs for RR (missing: ['study_2']) -- falling back to Hedges' g pooling for the whole group",
+      "favors_treatment": true
+    },
+    "effect_measure": "RR",
+    "computation_scale": "HEDGES_G",
+    "effect_measure_source": "unresolved_fallback",
+    "effect_measure_conflict": "user requested RR, but the paper(s) explicitly report HR -- user request kept as authoritative; only 1/2 row(s) had raw inputs for RR (missing: ['study_2']) -- falling back to Hedges' g pooling for the whole group",
+    "split_reason": null
+  }
+]

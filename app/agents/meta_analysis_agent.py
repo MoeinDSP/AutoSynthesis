@@ -42,7 +42,7 @@ from statistics.plots import (
 )
 from utils.outcome_grouping import DEFAULT_GROUP_KEY, MIN_K_FOR_POOLING, group_label, safe_filename_fragment
 from utils.effect_measures import (
-    RATIO_MEASURES, compute_native_row_effect, group_needs_scale_harmonization, measure_label, pool_group_native, resolve_group_effect_measure,
+    RATIO_MEASURES, EffectMeasureResolution, compute_native_row_effect, group_needs_scale_harmonization, measure_label, pool_group_native, resolve_group_effect_measure,
     dichotomous_tie_break, determine_favors_treatment,
 )
 from utils.effect_measure_text import normalize_effect_measure_text
@@ -287,6 +287,48 @@ def _interpret_group(result: MetaAnalysisResult, label: str, plan=None) -> Optio
         return None
 
 
+# Ratio measures a group may switch to when that lets more of its rows be pooled, in
+# tie-break order (Cochrane Handbook's dichotomous default RR first, then OR, then HR).
+_COVERAGE_CANDIDATES = (EffectMeasure.RR, EffectMeasure.OR, EffectMeasure.HR)
+
+
+def _prefer_max_coverage_ratio(effect_sizes, resolution, plan, harmonize_scale, conflict_notes):
+    """Data-driven choice between ratio measures for ONE outcome group: when the group
+    resolved to a ratio measure that only part of its rows can supply (e.g. three papers
+    report a hazard ratio while every other paper reports death counts, which give a risk
+    ratio but never a hazard ratio), switch to the ratio measure that can be computed for
+    the MOST rows. Ties keep the resolved measure. Never overrides an explicit user request
+    (plan.target_effect_measure), and never touches non-ratio groups (MD/SMD/Hedges' g).
+    Purely a count of rows with usable inputs -- nothing review- or outcome-specific."""
+    if plan is not None and getattr(plan, "target_effect_measure", None) is not None:
+        return resolution
+    if resolution.computation_scale not in RATIO_MEASURES:
+        return resolution
+
+    def n_usable(measure):
+        n = 0
+        for es in effect_sizes:
+            value, variance = compute_native_row_effect(
+                measure, es.raw_measure_inputs, es.hedges_g, es.variance, harmonize_scale=harmonize_scale)
+            if value is not None and variance not in (None, 0):
+                n += 1
+        return n
+
+    base = n_usable(resolution.computation_scale)
+    best, best_n = resolution.computation_scale, base
+    for measure in _COVERAGE_CANDIDATES:
+        n = n_usable(measure)
+        if n > best_n:
+            best, best_n = measure, n
+    if best == resolution.computation_scale:
+        return resolution
+    conflict_notes.append(
+        f"{resolution.computation_scale.value} ({resolution.source}) computable for only {base}/{len(effect_sizes)} "
+        f"row(s); pooled as {best.value}, computable for {best_n}/{len(effect_sizes)} row(s)")
+    return EffectMeasureResolution(effect_measure=best, computation_scale=best, source="max_coverage",
+                                   conflict=resolution.conflict)
+
+
 def _resolve_and_populate_native(
     group_key: str, effect_sizes: List[EffectSizeRecord], plan
 ) -> Tuple[EffectMeasure, EffectMeasure, str, Optional[str], List[EffectSizeRecord]]:
@@ -303,6 +345,7 @@ def _resolve_and_populate_native(
     conflict_notes = [resolution.conflict] if resolution.conflict else []
 
     harmonize_scale = group_needs_scale_harmonization(effect_sizes)
+    resolution = _prefer_max_coverage_ratio(effect_sizes, resolution, plan, harmonize_scale, conflict_notes)
     if resolution.computation_scale == EffectMeasure.MD and not harmonize_scale:
         with_range = [es.study_id for es in effect_sizes if (es.raw_measure_inputs or {}).get("scale_min") is not None]
         if with_range and len(with_range) < len(effect_sizes):

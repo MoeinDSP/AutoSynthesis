@@ -1,0 +1,38 @@
+{
+  "research_question": "Among children in low- and middle-income countries, what is the effect of mobile-phone reminders (SMS text messages, live phone calls, and/or automated voice calls) sent to parents or caregivers, compared with routine immunisation care without reminders, on receipt of the third dose of a DTP-containing vaccine (DTP3/DPT3/pentavalent-3/Penta-3) at the study's main follow-up assessment for that dose?",
+  "treatment_label": "Parent/caregiver mobile-phone reminders alone (SMS text messages and/or live or automated voice calls)",
+  "control_label": "Routine immunisation care without reminders",
+  "outcome_description": "Binary receipt/completion of the third dose of a DTP-containing vaccine (DTP3/DPT3/pentavalent-3/Penta-3): number of children who received the dose divided by all children randomised or enrolled in each arm at the study's primary/main follow-up for that dose (for example, by 14 weeks, 18 weeks, 6 months, or 12 months of age). Extract crude arm-level event counts and intention-to-treat totals. If only percentages are reported, derive counts using the number randomised in that arm. Prefer overall receipt/completion over timely receipt or receipt without delay; if doses are reported separately, use dose 3 only, or completion of all three DTP-containing doses. Do not include other vaccine outcomes, fully immunised status, timeliness/delay, or costs.",
+  "positive_direction": "A risk ratio greater than 1 means that more children received DTP3/Penta-3 in the mobile-phone reminder arm than in routine care and therefore favours reminders.",
+  "higher_score_is_worse": false,
+  "search_queries": [
+    "mobile phone SMS reminders childhood DTP3 vaccination randomized trial",
+    "text message phone call reminder pentavalent-3 immunisation controlled trial",
+    "caregiver mobile reminder DPT3 vaccine uptake cluster randomized"
+  ],
+  "inclusion_criteria": [
+    "Individually randomised or cluster-randomised controlled trials conducted in low- or middle-income countries and enrolling children eligible for DTP3/Penta-3 vaccination, with reminders directed to a parent or caregiver.",
+    "The eligible intervention is an SMS text message, live phone call, automated voice call, or a combination of these mobile-phone reminders delivered without monetary incentives, education packages, or other substantive co-interventions; the comparator is routine immunisation care with no reminder.",
+    "The study reports, or permits derivation of, quantitative arm-level data for overall receipt/completion of DTP3/DPT3/pentavalent-3/Penta-3 at the main follow-up assessment for that dose."
+  ],
+  "exclusion_criteria": [
+    "Not an original empirical study; systematic reviews, meta-analyses, editorials, opinion pieces, protocols without results, and theoretical papers are excluded.",
+    "No comparison between a mobile-phone reminder treatment condition and a routine-care control condition without reminders; this includes single-arm studies and trials lacking an eligible no-reminder arm.",
+    "No quantitative outcome data capable of producing an effect size, such as arm-level events and totals, percentages with denominators, means and SDs, t/F-values, proportions, or odds ratios; studies are excluded if usable crude DTP3 receipt counts cannot be obtained or derived. Adjusted odds ratios, logistic-regression estimates, cluster-adjusted GEE risk ratios, and converted odds ratios are not substitutes when raw counts are unavailable.",
+    "Completely unrelated to the research topic, or ineligible because it is non-randomised/controlled before-after, is conducted outside low- and middle-income countries, evaluates only reminders combined with incentives or other substantive co-interventions, or reports only measles, BCG, OPV, yellow fever, fully immunised/all-scheduled-vaccines, timeliness/delay, or cost outcomes rather than overall DTP3/Penta-3 receipt."
+  ],
+  "moderators_to_extract": [
+    "Reminder modality (SMS, live call, automated voice call, or multimodal)",
+    "Randomisation unit and design (individual versus cluster randomised)",
+    "Reminder schedule (number, frequency, and timing relative to the due date)",
+    "Country, World Bank income classification, and geographic region",
+    "Age or timing of the main outcome follow-up",
+    "Outcome ascertainment source (vaccination card/registry/clinic record versus caregiver report)"
+  ],
+  "search_start_year": 1990,
+  "effect_size_note": "Pool crude arm-level risk ratios using a random-effects model. For each eligible comparison, use DTP3/Penta-3 recipients as events and all randomised/enrolled participants as intention-to-treat totals. Convert reported percentages to event counts using randomised arm totals, documenting rounding. Do not use per-protocol or follow-up-only denominators when intention-to-treat denominators are available. Do not use adjusted odds ratios, logistic-regression estimates, cluster-adjusted GEE risk ratios, or convert odds ratios into the pooled result when raw counts are available. In multi-arm trials, compare the reminders-only arm with the no-reminder routine-care arm and ignore incentive-combination, education-only, and other co-intervention arms. For cluster-randomised trials, extract crude counts as requested and separately record clustering information (number of clusters, cluster sizes, ICC/design effect, and any reported cluster-adjusted estimate) for sensitivity assessment and correct variance handling where possible. Use the study's main follow-up for receipt of dose 3 and select overall receipt/completion rather than timeliness.",
+  "target_effect_measure": "RR",
+  "methodology_effect_measure_hint": null,
+  "split_by_timepoint": false,
+  "single_outcome_target": "receipt of DTP3/Penta-3"
+}

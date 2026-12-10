@@ -1,0 +1,38 @@
+{
+  "research_question": "Among pregnant individuals, what is the effect of any iron-containing supplement, compared with the same supplement without iron or with placebo/no treatment, on maternal iron-deficiency anaemia at term, defined as haemoglobin <110 g/L plus at least one additional laboratory indicator of iron deficiency and assessed at 37 weeks' gestation or later?",
+  "treatment_label": "Any iron-containing supplement administered during pregnancy",
+  "control_label": "The same supplement without iron, placebo, or no treatment",
+  "outcome_description": "Maternal iron-deficiency anaemia at term: a binary outcome defined by haemoglobin <110 g/L together with at least one additional laboratory indicator of iron deficiency, measured at 37 weeks' gestation or later. Pool risk ratios; trials with zero events in both arms are not estimable and will be excluded from pooling.",
+  "positive_direction": "A positive treatment effect means that iron-containing supplementation reduces the risk of maternal iron-deficiency anaemia at term compared with the control condition.",
+  "higher_score_is_worse": true,
+  "search_queries": [
+    "pregnancy iron supplementation randomized trial anaemia term",
+    "antenatal iron supplement placebo controlled iron deficiency anaemia",
+    "prenatal iron-containing supplement haemoglobin ferritin trial"
+  ],
+  "inclusion_criteria": [
+    "Randomised controlled trials (individually randomised, cluster-randomised, or cross-over) and quasi-randomised trials comparing an iron-containing supplement during pregnancy with the same supplement without iron, placebo, or no treatment.",
+    "Pregnant participants receiving any formulation, dose, schedule, or duration of an iron-containing supplement, alone or as part of a multinutrient supplement, provided the comparator isolates the contribution of iron.",
+    "Reports maternal iron-deficiency anaemia assessed at 37 weeks' gestation or later, defined as haemoglobin <110 g/L plus at least one additional laboratory indicator of iron deficiency, with quantitative data sufficient to derive arm-level event counts or an equivalent effect estimate."
+  ],
+  "exclusion_criteria": [
+    "Not an original empirical study; systematic reviews, meta-analyses, editorials, opinion pieces, theoretical papers, protocols without results, and other non-empirical reports are excluded.",
+    "No comparison between an iron-containing treatment condition and an eligible control condition consisting of the same supplement without iron, placebo, or no treatment.",
+    "No quantitative outcome data that can produce an effect size; usable event counts/proportions, means and standard deviations, t/F-values, or odds ratios/equivalent estimates are required. Trials with zero maternal iron-deficiency anaemia events in both arms are considered not estimable and excluded from pooling.",
+    "Completely unrelated to iron supplementation during pregnancy or to maternal iron-deficiency anaemia at term as operationally defined."
+  ],
+  "moderators_to_extract": [
+    "Iron dose and formulation",
+    "Supplement composition (iron alone versus iron-containing multinutrient)",
+    "Gestational age at supplementation initiation and treatment duration",
+    "Comparator type (same supplement without iron, placebo, or no treatment)",
+    "Baseline maternal anaemia or iron-deficiency status",
+    "Study design and risk-of-bias features, including individual versus cluster randomisation"
+  ],
+  "search_start_year": 1940,
+  "effect_size_note": "Pool the binary outcome using risk ratios (RR), oriented so values below 1 indicate lower risk with iron supplementation; present interpretation consistently as benefit from risk reduction. Use an appropriate random-effects model with 95% confidence intervals, assess statistical heterogeneity, and conduct sensitivity analyses where feasible. Trials reporting zero events in both arms are not estimable for RR and must be excluded from pooling, while single-zero-event trials remain eligible and should be handled using a prespecified valid sparse-data method. Document study selection, exclusions, data extraction, risk-of-bias assessment, and synthesis according to PRISMA 2020.",
+  "target_effect_measure": "RR",
+  "methodology_effect_measure_hint": null,
+  "split_by_timepoint": false,
+  "single_outcome_target": "maternal iron-deficiency anaemia at term"
+}

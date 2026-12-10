@@ -1,0 +1,52 @@
+[
+  {
+    "outcome_group_key": "bmi in kg/m\u00b2",
+    "outcome_family": "BMI in kg/m\u00b2",
+    "comparison_family": null,
+    "follow_up_timepoint": "Later short-term post-intervention (>3 to 12 months)",
+    "label": "BMI in kg/m\u00b2",
+    "k": 8,
+    "n_total": 1699,
+    "study_ids": [
+      "study_6",
+      "study_13",
+      "study_14",
+      "study_15",
+      "study_16",
+      "study_22",
+      "study_23",
+      "study_25"
+    ],
+    "insufficient_data": false,
+    "single_effect_g": null,
+    "result": {
+      "pooled_g": -0.677190963429654,
+      "pooled_effect": -0.677190963429654,
+      "pooled_se": 0.3514347570418249,
+      "ci_lower": -1.3659904301472148,
+      "ci_upper": 0.011608503287906857,
+      "z_value": -1.9269322395139767,
+      "p_value": 0.05398807505454251,
+      "tau_squared": 0.690057,
+      "tau": 0.8307,
+      "i_squared": 92.44,
+      "h_squared": 13.231,
+      "q_statistic": 44.598,
+      "q_df": 6,
+      "q_p_value": 0.0,
+      "k": 7,
+      "n_total": 1250,
+      "method": "REML",
+      "effect_measure": "MD",
+      "computation_scale": "MD",
+      "effect_measure_source": "explicit_user_request",
+      "effect_measure_conflict": "paper(s) explicitly report mean difference, but rows in this group do not share a common outcome_units value -- MD is scale-dependent (unlike RR/OR/HR), so this signal is not trusted alone; falling through to standardized-effect pooling; 1 row(s) excluded from native MD pooling for lacking raw inputs: ['study_22']",
+      "favors_treatment": true
+    },
+    "effect_measure": "MD",
+    "computation_scale": "MD",
+    "effect_measure_source": "explicit_user_request",
+    "effect_measure_conflict": "paper(s) explicitly report mean difference, but rows in this group do not share a common outcome_units value -- MD is scale-dependent (unlike RR/OR/HR), so this signal is not trusted alone; falling through to standardized-effect pooling; 1 row(s) excluded from native MD pooling for lacking raw inputs: ['study_22']",
+    "split_reason": null
+  }
+]

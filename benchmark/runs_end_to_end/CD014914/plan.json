@@ -1,0 +1,38 @@
+{
+  "research_question": "Among people with a naturally acquired common cold, what is the effect of zinc administered as oral lozenges, oral tablets, or intranasal preparations, compared with placebo, on mean cold duration in treatment trials?",
+  "treatment_label": "Zinc treatment (oral lozenges, oral tablets, or intranasal preparations)",
+  "control_label": "Placebo",
+  "outcome_description": "Mean duration of the common cold in days, measured from the start of treatment or from symptom onset as defined by each trial until resolution of the cold. Extract only continuous mean-duration data and pool the mean difference between zinc and placebo groups; do not include the proportion with ongoing symptoms at study end, overall or individual-symptom severity, duration of individual symptoms, adverse events, prevention outcomes, or any other outcome.",
+  "positive_direction": "A positive effect means that zinc shortens the mean duration of the common cold compared with placebo.",
+  "higher_score_is_worse": true,
+  "search_queries": [
+    "zinc common cold placebo treatment trial duration",
+    "zinc lozenge tablet naturally acquired cold randomized controlled duration",
+    "intranasal zinc common cold placebo trial recovery time"
+  ],
+  "inclusion_criteria": [
+    "Randomised controlled trials (individually randomised, cluster-randomised, or cross-over) and quasi-randomised trials comparing zinc treatment with placebo; non-randomised and observational designs are not eligible.",
+    "Participants have a naturally acquired common cold and receive zinc as treatment after cold onset, delivered as oral lozenges, oral tablets, or an intranasal preparation.",
+    "The study reports mean total cold duration in days, from treatment initiation or symptom onset (according to the trial definition) to cold resolution, with quantitative information sufficient to estimate a between-group mean difference and its variance."
+  ],
+  "exclusion_criteria": [
+    "Not an original empirical study; systematic reviews, meta-analyses, editorials, opinion pieces, theoretical papers, protocols without results, and narrative reviews are excluded.",
+    "No comparison between a zinc treatment condition and a placebo control condition.",
+    "No quantitative outcome data capable of producing an effect size; eligible reporting requires group means and SDs or convertible statistics such as SEs, confidence intervals, t/F values, or other data sufficient to estimate the mean difference and variance. Proportions, odds ratios, or other binary end-of-study symptom outcomes alone are insufficient.",
+    "Completely unrelated to zinc treatment of naturally acquired common colds, or reports only prevention, severity scores, duration of individual symptoms, adverse events, or another non-target outcome."
+  ],
+  "moderators_to_extract": [
+    "Zinc route and formulation (lozenge, tablet, or intranasal preparation)",
+    "Daily elemental zinc dose and zinc salt/compound",
+    "Timing of treatment initiation relative to symptom onset",
+    "Trial definition of time origin and cold resolution",
+    "Participant age group and population setting",
+    "Risk-of-bias features, including randomisation, allocation concealment, blinding, attrition, and selective reporting"
+  ],
+  "search_start_year": 1984,
+  "effect_size_note": "Use mean difference in days. Orient estimates so positive values indicate a shorter cold with zinc than placebo (equivalently, placebo mean duration minus zinc mean duration). Keep the trial-defined time origin and resolution criterion, record both for assessment of heterogeneity, and avoid double-counting shared placebo groups in multi-arm trials.",
+  "target_effect_measure": "MD",
+  "methodology_effect_measure_hint": null,
+  "split_by_timepoint": false,
+  "single_outcome_target": "duration of the common cold"
+}

@@ -1,0 +1,38 @@
+{
+  "research_question": "Among women with urinary incontinence, what is the effect on incontinence-related quality of life of indirect physical training (exercises that are not pelvic floor muscle contractions, such as general core, hip, or trunk exercises) combined with direct pelvic floor muscle training (PFMT), compared with direct PFMT alone?",
+  "treatment_label": "Indirect core/hip/trunk exercise combined with direct pelvic floor muscle training (PFMT)",
+  "control_label": "Direct pelvic floor muscle training (PFMT) alone, with no added indirect exercise component",
+  "outcome_description": "Incontinence-related quality of life measured with a validated or clearly described condition-specific patient-reported scale. Pool only this outcome and harmonize scale direction so that higher values represent better incontinence-related quality of life; do not pool urinary-incontinence episodes, leakage quantity, symptom severity alone, subjective cure or improvement, satisfaction, or other outcomes. When several eligible quality-of-life instruments or estimates are reported within a study, apply a prespecified hierarchy favoring the primary validated incontinence-specific quality-of-life measure and the assessment closest to the end of the supervised intervention to avoid double counting participants.",
+  "positive_direction": "A positive Hedges' g means that adding indirect core, hip, or trunk exercise to direct PFMT produces better incontinence-related quality of life than direct PFMT alone.",
+  "higher_score_is_worse": false,
+  "search_queries": [
+    "urinary incontinence women pelvic floor muscle training core hip trunk exercise randomized trial quality of life",
+    "female urinary incontinence PFMT abdominal core stabilization exercise controlled comparison quality of life",
+    "women incontinence pelvic floor training combined general exercise trial incontinence quality of life"
+  ],
+  "inclusion_criteria": [
+    "Women with urinary incontinence of any type or mixed female samples for which data for women with urinary incontinence are separately extractable; studies must report incontinence-related quality of life quantitatively.",
+    "The intervention arm must combine direct PFMT with a distinct indirect exercise component that does not itself require pelvic floor muscle contraction, such as general core, abdominal, hip, stabilization, or trunk exercise; the comparator must be direct PFMT alone without the added indirect component. Otherwise identical co-interventions are permissible when balanced between groups.",
+    "Eligible designs are individually randomized, cluster-randomized, or cross-over randomized controlled trials and quasi-randomized trials."
+  ],
+  "exclusion_criteria": [
+    "Not an original empirical study; systematic reviews, meta-analyses, editorials, opinion pieces, protocols without results, and theoretical papers are excluded.",
+    "No eligible comparison between combined indirect exercise plus direct PFMT and direct PFMT alone; specifically exclude indirect training alone versus PFMT and coordinated body-movement training performed with simultaneous pelvic floor muscle contraction versus PFMT.",
+    "No quantitative incontinence-related quality-of-life data capable of producing an effect size; eligible information includes means and standard deviations, change-score data, t/F statistics, or other convertible quantitative statistics (and, where relevant, proportions or odds ratios), with sufficient group-level information.",
+    "Completely unrelated to women with urinary incontinence, direct PFMT, the specified added indirect training, or incontinence-related quality of life."
+  ],
+  "moderators_to_extract": [
+    "urinary incontinence type (stress, urgency, mixed, or unspecified)",
+    "type of added indirect exercise (core/abdominal, hip, trunk/stabilization, general exercise, or multicomponent)",
+    "PFMT and indirect-training dose, frequency, duration, and supervision",
+    "study design and randomization unit (individual, cluster, cross-over, or quasi-randomized)",
+    "quality-of-life instrument and whether endpoint or change scores were used",
+    "participant characteristics, including mean age and postpartum/menopausal status"
+  ],
+  "search_start_year": 1990,
+  "effect_size_note": "Pool standardized mean differences using bias-corrected Hedges' g. Reverse-code instruments when necessary so that higher scores consistently indicate better incontinence-related quality of life and positive effects favor combined indirect training plus PFMT. Prefer adjusted estimates only when compatible across studies; otherwise derive g from group-level endpoint or change-score data using a prespecified hierarchy. Use an appropriate random-effects model, account for cluster or cross-over designs, avoid double counting multi-arm samples, quantify heterogeneity, and assess small-study effects when the number of studies permits.",
+  "target_effect_measure": "HEDGES_G",
+  "methodology_effect_measure_hint": null,
+  "split_by_timepoint": false,
+  "single_outcome_target": "incontinence-related quality of life"
+}

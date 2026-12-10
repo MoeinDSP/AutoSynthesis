@@ -1,0 +1,19 @@
+{
+ "query": "('fenoldopam'/exp OR fenoldopam*:ti,ab,kw OR corlopam*:ti,ab,kw OR \"fenoldopam mesylate\":ti,ab,kw OR \"fenoldopam mesilate\":ti,ab,kw OR \"fenoldopam methanesulfonate\":ti,ab,kw OR \"SKF 82526\":ti,ab,kw OR \"SKF-82526\":ti,ab,kw OR SKF82526:ti,ab,kw OR \"SK and F 82526\":ti,ab,kw OR \"SK&F 82526\":ti,ab,kw OR \"67227-56-9\":ti,ab,kw OR \"67227-57-0\":ti,ab,kw)",
+ "count": null,
+ "blocks": {
+  "population": "",
+  "intervention": "('fenoldopam'/exp OR fenoldopam*:ti,ab,kw OR corlopam*:ti,ab,kw OR \"fenoldopam mesylate\":ti,ab,kw OR \"fenoldopam mesilate\":ti,ab,kw OR \"fenoldopam methanesulfonate\":ti,ab,kw OR \"SKF 82526\":ti,ab,kw OR \"SKF-82526\":ti,ab,kw OR SKF82526:ti,ab,kw OR \"SK and F 82526\":ti,ab,kw OR \"SK&F 82526\":ti,ab,kw OR \"67227-56-9\":ti,ab,kw OR \"67227-57-0\":ti,ab,kw)",
+  "design": ""
+ },
+ "notes": "The population block was omitted because all clinical populations are eligible. The comparator and AKI outcome were not searched. The RCT filter was omitted because the protocol explicitly includes quasi-randomized designs. No date or language limits were applied.",
+ "first_attempt": {
+  "query": "('fenoldopam'/exp OR fenoldopam*:ti,ab,kw OR corlopam*:ti,ab,kw OR \"fenoldopam mesylate\":ti,ab,kw OR \"fenoldopam mesilate\":ti,ab,kw OR \"fenoldopam methanesulfonate\":ti,ab,kw OR \"SKF 82526\":ti,ab,kw OR \"SKF-82526\":ti,ab,kw OR SKF82526:ti,ab,kw OR \"SK and F 82526\":ti,ab,kw OR \"SK&F 82526\":ti,ab,kw OR \"67227-56-9\":ti,ab,kw OR \"67227-57-0\":ti,ab,kw)",
+  "count": null
+ },
+ "revised": false,
+ "review": "CD012905",
+ "model": "openai/gpt-5.6-sol",
+ "balanced": true,
+ "research_question": "Among patients in any clinical population, what is the effect of fenoldopam versus placebo or saline control on the risk of developing acute kidney injury (AKI), based on AKI events and total participants randomized per arm, with cardiac-surgery patients examined as a prespecified subgroup rather than as the sole population?"
+}

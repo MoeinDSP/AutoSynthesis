@@ -1,0 +1,38 @@
+{
+  "research_question": "In people with multiple sclerosis, what is the effect of memory rehabilitation, compared with no intervention, usual care, or an active comparator, on subjective self-reported memory functioning at an intermediate follow-up approximately 1 to 6 months after treatment?",
+  "treatment_label": "Memory rehabilitation for people with multiple sclerosis",
+  "control_label": "Control condition (no intervention, usual care, or active comparator)",
+  "outcome_description": "Subjective memory only: self-reported memory functioning, perceived memory ability, or perceived memory problems measured with a memory questionnaire at an intermediate follow-up approximately 1 to 6 months after treatment. Do not extract, classify, or pool objective verbal memory, visual memory, working memory, information processing, quality of life, activities of daily living, or any other outcome. Harmonize scale direction so higher analysis scores represent better subjective memory functioning (fewer perceived memory problems). If multiple eligible assessments occur within the 1-to-6-month window, use the assessment closest to 3 months after treatment, applying the same rule across studies.",
+  "positive_direction": "A positive Hedges' g means that memory rehabilitation produced better subjective self-reported memory functioning (or fewer perceived memory problems) than the control condition at intermediate follow-up.",
+  "higher_score_is_worse": false,
+  "search_queries": [
+    "multiple sclerosis memory rehabilitation randomized trial subjective memory",
+    "multiple sclerosis cognitive rehabilitation controlled trial memory questionnaire",
+    "multiple sclerosis memory training experiment self reported memory outcome"
+  ],
+  "inclusion_criteria": [
+    "Participants are people with multiple sclerosis, and the intervention is intended to rehabilitate, train, compensate for, or otherwise improve memory; mixed neurological samples are eligible only when data for participants with multiple sclerosis can be extracted separately.",
+    "Eligible designs are randomised controlled trials (individually randomised, cluster-randomised, or cross-over) and quasi-randomised trials comparing memory rehabilitation with no intervention, usual care, or an active comparator.",
+    "The study reports a quantitative measure of subjective, self-reported memory functioning or perceived memory problems at an intermediate follow-up approximately 1 to 6 months after treatment, with sufficient information potentially obtainable from the report or authors to estimate a between-group effect."
+  ],
+  "exclusion_criteria": [
+    "Not an original empirical study; systematic reviews, meta-analyses, editorials, opinion pieces, theoretical papers, protocols without results, and other non-empirical reports are excluded.",
+    "No comparison between a memory-rehabilitation treatment condition and an eligible control condition.",
+    "No quantitative subjective-memory outcome data that can produce an effect size; means and standard deviations, t/F-values, proportions, odds ratios, or equivalent convertible statistics are required.",
+    "Completely unrelated to memory rehabilitation in multiple sclerosis, or reports only non-subjective-memory outcomes such as verbal memory, visual memory, working memory, information processing, quality of life, or activities of daily living."
+  ],
+  "moderators_to_extract": [
+    "Comparator type (no intervention, usual care, or active comparator)",
+    "Memory-rehabilitation approach (restorative training, compensatory strategy training, or combined)",
+    "Delivery format and mode (individual or group; in-person, remote, or hybrid)",
+    "Time from treatment completion to the eligible follow-up assessment",
+    "Multiple sclerosis phenotype and baseline disability or cognitive-impairment profile",
+    "Intervention dose and duration"
+  ],
+  "search_start_year": 1990,
+  "effect_size_note": "Pool between-group standardised mean differences as Hedges' g using a random-effects model. Prefer endpoint scores at the prespecified intermediate follow-up; use change scores when endpoint data are unavailable and combine them with endpoint SMDs only using standard compatible methods. Reverse-code instruments as needed so positive values favor memory rehabilitation. For multi-arm studies, combine eligible intervention or control arms when clinically appropriate or otherwise split the shared group to avoid double-counting. For cross-over trials, use paired estimates when available and avoid data from periods at material risk of carry-over. Use one eligible subjective-memory effect per independent comparison, selecting the assessment closest to 3 months when more than one falls within 1 to 6 months. Assess heterogeneity with tau-squared and I-squared, conduct sensitivity analyses for risk of bias and effect-size assumptions where feasible, and assess small-study effects only when enough studies are available.",
+  "target_effect_measure": "SMD",
+  "methodology_effect_measure_hint": null,
+  "split_by_timepoint": false,
+  "single_outcome_target": "subjective memory functioning"
+}

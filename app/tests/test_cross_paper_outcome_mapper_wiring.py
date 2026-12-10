@@ -466,3 +466,40 @@ def test_mismatched_comparator_type_flows_through_via_comparison_family(tmp_path
     }]
     result = _run_mapping_node(paper_results, tool_calls, tmp_path)
     assert result["paper_results"][0]["comparison_family"] == "app_vs_app"
+
+
+def _candidate_call(row_index, name, **extra):
+    call = {"row_index": row_index, "source_outcome_name": name, "research_question_id": "RQ1",
+            "research_question_text": "q", "target_construct": "subjective memory",
+            "outcome_family": "subjective_cognitive_function", "effect_direction": "higher_is_better",
+            "meta_analysis_candidate": True, "conversion_priority": "direct", "conversion_reason": "means/SDs"}
+    call.update(extra)
+    return call
+
+
+def test_rejection_without_structured_reason_is_overruled_and_flagged(tmp_path):
+    """CD013456 failure mode: a correctly extracted row rejected with no stated reason. Without an
+    allowed exclusion_reason AND evidence, the row stays a meta-analysis candidate and a flag records it."""
+    rows = [{"paper_id": "p1", "outcome_name": "a"}, {"paper_id": "p2", "outcome_name": "b"},
+            {"paper_id": "p3", "outcome_name": "c"}]
+    calls = [_candidate_call(0, "a", meta_analysis_candidate=False),
+             _candidate_call(1, "b", meta_analysis_candidate=False, exclusion_reason="vibes",
+                             exclusion_evidence="looks off"),
+             _candidate_call(2, "c", meta_analysis_candidate=False, exclusion_reason="different_timepoint")]
+    out = _run_mapping_node(rows, calls, tmp_path)
+    assert all(r["meta_analysis_candidate"] is True for r in out["paper_results"])
+    assert all(r["mapping_exclusion_reason"] is None for r in out["paper_results"])
+    flagged = [f for f in out["validation_flags"] if f.auto_action == "kept_candidate"]
+    assert len(flagged) == 3
+
+
+def test_rejection_with_structured_reason_and_evidence_is_kept_and_recorded(tmp_path):
+    rows = [{"paper_id": "p1", "outcome_name": "memory at 12 months"}]
+    calls = [_candidate_call(0, "memory at 12 months", meta_analysis_candidate=False,
+                             exclusion_reason="different_timepoint",
+                             exclusion_evidence="outcome_name says 12 months; question asks post-treatment")]
+    out = _run_mapping_node(rows, calls, tmp_path)
+    row = out["paper_results"][0]
+    assert row["meta_analysis_candidate"] is False
+    assert row["mapping_exclusion_reason"].startswith("different_timepoint: outcome_name says 12 months")
+    assert not [f for f in out["validation_flags"] if f.auto_action == "kept_candidate"]

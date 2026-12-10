@@ -1,0 +1,38 @@
+{
+  "research_question": "Among people with cancer receiving radiotherapy, with or without concomitant chemotherapy, what is the effect of probiotics compared with placebo on the incidence of grade 2 or higher diarrhoea?",
+  "treatment_label": "Probiotics administered during radiotherapy, with or without chemotherapy",
+  "control_label": "Placebo administered during radiotherapy, with or without chemotherapy",
+  "outcome_description": "Incidence of grade 2 or higher diarrhoea during or following radiotherapy, based on the grading criteria used by each eligible study; extract the number of participants experiencing at least one grade \u22652 diarrhoea event and the number analysed in each group.",
+  "positive_direction": "A positive standardized effect means that probiotics are beneficial by reducing the incidence of grade 2 or higher diarrhoea compared with placebo; for the requested risk-ratio analysis, an RR below 1 favors probiotics.",
+  "higher_score_is_worse": true,
+  "search_queries": [
+    "probiotics placebo radiotherapy cancer diarrhoea randomized trial",
+    "probiotic pelvic radiotherapy chemoradiotherapy diarrhoea controlled trial",
+    "Lactobacillus placebo radiation induced diarrhoea cancer trial"
+  ],
+  "inclusion_criteria": [
+    "Randomised controlled trials (individually randomised, cluster-randomised, or cross-over where usable comparative data are available) and quasi-randomised trials comparing probiotics with placebo.",
+    "Participants with any cancer type receiving radiotherapy to any anatomical site, either alone or with concurrent chemotherapy; mixed populations are eligible when relevant participant data are separable.",
+    "Studies reporting a quantitative incidence outcome for grade 2 or higher diarrhoea, or sufficiently detailed diarrhoea-grade data from which this incidence can be derived."
+  ],
+  "exclusion_criteria": [
+    "Not an original empirical study; systematic reviews, meta-analyses, editorials, opinion pieces, theoretical papers, protocols without results, and narrative reviews are excluded.",
+    "No comparison between a probiotic treatment condition and a placebo control condition.",
+    "No quantitative outcome data capable of producing an effect size; eligible data include event counts or proportions, or other statistics permitting derivation of a risk ratio (and, where relevant, means with SDs, t/F-values, or odds ratios).",
+    "Completely unrelated to probiotics, cancer radiotherapy, or treatment-associated diarrhoea."
+  ],
+  "moderators_to_extract": [
+    "Cancer type and radiotherapy treatment site, especially pelvic versus non-pelvic irradiation",
+    "Radiotherapy modality, dose, and fractionation",
+    "Concurrent chemotherapy use and regimen",
+    "Probiotic species/strain composition, dose, formulation, and treatment duration",
+    "Diarrhoea grading system and outcome-assessment time point",
+    "Study design and risk-of-bias features, including randomisation, allocation concealment, and attrition"
+  ],
+  "search_start_year": 1980,
+  "effect_size_note": "Pool study-level risk ratios using the number of participants with grade 2 or higher diarrhoea and the total number analysed per arm. An RR below 1 favors probiotics. Prefer intention-to-treat data when available; document handling of zero-event studies, use an appropriate continuity correction only when required, and conduct random-effects pooling with heterogeneity and sensitivity analyses consistent with PRISMA 2020 reporting.",
+  "target_effect_measure": "RR",
+  "methodology_effect_measure_hint": null,
+  "split_by_timepoint": false,
+  "single_outcome_target": "incidence of grade 2 or higher diarrhoea"
+}

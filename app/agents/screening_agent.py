@@ -15,6 +15,8 @@ default to INCLUDE, so the screen can only remove clearly irrelevant records.
 Excluded records are written to screening_decisions (stage "Screening" in
 paper_tracking.csv and the PRISMA "records excluded" box) with the LLM's
 short reason.
+
+Records are screened in batches of SCREENING_BATCH_SIZE per LLM call.
 """
 
 import logging
@@ -22,6 +24,7 @@ from concurrent.futures import ThreadPoolExecutor
 from typing import Dict, List
 
 from langchain_core.tools import tool
+from pydantic import BaseModel, Field
 
 import config
 from agents.llm import llm
@@ -34,14 +37,18 @@ logger = logging.getLogger(__name__)
 _MAX_ABSTRACT_CHARS = 6000
 
 
+class _Verdict(BaseModel):
+    n: int = Field(description="number of the record in this batch")
+    decision: str = Field(description="'include' (may be eligible -> retrieve full text) or 'exclude' "
+                                      "(clearly cannot answer the research question)")
+    reason: str = Field(description="concise phrase (<= 8 words), e.g. 'different population', 'systematic review', "
+                                    "'may meet criteria'")
+
+
 @tool
-def screening_decision(decision: str, reason: str) -> str:
-    """Record the title/abstract screening verdict for this record.
-    decision: 'include' (may be eligible -> retrieve full text) or 'exclude'
-    (clearly cannot answer the research question).
-    reason: concise phrase (<= 8 words), e.g. 'different population',
-    'different intervention', 'no relevant comparator', 'systematic review',
-    'protocol only', 'animal study', 'outcome not measured', 'may meet criteria'."""
+def screening_decisions(decisions: List[_Verdict]) -> str:
+    """Record the title/abstract screening verdict for EVERY record of the batch: one entry per record number,
+    with decision and a concise reason."""
     return "screening_recorded"
 
 
@@ -66,29 +73,53 @@ def _system_prompt(plan: MetaAnalysisPlan) -> str:
         "the abstract is missing or too short to judge. The outcome of interest is "
         "often not mentioned in an abstract; do not exclude only because the "
         "abstract does not name it.\n\n"
-        "Call `screening_decision` exactly once with your decision and a short reason."
+        "You get several numbered records. Judge each record on its own. Call `screening_decisions` once, "
+        "with exactly one entry per record number."
     )
 
 
-def _screen_one(bound, system_prompt: str, paper: PaperRecord) -> Dict:
-    abstract = (paper.abstract or "").strip()[:_MAX_ABSTRACT_CHARS]
-    user_msg = (
-        f"Title: {paper.title}\n"
-        f"Year: {paper.year or 'unknown'}\n\n"
-        f"Abstract:\n{abstract or '[no abstract available]'}"
-    )
+_FAIL_OPEN = {"decision": "include", "reason": "screening call failed; kept for full-text review"}
+
+
+def _screen_batch(bound, system_prompt: str, papers: List[PaperRecord]) -> List[Dict]:
+    """One LLM call for a batch of records; records without a verdict, or a failed batch, are kept (fail open)."""
+    blocks = []
+    for i, p in enumerate(papers, 1):
+        abstract = (p.abstract or "").strip()[:_MAX_ABSTRACT_CHARS]
+        blocks.append(f"[{i}] Title: {p.title}\nYear: {p.year or 'unknown'}\n"
+                      f"Abstract: {abstract or '[no abstract available]'}")
+    user_msg = "\n\n".join(blocks)
     for attempt in range(2):
         try:
             msg = bound.invoke([("system", system_prompt), ("user", user_msg)])
+            got: Dict[int, Dict] = {}
             for call in getattr(msg, "tool_calls", None) or []:
-                if call.get("name") == "screening_decision":
-                    args = call.get("args") or {}
-                    decision = str(args.get("decision", "")).strip().lower()
-                    if decision in ("include", "exclude"):
-                        return {"decision": decision, "reason": str(args.get("reason", "")).strip()}
+                if call.get("name") != "screening_decisions":
+                    continue
+                for d in (call.get("args") or {}).get("decisions") or []:
+                    dec = str(d.get("decision", "")).strip().lower()
+                    try:
+                        n = int(d.get("n"))
+                    except (TypeError, ValueError):
+                        continue
+                    if dec in ("include", "exclude"):
+                        got[n] = {"decision": dec, "reason": str(d.get("reason", "")).strip()}
+            if got:
+                return [got.get(i, {**_FAIL_OPEN, "reason": "no verdict returned; kept for full-text review"})
+                        for i in range(1, len(papers) + 1)]
         except Exception as exc:  # network / provider error: retry once, then fail open
-            logger.warning(f"[Screening] {paper.id}: attempt {attempt + 1} failed: {exc}")
-    return {"decision": "include", "reason": "screening call failed; kept for full-text review"}
+            logger.warning(f"[Screening] batch of {len(papers)}: attempt {attempt + 1} failed: {exc}")
+    return [dict(_FAIL_OPEN) for _ in papers]
+
+
+def screen_records(plan: MetaAnalysisPlan, papers: List[PaperRecord]) -> List[Dict]:
+    """Verdicts (decision, reason) for `papers`, in the same order."""
+    size = max(1, config.SCREENING_BATCH_SIZE)
+    bound = llm.bind_tools([screening_decisions], tool_choice="screening_decisions")
+    sp = _system_prompt(plan)
+    chunks = [papers[i:i + size] for i in range(0, len(papers), size)]
+    with ThreadPoolExecutor(max_workers=max(1, config.SCREENING_WORKERS)) as pool:
+        return [v for vs in pool.map(lambda c: _screen_batch(bound, sp, c), chunks) for v in vs]
 
 
 def title_abstract_screen_node(state: dict) -> dict:
@@ -98,14 +129,11 @@ def title_abstract_screen_node(state: dict) -> dict:
         return {}
     logger.info(f"=== STAGE 2b: Title/Abstract Screening ({len(papers)} records) ===")
     plan: MetaAnalysisPlan = state["plan"]
-    system_prompt = _system_prompt(plan)
-    bound = llm.bind_tools([screening_decision], tool_choice="screening_decision")
 
     # Records that already carry full text (PDFs the user added or attached at
     # the paper-selection gate) were chosen by the user -- never screen them out.
     to_screen = [p for p in papers if not p.full_text]
-    with ThreadPoolExecutor(max_workers=max(1, config.SCREENING_WORKERS)) as pool:
-        verdicts = list(pool.map(lambda p: _screen_one(bound, system_prompt, p), to_screen))
+    verdicts = screen_records(plan, to_screen)
     verdict_by_id = {p.id: v for p, v in zip(to_screen, verdicts)}
 
     screening = dict(state.get("screening_decisions", {}))

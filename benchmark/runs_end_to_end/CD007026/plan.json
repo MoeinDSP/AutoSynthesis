@@ -1,0 +1,38 @@
+{
+  "research_question": "Among adults with acute ischaemic stroke, do Cerebrolysin or Cortexin, given alone or as add-on therapy, reduce all-cause mortality during the longest trial-reported follow-up compared with saline placebo in randomised placebo-controlled trials?",
+  "treatment_label": "Cerebrolysin or Cortexin, at any dose or duration, given alone or as add-on therapy",
+  "control_label": "Saline placebo, with the same background/co-interventions where applicable",
+  "outcome_description": "All-cause death during trial follow-up, extracted as the number of participants who died out of the number randomised in each arm, using the longest follow-up reported for mortality (for example, day 90 or trial end). Count deaths from any cause, including deaths reported in safety or adverse-event sections; do not substitute stroke-related mortality or functional outcomes. Use analysed denominators when clearly reported and otherwise randomised group sizes. Retain double-zero-event trials in extraction and flag them. For multiple eligible Cerebrolysin or Cortexin dose arms sharing one placebo group, sum deaths and participant counts across treatment dose arms and compare with the placebo group once.",
+  "positive_direction": "For standardized directional coding, a positive effect means fewer all-cause deaths and therefore an outcome favouring Cerebrolysin or Cortexin; for the requested risk ratio itself, RR values below 1 favour treatment and values above 1 favour placebo.",
+  "higher_score_is_worse": true,
+  "search_queries": [
+    "Cerebrolysin acute ischaemic stroke randomized placebo mortality trial",
+    "Cortexin acute ischemic stroke randomized placebo death controlled trial",
+    "neuropeptide preparation acute ischemic stroke placebo survival randomized trial"
+  ],
+  "inclusion_criteria": [
+    "Randomised placebo-controlled trials, including individually randomised, cluster-randomised, cross-over where relevant, and quasi-randomised trials, enrolling adults with acute ischaemic stroke and comparing Cerebrolysin or Cortexin with saline placebo.",
+    "Cerebrolysin or Cortexin may be used at any dose or duration, alone or as add-on therapy; trials remain eligible when both groups receive the same background treatment or when another drug, such as alteplase, is tested together with Cerebrolysin under a placebo-controlled comparison.",
+    "Trials reporting, or permitting extraction of, all-cause deaths and arm denominators at any follow-up; use the longest reported mortality follow-up, and retain trials with zero deaths in both arms."
+  ],
+  "exclusion_criteria": [
+    "Not an original empirical trial report: systematic reviews, meta-analyses, protocols, editorials, opinion pieces, and theoretical papers are excluded.",
+    "No comparison between an eligible Cerebrolysin or Cortexin treatment condition and a saline placebo control condition.",
+    "No quantitative outcome data capable of producing an effect size\u2014specifically, no extractable all-cause death counts or equivalent proportions/odds-ratio data with arm denominators; means with SDs or t/F statistics alone are not sufficient for this binary mortality outcome.",
+    "Completely unrelated to Cerebrolysin or Cortexin treatment in adults with acute ischaemic stroke."
+  ],
+  "moderators_to_extract": [
+    "Investigational product (Cerebrolysin versus Cortexin)",
+    "Treatment dose, schedule, and duration",
+    "Time from stroke onset to treatment initiation",
+    "Longest mortality follow-up time",
+    "Background treatment or co-intervention, including thrombolysis with alteplase",
+    "Trial setting and baseline stroke severity"
+  ],
+  "search_start_year": 1970,
+  "effect_size_note": "Pool arm-level all-cause mortality event counts as risk ratios comparing Cerebrolysin or Cortexin with placebo. RR < 1 favours treatment. Combine all eligible treatment dose groups by summing their deaths and randomised/analysed participants, then compare against the shared placebo group once to avoid double-counting. Prefer analysed denominators if reported; otherwise use randomised group sizes. Use mortality at the longest trial-reported follow-up. Keep double-zero-event trials in the extraction and identify them explicitly; their handling in the RR synthesis should be documented because conventional RR estimators do not contribute information without a specified correction/model.",
+  "target_effect_measure": "RR",
+  "methodology_effect_measure_hint": null,
+  "split_by_timepoint": false,
+  "single_outcome_target": "all-cause mortality"
+}

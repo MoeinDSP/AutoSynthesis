@@ -1,0 +1,52 @@
+[
+  {
+    "outcome_group_key": "cancer-related fatigue",
+    "outcome_family": "cancer-related fatigue",
+    "comparison_family": null,
+    "follow_up_timepoint": null,
+    "label": "cancer-related fatigue",
+    "k": 8,
+    "n_total": 1405,
+    "study_ids": [
+      "study_6",
+      "study_7",
+      "study_10",
+      "study_14",
+      "study_15",
+      "study_16",
+      "study_17",
+      "study_23"
+    ],
+    "insufficient_data": false,
+    "single_effect_g": null,
+    "result": {
+      "pooled_g": -0.5090518549172074,
+      "pooled_effect": -0.5090518549172074,
+      "pooled_se": 0.2888126413045508,
+      "ci_lower": -1.075114230154012,
+      "ci_upper": 0.0570105203195973,
+      "z_value": -1.7625677761812923,
+      "p_value": 0.07797341591741141,
+      "tau_squared": 0.602733,
+      "tau": 0.7764,
+      "i_squared": 95.18,
+      "h_squared": 20.743,
+      "q_statistic": 91.907,
+      "q_df": 7,
+      "q_p_value": 0.0,
+      "k": 8,
+      "n_total": 1405,
+      "method": "REML",
+      "effect_measure": "SMD",
+      "computation_scale": "SMD",
+      "effect_measure_source": "explicit_user_request",
+      "effect_measure_conflict": "paper(s) explicitly report mean difference, but rows in this group do not share a common outcome_units value -- MD is scale-dependent (unlike RR/OR/HR), so this signal is not trusted alone; falling through to standardized-effect pooling",
+      "favors_treatment": true
+    },
+    "effect_measure": "SMD",
+    "computation_scale": "SMD",
+    "effect_measure_source": "explicit_user_request",
+    "effect_measure_conflict": "paper(s) explicitly report mean difference, but rows in this group do not share a common outcome_units value -- MD is scale-dependent (unlike RR/OR/HR), so this signal is not trusted alone; falling through to standardized-effect pooling",
+    "split_reason": null
+  }
+]

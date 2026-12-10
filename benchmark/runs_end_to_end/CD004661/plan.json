@@ -1,0 +1,38 @@
+{
+  "research_question": "Among children born to women at risk of preterm birth, what is the effect of antenatal magnesium sulphate administered specifically for fetal neuroprotection, compared with placebo, on cerebral palsy diagnosed at the first reported follow-up from 18 months to 2 years' corrected age?",
+  "treatment_label": "Antenatal magnesium sulphate given to women at risk of preterm birth for fetal neuroprotection (all eligible magnesium dose regimens combined within a trial)",
+  "control_label": "Placebo",
+  "outcome_description": "Cerebral palsy in children at the first follow-up reported between 18 months and 2 years' corrected age, excluding school-age follow-up. Extract the trial's own cerebral-palsy definition or paediatric neurological diagnosis and report it. For each arm, extract the number of children with cerebral palsy and the number of children assessed or otherwise counted for this outcome. Prefer the reported number of children with cerebral-palsy data when multiple denominators are supplied; otherwise use the paper's outcome denominator (commonly assessed surviving children or live births with data), and use the number randomised only when no outcome-specific denominator is available, explicitly labelling the denominator used. Count children rather than mothers or pregnancies, including the child-level counts used by the trial for multiple births. Convert percentages to event counts using the relevant arm-level child denominator when necessary. Do not include death, the composite of death or cerebral palsy, substantial gross motor dysfunction, blindness, deafness, maternal outcomes, or adverse events.",
+  "positive_direction": "After direction harmonisation, a positive Hedges g would mean a lower occurrence of cerebral palsy among children exposed to antenatal magnesium sulphate than among children in the placebo group (favours magnesium sulphate). For the requested risk-ratio analysis, RR below 1 favours magnesium sulphate.",
+  "higher_score_is_worse": true,
+  "search_queries": [
+    "antenatal magnesium sulphate neuroprotection placebo randomized trial cerebral palsy",
+    "prenatal magnesium sulfate preterm birth controlled trial child cerebral palsy",
+    "fetal neuroprotection magnesium sulphate placebo trial two year outcome"
+  ],
+  "inclusion_criteria": [
+    "Randomised placebo-controlled trials, including individually randomised or cluster-randomised designs, comparing antenatal magnesium sulphate with placebo; magnesium sulphate must have been administered to women at risk of preterm birth specifically for fetal neuroprotection.",
+    "Trials reporting cerebral palsy in children at a follow-up from 18 months through 2 years' corrected age, using the trial's own cerebral-palsy or overall paediatric neurological diagnosis; use the first eligible follow-up in this interval.",
+    "Studies providing, or permitting derivation of, arm-level quantitative child counts for cerebral palsy and the corresponding number of children assessed or counted; multiple magnesium dose-regimen arms are eligible and will be combined into one magnesium group against the placebo group used once."
+  ],
+  "exclusion_criteria": [
+    "Not an original empirical study: systematic reviews, meta-analyses, editorials, opinion pieces, theoretical papers, protocols without results, and other non-empirical reports are excluded.",
+    "No eligible treatment-versus-control comparison: exclude non-randomised studies, trials without placebo, comparisons of two magnesium regimens without placebo, magnesium versus another drug, and trials in which antenatal magnesium sulphate was given for pre-eclampsia/eclampsia treatment or tocolysis rather than fetal neuroprotection.",
+    "No quantitative cerebral-palsy outcome data capable of producing an effect size: exclude reports lacking usable arm-level events and totals or information from which these can be derived (eligible quantitative formats include counts/proportions, means with SDs, t/F statistics, or odds ratios, although this review specifically requires derivable child-level cerebral-palsy events and denominators).",
+    "Completely unrelated to antenatal magnesium sulphate for fetal neuroprotection and cerebral palsy in children, or reporting only ineligible outcomes or follow-up (including death, death-or-cerebral-palsy composites, substantial gross motor dysfunction, blindness, deafness, maternal outcomes, adverse events, or school-age follow-up)."
+  ],
+  "moderators_to_extract": [
+    "Gestational age at randomisation and/or birth",
+    "Magnesium sulphate loading dose, maintenance regimen, and total intended exposure",
+    "Reason for imminent preterm birth and baseline obstetric risk profile",
+    "Multiplicity of birth and unit of randomisation, including any clustering adjustment",
+    "Cerebral-palsy diagnostic definition, assessor type, and assessment age",
+    "Outcome denominator type and completeness of follow-up (children assessed/surviving children, live births with data, or children randomised)"
+  ],
+  "search_start_year": 1990,
+  "effect_size_note": "Calculate cerebral-palsy risk as child events divided by the child-level outcome denominator in each arm, then pool magnesium sulphate divided by placebo as a risk ratio. RR < 1 indicates fewer children with cerebral palsy after magnesium sulphate and favours treatment. Use a fixed-effect Mantel-Haenszel model if available; otherwise use a random-effects model and clearly identify the estimator. Use the first trial follow-up from 18 months to 2 years' corrected age and do not use school-age data. Record each trial's cerebral-palsy definition and denominator basis. Prefer the number of children with cerebral-palsy data if multiple denominators are reported; otherwise use the paper's stated denominator, and use the number randomised only when necessary. Convert percentages to counts using arm-level child totals. For multi-arm trials, sum events and denominators across eligible magnesium dose arms and include the shared placebo group once. Account for cluster randomisation or child-level non-independence where adjustment information is available, and document assumptions when it is not.",
+  "target_effect_measure": "RR",
+  "methodology_effect_measure_hint": null,
+  "split_by_timepoint": false,
+  "single_outcome_target": "cerebral palsy"
+}

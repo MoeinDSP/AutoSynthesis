@@ -1,0 +1,16 @@
+{
+  "user_prompt": "What is the effect of sodium-glucose co-transporter 2 (SGLT2) inhibitors (canagliflozin, dapagliflozin, empagliflozin, ertugliflozin, bexagliflozin or similar), compared with placebo, on kidney failure in adults with type 2 diabetes and chronic kidney disease (all stages of kidney disease, including people with preserved kidney function in the trial population)?\n\nEffect measure: pool as a risk ratio (RR) from the number of participants with kidney failure and the number randomised in each arm, using a random-effects model. RR < 1 means fewer people with kidney failure with the SGLT2 inhibitor (favours the SGLT2 inhibitor).\n\nOutcome: kidney failure, defined as eGFR below 15 mL/min/1.73 m2 or treatment with dialysis or kidney transplantation (end-stage kidney disease), SGLT2 inhibitor versus placebo.\n- Extract the number of participants with kidney failure and the number randomised in each arm, from the main results text, a results table, the figure of secondary or exploratory outcomes, or the supplementary results table in the PDF.\n- If a trial reports only a composite kidney outcome (for example kidney failure, doubling of serum creatinine or kidney death), use the kidney failure component if it is reported separately; otherwise leave the trial out of this analysis and say so.\n- If a trial reports results for several populations (for example the whole trial population and a chronic kidney disease subgroup), use the whole randomised population.\n- If a trial has several SGLT2 inhibitor doses, combine the SGLT2 inhibitor arms into one group versus placebo.\n- Use the longest follow-up reported.\n- Include only randomised placebo-controlled trials of an SGLT2 inhibitor in adults with type 2 diabetes and chronic kidney disease, or cardiovascular outcome trials whose population included people with chronic kidney disease. Exclude trials against an active comparator and trials of other drug classes.\n\nDo not pool all-cause death, cardiovascular death, myocardial infarction, stroke, heart failure, doubling of serum creatinine, composite kidney outcomes or adverse events.",
+  "planned_search_queries": [
+    "SGLT2 inhibitor placebo randomized trial type 2 diabetes kidney failure",
+    "canagliflozin dapagliflozin empagliflozin ertugliflozin renal outcome controlled trial",
+    "sodium glucose cotransporter 2 inhibitor chronic kidney disease placebo kidney failure trial"
+  ],
+  "query_generation_method": "llm",
+  "intent_queries_used": [
+    "SGLT2 inhibitor placebo randomized trial type 2 diabetes kidney failure",
+    "canagliflozin placebo trial diabetes end-stage kidney disease dialysis transplantation",
+    "dapagliflozin placebo trial diabetes chronic kidney disease kidney failure",
+    "empagliflozin placebo cardiovascular outcome trial diabetes kidney failure",
+    "ertugliflozin bexagliflozin placebo controlled trial diabetes renal failure outcome"
+  ]
+}

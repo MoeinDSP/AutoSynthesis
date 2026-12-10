@@ -1,0 +1,38 @@
+{
+  "research_question": "Among participants with constipation, what is the effect of probiotics, compared with no active treatment, placebo, or usual care, on the proportion reporting improvement in constipation? This review is restricted to the probiotics subgroup and excludes assessment-based nursing interventions.",
+  "treatment_label": "Probiotics",
+  "control_label": "No active treatment, placebo, or usual care",
+  "outcome_description": "Self-reported improvement in constipation, analyzed as a dichotomous outcome using the number of participants reported as improved and the total number randomized in each arm.",
+  "positive_direction": "A Risk Ratio greater than 1 means self-reported improvement is more likely with probiotics than with no active treatment, placebo, or usual care, and therefore favors probiotics.",
+  "higher_score_is_worse": false,
+  "search_queries": [
+    "probiotics constipation self-reported improvement randomized trial",
+    "probiotic constipation placebo controlled improvement trial",
+    "probiotics functional constipation usual care quantitative outcome"
+  ],
+  "inclusion_criteria": [
+    "Randomized controlled trials (individually randomized, cluster-randomized, or cross-over trials) and quasi-randomized trials comparing probiotics with an eligible control; for cross-over trials, use paired data when available or first-period data when needed to avoid carryover and unit-of-analysis errors.",
+    "Participants with constipation of any defined type, age group, or care setting, provided the study evaluates a probiotic intervention and compares it with no active treatment, placebo, or usual care.",
+    "Studies reporting a dichotomous, self-reported measure of constipation improvement with sufficient arm-level data, or data obtainable from authors, to identify the number improved and total randomized per arm."
+  ],
+  "exclusion_criteria": [
+    "Not an original empirical study: systematic reviews, meta-analyses, editorials, opinion pieces, theoretical papers, protocols without results, and other non-empirical publications are excluded.",
+    "No comparison between a probiotic treatment and an eligible control condition of no active treatment, placebo, or usual care.",
+    "No quantitative outcome data capable of producing an effect size; eligible data must include arm-level proportions or counts with denominators, or convertible statistics such as means with SDs, t/F-values, proportions, or odds ratios, with the primary RR analysis requiring numbers improved and totals randomized per arm.",
+    "Completely unrelated to probiotics and constipation, or evaluates only a different conservative-intervention subgroup such as an assessment-based nursing intervention rather than probiotics."
+  ],
+  "moderators_to_extract": [
+    "Probiotic species, strain, and formulation",
+    "Probiotic dose and dosing frequency",
+    "Intervention duration and outcome-assessment timing",
+    "Participant age group and constipation subtype or diagnostic definition",
+    "Control type (placebo, no active treatment, or usual care)",
+    "Study design and risk-of-bias features"
+  ],
+  "search_start_year": 1950,
+  "effect_size_note": "Pool arm-level Risk Ratios using each trial's reported number of participants with self-reported improvement and total randomized per arm, retaining participants in their randomized groups and using randomized denominators as requested. Harmonize event coding so 'improved' is the event. Address multi-arm trials without double-counting shared controls; account for cluster randomization using an effective sample-size adjustment when required. Document the prespecified method for trials with zero events, conduct sensitivity analysis for any continuity correction, and use a random-effects model with 95% confidence intervals while also reporting heterogeneity and a fixed-effect sensitivity analysis where appropriate.",
+  "target_effect_measure": "RR",
+  "methodology_effect_measure_hint": null,
+  "split_by_timepoint": false,
+  "single_outcome_target": "self-reported improvement in constipation"
+}

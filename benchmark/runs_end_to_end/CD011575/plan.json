@@ -1,0 +1,38 @@
+{
+  "research_question": "Among older adults with hypertension, what is the effect of assignment to a higher blood pressure treatment target (approximately systolic/diastolic 150\u2013160/95\u2013100 mmHg; the less intensively treated arm) versus a lower blood pressure treatment target (approximately 140/90 mmHg; the more intensively treated arm) on all-cause mortality?",
+  "treatment_label": "Higher blood pressure target (approximately 150\u2013160/95\u2013100 mmHg; less intensive treatment)",
+  "control_label": "Lower blood pressure target (approximately 140/90 mmHg; more intensive treatment)",
+  "outcome_description": "All-cause mortality only, defined as death from any cause and analyzed as a dichotomous event/no-event outcome using the number of deaths and total randomized in each arm. Cardiovascular mortality, non-cardiovascular mortality, stroke, and all other outcomes are outside this analysis.",
+  "positive_direction": "After direction harmonization, a positive standardized effect would mean that the higher blood pressure target lowers all-cause mortality relative to the lower target; for the requested Risk Ratio, RR < 1 favors the higher-target intervention arm and RR > 1 favors the lower-target control arm.",
+  "higher_score_is_worse": true,
+  "search_queries": [
+    "older adults hypertension higher versus lower blood pressure target randomized trial mortality",
+    "elderly hypertension intensive versus less intensive blood pressure target controlled trial deaths",
+    "systolic blood pressure target 140 150 160 older hypertensive randomized all-cause mortality"
+  ],
+  "inclusion_criteria": [
+    "Randomized controlled trials (individually randomized, cluster-randomized, or cross-over where suitable between-arm data are available) and quasi-randomized trials that assign participants to higher versus lower blood pressure treatment targets; non-randomized and observational designs are not eligible.",
+    "Studies of older adults with hypertension comparing a higher BP target broadly corresponding to approximately 150\u2013160/95\u2013100 mmHg with a lower BP target broadly corresponding to approximately 140/90 mmHg, matching intervention and comparator to each trial's actual higher- versus lower-target groups regardless of treatment intensity labels.",
+    "Studies reporting all-cause deaths and randomized totals by target arm, or sufficient quantitative information to derive these dichotomous data, at any reported follow-up duration."
+  ],
+  "exclusion_criteria": [
+    "Not an original empirical study; systematic reviews, meta-analyses, editorials, opinion pieces, protocols without results, and theoretical papers are excluded.",
+    "No comparison between a higher blood pressure target treatment arm and a lower blood pressure target control arm.",
+    "No quantitative all-cause mortality data capable of producing an effect size; arm-specific deaths and denominators, proportions, or an extractable risk ratio with sufficient precision are required.",
+    "Completely unrelated to blood pressure treatment targets in older adults with hypertension, or reports only cause-specific mortality, stroke, or other outcomes without all-cause mortality."
+  ],
+  "moderators_to_extract": [
+    "Mean or median participant age and trial minimum-age criterion",
+    "Exact systolic and diastolic targets assigned in each arm and achieved between-arm blood pressure difference",
+    "Length of mortality follow-up",
+    "Baseline blood pressure and hypertension severity",
+    "Trial design and randomization unit",
+    "Antihypertensive treatment protocol, including permitted drug classes and treatment algorithm"
+  ],
+  "search_start_year": 1960,
+  "effect_size_note": "Pool arm-level all-cause mortality as Risk Ratios using deaths and total randomized per arm, preserving the exact framing of higher target as treatment and lower target as control. Prefer intention-to-treat denominators (all randomized participants) and the longest available trial follow-up when multiple reports describe the same cohort; avoid double-counting participants. Document zero-event handling and assess heterogeneity and sensitivity to model assumptions.",
+  "target_effect_measure": "RR",
+  "methodology_effect_measure_hint": null,
+  "split_by_timepoint": false,
+  "single_outcome_target": "all-cause mortality"
+}

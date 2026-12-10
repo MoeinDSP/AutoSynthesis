@@ -1,0 +1,38 @@
+{
+  "research_question": "Among people with established cardiovascular disease receiving secondary prevention, what is the effect of interleukin-1 receptor antagonists (anakinra or canakinumab), compared with placebo or usual care, on all-cause mortality, with anakinra and canakinumab retained as separate subgroups within one overall class-level pooled analysis?",
+  "treatment_label": "Interleukin-1 receptor antagonist therapy (anakinra or canakinumab; analyzed as separate drug subgroups)",
+  "control_label": "Placebo or usual care without an interleukin-1 receptor antagonist",
+  "outcome_description": "All-cause mortality, measured as the number of deaths and total participants at the relevant reported follow-up; pool risk ratios for the overall interleukin-1 receptor antagonist class and present separate anakinra and canakinumab subgroup estimates within the same analysis.",
+  "positive_direction": "An effect coded in the favorable direction means fewer all-cause deaths with anakinra or canakinumab than with placebo or usual care; because the requested measure is RR, RR below 1 favors treatment and RR above 1 favors control.",
+  "higher_score_is_worse": true,
+  "search_queries": [
+    "interleukin-1 receptor antagonist cardiovascular disease mortality trial",
+    "anakinra established cardiovascular disease mortality controlled",
+    "canakinumab secondary cardiovascular prevention mortality placebo trial"
+  ],
+  "inclusion_criteria": [
+    "Participants have established cardiovascular disease and are receiving secondary prevention; mixed populations are eligible if data for the established-cardiovascular-disease subgroup can be extracted.",
+    "The intervention is anakinra or canakinumab, compared with placebo or usual care, and the study reports all-cause mortality or sufficient mortality data at any follow-up.",
+    "Eligible designs are randomised controlled trials (individually randomised, cluster-randomised, or cross-over where usable outcome data are available) and quasi-randomised trials."
+  ],
+  "exclusion_criteria": [
+    "Not an original empirical study; systematic reviews, meta-analyses, editorials, opinion pieces, theoretical papers, protocols without results, and narrative reviews are excluded.",
+    "No comparison between an eligible interleukin-1 receptor antagonist treatment and a placebo or usual-care control condition.",
+    "No quantitative all-cause mortality data capable of producing an effect size, such as event counts with denominators, proportions, or a reported risk ratio with uncertainty.",
+    "Completely unrelated to interleukin-1 receptor antagonism, secondary prevention, or established cardiovascular disease."
+  ],
+  "moderators_to_extract": [
+    "Drug subtype (anakinra versus canakinumab)",
+    "Comparator type (placebo versus usual care)",
+    "Cardiovascular disease/qualifying-event subtype",
+    "Follow-up duration",
+    "Dose and treatment duration",
+    "Trial design and unit of randomisation"
+  ],
+  "search_start_year": 1990,
+  "effect_size_note": "Pool dichotomous all-cause mortality as risk ratios with 95% confidence intervals. Conduct one class-level meta-analysis while retaining prespecified anakinra and canakinumab subgroups and testing subgroup differences. Use intention-to-treat denominators where available. For multi-arm trials, avoid double-counting controls by combining eligible treatment arms when clinically appropriate or splitting the shared control. Address zero-event studies using a prespecified method appropriate to the selected RR model, and assess heterogeneity, risk of bias, sensitivity to model choice and high-risk studies, and small-study effects when enough studies are available, in accordance with PRISMA 2020 reporting.",
+  "target_effect_measure": "RR",
+  "methodology_effect_measure_hint": null,
+  "split_by_timepoint": false,
+  "single_outcome_target": "all-cause mortality"
+}

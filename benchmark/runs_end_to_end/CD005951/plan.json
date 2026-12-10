@@ -1,0 +1,38 @@
+{
+  "research_question": "Among adults with acute spontaneous (non-traumatic) intracerebral haemorrhage, what is the effect of antifibrinolytic drugs (including tranexamic acid, aminocaproic acid, or similar agents), compared with placebo or open/no-drug control, on the risk of intracerebral haematoma expansion on repeat brain imaging at or around 24 hours after the baseline scan?",
+  "treatment_label": "Antifibrinolytic drug (tranexamic acid, aminocaproic acid, or similar; eligible dose arms combined)",
+  "control_label": "Placebo or open/no-drug control",
+  "outcome_description": "Binary 24-hour intracerebral haematoma expansion: number of participants with haematoma expansion on the primary repeat brain scan at or around 24 hours divided by the number randomised to each arm. Accept each trial's own expansion/growth definition (commonly relative growth of at least 33%, absolute growth of about 6 mL or more, or a reported alternative). Use intention-to-treat randomised arm totals as denominators; when only a percentage is reported, derive the count using the arm denominator to which that percentage applies and document the denominator. Exclude reports giving only mean volume change without an expansion event count. Do not substitute later scans or 7-day/90-day outcomes. For mixed populations, extract only the spontaneous-ICH subgroup. For multi-arm trials, retain only eligible antifibrinolytic and placebo/open-control arms and combine eligible antifibrinolytic dose groups by summing events and randomised participants. Identify arms from treatment definitions rather than column order.",
+  "positive_direction": "A positive directionally harmonised effect indicates fewer patients with haematoma expansion by approximately 24 hours in the antifibrinolytic group and therefore favours antifibrinolytic treatment; for the requested risk-ratio metric, this benefit is represented by RR below 1.",
+  "higher_score_is_worse": true,
+  "search_queries": [
+    "tranexamic acid spontaneous intracerebral haemorrhage randomized trial haematoma expansion",
+    "aminocaproic acid intracerebral hemorrhage controlled trial hematoma growth",
+    "antifibrinolytic acute spontaneous ICH placebo randomized imaging outcome"
+  ],
+  "inclusion_criteria": [
+    "Randomised controlled trials only, including individually randomised, cluster-randomised, or randomised cross-over designs if they provide eligible first-period parallel-group data; participants must be adults with acute spontaneous, non-traumatic intracerebral haemorrhage, with a separable spontaneous-ICH subgroup accepted from mixed-population trials.",
+    "Trials comparing tranexamic acid, aminocaproic acid, or another antifibrinolytic drug with placebo or an open/no-drug control; any eligible dose, route, treatment duration, and acute-care setting are permitted.",
+    "Trials reporting a quantitative binary measure of haematoma expansion on the primary repeat brain image at or around 24 hours, using the paper's own definition, with event counts and randomised totals reported or derivable from arm-specific percentages and applicable denominators."
+  ],
+  "exclusion_criteria": [
+    "Not an original empirical study: systematic reviews, meta-analyses, editorials, opinion pieces, theoretical papers, protocols without results, and case reports or case series are excluded.",
+    "No comparison between an eligible antifibrinolytic treatment condition and a placebo or open/no-drug control condition; this includes non-randomised studies and trials solely evaluating other haemostatic agents such as recombinant factor VIIa, vitamin K, prothrombin complex concentrate, or platelet transfusion.",
+    "No quantitative outcome data that can produce the requested effect size: eligible data require haematoma-expansion events or an arm-specific proportion/percentage convertible to events plus randomised arm totals; studies reporting only mean volume change, or only t/F-values, continuous summaries, odds ratios without recoverable event data, or outcomes solely at later time points are excluded.",
+    "Completely unrelated to the research topic, including studies without acute spontaneous non-traumatic intracerebral haemorrhage data separable from traumatic or other haemorrhage populations, and reports limited to death/dependence, mortality, serious adverse events, thromboembolic events, or functional outcomes rather than approximately 24-hour haematoma expansion."
+  ],
+  "moderators_to_extract": [
+    "Antifibrinolytic drug and regimen (agent, dose, route, and timing from symptom onset)",
+    "Trial's operational definition of haematoma expansion (relative threshold, absolute threshold, or other definition)",
+    "Timing of the repeat scan relative to baseline or randomisation",
+    "Baseline haematoma volume and anatomical location",
+    "Participant selection characteristics, including time-to-treatment window and imaging-based eligibility criteria",
+    "Control type (placebo versus open/no-drug control) and risk-of-bias domain ratings"
+  ],
+  "search_start_year": 1960,
+  "effect_size_note": "Pool arm-level event risks using a random-effects risk ratio model, with RR below 1 indicating fewer participants with haematoma expansion and favouring antifibrinolytic treatment. Use the number randomised to each arm as the intention-to-treat denominator even if the published percentage uses only participants with follow-up imaging; document any reconstructed event count and its denominator. Use only the primary scan at or around 24 hours. Combine eligible antifibrinolytic dose arms by summing events and randomised totals, retain only eligible intervention and control arms, and verify arm identity from treatment labels rather than table position. Assess heterogeneity (tau-squared and I-squared), conduct sensitivity analyses for risk of bias and outcome-definition/timing differences where data permit, and examine small-study effects only if enough studies are available. Follow PRISMA 2020 for search documentation, duplicate screening, flow diagram, extraction, risk-of-bias assessment, synthesis, and certainty-of-evidence reporting.",
+  "target_effect_measure": "RR",
+  "methodology_effect_measure_hint": null,
+  "split_by_timepoint": false,
+  "single_outcome_target": "intracerebral haematoma expansion by 24 hours"
+}

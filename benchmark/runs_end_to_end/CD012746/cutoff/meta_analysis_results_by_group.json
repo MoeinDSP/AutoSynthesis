@@ -1,0 +1,48 @@
+[
+  {
+    "outcome_group_key": "ecbi problem scale at end of treatment",
+    "outcome_family": "ECBI Problem scale at end of treatment",
+    "comparison_family": null,
+    "follow_up_timepoint": "End of treatment / first post-treatment assessment",
+    "label": "ECBI Problem scale at end of treatment",
+    "k": 4,
+    "n_total": 194,
+    "study_ids": [
+      "study_2",
+      "study_3",
+      "study_5",
+      "study_6"
+    ],
+    "insufficient_data": false,
+    "single_effect_g": null,
+    "result": {
+      "pooled_g": -1.2573799202982028,
+      "pooled_effect": -1.2573799202982028,
+      "pooled_se": 1.0383274569159997,
+      "ci_lower": -3.2924643400126268,
+      "ci_upper": 0.7777044994162212,
+      "z_value": -1.2109666482602939,
+      "p_value": 0.22590818721532463,
+      "tau_squared": 0.0,
+      "tau": 0.0,
+      "i_squared": 0.0,
+      "h_squared": 1.0,
+      "q_statistic": 0.216,
+      "q_df": 3,
+      "q_p_value": 0.9749,
+      "k": 4,
+      "n_total": 194,
+      "method": "REML",
+      "effect_measure": "MD",
+      "computation_scale": "MD",
+      "effect_measure_source": "explicit_user_request",
+      "effect_measure_conflict": "instrument range stated for only 2/4 row(s) -- no 0-100 rescaling applied (MD pooled in the papers' raw units)",
+      "favors_treatment": true
+    },
+    "effect_measure": "MD",
+    "computation_scale": "MD",
+    "effect_measure_source": "explicit_user_request",
+    "effect_measure_conflict": "instrument range stated for only 2/4 row(s) -- no 0-100 rescaling applied (MD pooled in the papers' raw units)",
+    "split_reason": null
+  }
+]

@@ -1,0 +1,38 @@
+{
+  "research_question": "Among HIV-positive pregnant women receiving daily cotrimoxazole prophylaxis (CTXp), what is the effect of adding an antimalarial drug (mefloquine or dihydroartemisinin-piperaquine), compared with current standard care consisting of CTXp alone or CTXp plus placebo, on the risk of low birth weight (<2500 g)?",
+  "treatment_label": "Daily CTXp plus an antimalarial drug (mefloquine or dihydroartemisinin-piperaquine)",
+  "control_label": "Daily CTXp alone or daily CTXp plus placebo (current standard of care)",
+  "outcome_description": "Low birth weight, defined as birth weight less than 2500 g, analyzed as a binary outcome using each eligible trial's reported number of low-birth-weight events and total number randomized in each arm. Pool trial-level risk ratios with 95% confidence intervals, preferably under a random-effects model; RR < 1 indicates reduced low-birth-weight risk with added antimalarial therapy. Use randomized denominators as requested and document missing birth-outcome data, deviations from intention-to-treat denominators, multi-arm handling, and zero-event trials; assess robustness with appropriate fixed-effect and zero-event sensitivity analyses where feasible.",
+  "positive_direction": "After direction harmonization, a positive standardized effect means that adding mefloquine or dihydroartemisinin-piperaquine to daily CTXp reduces low-birth-weight risk and therefore favors the combination treatment; on the requested RR scale, this benefit corresponds to RR below 1.",
+  "higher_score_is_worse": true,
+  "search_queries": [
+    "HIV pregnant cotrimoxazole mefloquine trial low birth weight",
+    "HIV pregnancy cotrimoxazole dihydroartemisinin piperaquine randomized birth weight",
+    "CTXp antimalarial controlled trial HIV-positive pregnancy low birth weight"
+  ],
+  "inclusion_criteria": [
+    "Randomized controlled trials (individually randomized, cluster-randomized, or cross-over where an eligible pregnancy-period comparison is extractable) and quasi-randomized trials that compare daily CTXp plus mefloquine or dihydroartemisinin-piperaquine against daily CTXp alone or CTXp plus placebo.",
+    "Participants are HIV-positive pregnant women receiving cotrimoxazole prophylaxis; include studies with broader populations if outcome data for the eligible HIV-positive pregnant subgroup are separately extractable.",
+    "Reports low-birth-weight events (<2500 g) and randomized totals by eligible treatment arm, or provides sufficiently related quantitative data obtainable from authors or supplementary sources to calculate the requested risk ratio."
+  ],
+  "exclusion_criteria": [
+    "Not an original empirical study; systematic reviews, meta-analyses, editorials, opinion pieces, protocols without results, and theoretical papers are excluded.",
+    "No comparison between the eligible treatment condition (CTXp plus mefloquine or dihydroartemisinin-piperaquine) and an eligible control condition (CTXp alone or with placebo).",
+    "No quantitative outcome data capable of producing an effect size; specifically, low-birth-weight event counts and arm denominators, or other usable statistics such as means with SDs, t/F-values, proportions, or odds ratios from which an effect can be recovered, are unavailable.",
+    "Completely unrelated to CTXp, antimalarial prevention in HIV-positive pregnancy, or low birth weight."
+  ],
+  "moderators_to_extract": [
+    "Added antimalarial drug (mefloquine versus dihydroartemisinin-piperaquine)",
+    "Antimalarial dosing regimen, dose, and initiation gestational age",
+    "Control type (CTXp alone versus CTXp plus placebo)",
+    "Trial design and unit of randomization",
+    "Geographic setting and baseline malaria transmission intensity",
+    "Maternal characteristics, including gestational age at enrollment, gravidity, antiretroviral therapy use, and baseline immune status where reported"
+  ],
+  "search_start_year": 1990,
+  "effect_size_note": "Use the trial-reported low-birth-weight event count and total randomized per arm to calculate risk ratios. Preserve the randomized denominator as explicitly requested rather than substituting only live births or infants with measured birth weight; record resulting missing-outcome assumptions and assess them in risk-of-bias and sensitivity analyses. For multi-arm trials, combine eligible intervention arms only when clinically appropriate or split a shared control to avoid double counting. Report heterogeneity (tau-squared, I-squared, and prediction interval where estimable), conduct leave-one-out and risk-of-bias sensitivity analyses, assess small-study effects only when enough studies are available, and document study selection with a PRISMA 2020 flow diagram.",
+  "target_effect_measure": "RR",
+  "methodology_effect_measure_hint": null,
+  "split_by_timepoint": false,
+  "single_outcome_target": "low birth weight"
+}

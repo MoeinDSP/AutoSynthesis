@@ -1,0 +1,38 @@
+{
+  "research_question": "Among children and adolescents aged 0 to 19 years with overweight or obesity, what is the effect at the end of the study of digital health, technology-driven, or technology-assisted interventions delivered in addition to conventional care, compared with conventional care alone, on waist circumference measured in centimetres?",
+  "treatment_label": "Digital health, technology-driven, or technology-assisted intervention plus conventional care",
+  "control_label": "Conventional care alone",
+  "outcome_description": "Waist circumference in centimetres at the end-of-study assessment. Extract final values (mean, SD, and analysed sample size) for each group wherever available; convert measurements reported in other length units to centimetres. If final values are unavailable but suitable change-from-baseline data are reported, extract those for a compatible mean-difference analysis and avoid combining final and change scores incorrectly when their variance structures are not comparable.",
+  "positive_direction": "A positive effect means that digital/technology-assisted intervention plus conventional care produced a smaller waist circumference (or a greater reduction in waist circumference) than conventional care alone.",
+  "higher_score_is_worse": true,
+  "search_queries": [
+    "digital health intervention overweight obesity children waist circumference trial",
+    "mobile health telehealth technology assisted pediatric obesity waist circumference controlled",
+    "eHealth app wearable childhood adolescent obesity waist circumference randomized trial"
+  ],
+  "inclusion_criteria": [
+    "Participants are children or adolescents aged 0 to 19 years with overweight or obesity; include mixed-age or mixed-weight samples when eligible participants' data are separately extractable or the study population is predominantly within the target group.",
+    "The intervention uses a digital health, technology-driven, or technology-assisted component in addition to conventional care, and is compared with conventional care alone.",
+    "Eligible designs are individually randomised, cluster-randomised, cross-over, or quasi-randomised controlled trials that report waist circumference quantitatively at the end of the study or provide compatible change-from-baseline data."
+  ],
+  "exclusion_criteria": [
+    "Not an original empirical study; systematic reviews, meta-analyses, editorials, opinion pieces, protocols without results, and theoretical papers are excluded.",
+    "No comparison between a digital/technology-assisted intervention plus conventional care and a conventional-care-only control condition.",
+    "No quantitative waist-circumference outcome data capable of producing an effect size; usable means and SDs, convertible standard errors or confidence intervals, t/F-values, or other sufficient numerical data are required.",
+    "Completely unrelated to digital or technology-assisted management of overweight or obesity in children or adolescents."
+  ],
+  "moderators_to_extract": [
+    "Participant age group and mean age",
+    "Baseline weight-status category and baseline waist circumference",
+    "Technology modality (e.g., app, web platform, text messaging, telehealth, wearable, exergaming)",
+    "Intervention duration and timing of the end-of-study assessment",
+    "Intervention intensity and degree of human support or clinician involvement",
+    "Trial design and unit of randomisation (individual, cluster, cross-over, or quasi-randomised)"
+  ],
+  "search_start_year": 1990,
+  "effect_size_note": "Pool the between-group mean difference in end-of-study waist circumference in centimetres, oriented so positive values favour the intervention: MD = mean waist circumference in the conventional-care group minus mean waist circumference in the digital-plus-conventional-care group. Use an inverse-variance random-effects model, account for clustering and cross-over designs where required, and combine multiple eligible intervention arms without double-counting a shared control. Prefer the assessment explicitly designated as end of intervention/end of study. Assess heterogeneity with tau-squared and I-squared, examine influence and small-study effects when enough studies are available, and evaluate risk of bias and certainty of evidence using appropriate Cochrane and GRADE methods.",
+  "target_effect_measure": "MD",
+  "methodology_effect_measure_hint": null,
+  "split_by_timepoint": false,
+  "single_outcome_target": "waist circumference"
+}

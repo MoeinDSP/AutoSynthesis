@@ -1,0 +1,38 @@
+{
+  "research_question": "Among adults with severe mental illness (bipolar disorder, schizophrenia, schizoaffective disorder, or other psychotic disorders) treated in community or outpatient settings, what is the effect of collaborative care versus usual care on endpoint mental-domain health-related quality of life at 6 months, or at the nearest earlier follow-up when 6-month data are unavailable? The review will follow PRISMA 2020, include eligible trials identified in the uploaded papers as well as database-search results, and pool standardized endpoint differences as Hedges' g.",
+  "treatment_label": "Collaborative care",
+  "control_label": "Usual care",
+  "outcome_description": "One endpoint mental-health-related quality-of-life score per trial, using post-intervention group means and SDs at 6 months or, if unavailable, the nearest earlier follow-up no later than 6 months. Eligible measures are the SF-12 or SF-36 Mental Component Summary (MCS) or the WHOQOL-BREF psychological domain. Prefer the 6-month assessment; otherwise select the closest earlier assessment (for example, 2 months). Exclude 12-month and longer assessments, physical-health components/domains, overall or total quality-of-life scores, symptom scales, functioning scales, and satisfaction scales. Compute collaborative-care minus usual-care standardized mean differences with small-sample correction (Hedges' g). Use analysed group Ns where reported and randomised group sizes otherwise; convert a reported SE or 95% CI to an SD using the relevant group n.",
+  "positive_direction": "A positive Hedges' g means better mental-domain health-related quality of life with collaborative care than with usual care.",
+  "higher_score_is_worse": false,
+  "search_queries": [
+    "collaborative care usual care severe mental illness randomized trial quality of life",
+    "collaborative care schizophrenia bipolar psychosis controlled trial mental quality of life",
+    "integrated collaborative care psychotic disorder outpatient randomised comparison SF-12 SF-36 WHOQOL"
+  ],
+  "inclusion_criteria": [
+    "Randomised controlled trials, including individually randomised and cluster-randomised trials, comparing collaborative care with usual care; include eligible trials identified in the uploaded papers and through database searching.",
+    "Adults with severe mental illness, including bipolar disorder, schizophrenia, schizoaffective disorder, or other psychotic disorders, receiving care in community or outpatient settings; do not restrict eligibility by specific diagnosis or country.",
+    "Reports an eligible endpoint mental-domain health-related quality-of-life measure (SF-12/SF-36 MCS or WHOQOL-BREF psychological domain) at 6 months or the nearest earlier follow-up no later than 6 months, with quantitative information that can be used or converted to an effect size."
+  ],
+  "exclusion_criteria": [
+    "Not an original empirical trial report: systematic reviews, meta-analyses, editorials, opinion pieces, theoretical papers, and protocols are excluded, although their references may be searched for eligible trials.",
+    "No comparison between collaborative care and a usual-care control condition.",
+    "No quantitative outcome data that can produce an effect size: eligible endpoint means with SDs, or convertible information such as SEs, 95% CIs, t/F values, proportions, or odds ratios, are required; trial authors should be contacted or companion reports checked before exclusion for unavailable data.",
+    "Completely unrelated to collaborative care for adults with severe mental illness in community or outpatient settings, or reports only ineligible outcomes such as physical/overall quality of life, symptoms, functioning, or satisfaction."
+  ],
+  "moderators_to_extract": [
+    "Severe mental illness diagnosis or diagnostic mix",
+    "Collaborative-care model components and intensity",
+    "Individual versus cluster randomisation",
+    "Community versus outpatient setting",
+    "Country or healthcare-system context",
+    "Selected follow-up time and quality-of-life instrument (SF-12 MCS, SF-36 MCS, or WHOQOL-BREF psychological domain)"
+  ],
+  "search_start_year": 1990,
+  "effect_size_note": "Pool endpoint standardized mean differences using Hedges' g, calculated as collaborative care minus usual care and oriented so higher mental-quality-of-life scores yield positive effects. Use exactly one eligible mental-domain score and one eligible follow-up per trial according to the prespecified hierarchy. Record conversions from SE or 95% CI to SD and use randomised group sizes only when analysed Ns are unavailable. Avoid double-counting participants across multiple reports or intervention arms; combine relevant collaborative-care arms or otherwise use an appropriate shared-control adjustment. Use a random-effects model, report 95% CIs and prediction intervals where estimable, quantify heterogeneity with tau-squared and I-squared, assess influence/outliers, and examine small-study effects only when enough studies are available.",
+  "target_effect_measure": "HEDGES_G",
+  "methodology_effect_measure_hint": null,
+  "split_by_timepoint": false,
+  "single_outcome_target": "mental-domain health-related quality of life"
+}

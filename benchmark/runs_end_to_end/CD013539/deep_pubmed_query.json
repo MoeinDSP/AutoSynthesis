@@ -1,0 +1,47 @@
+{
+  "query": "(\"Neoplasms\"[Mesh] OR neoplasm*[tiab] OR cancer*[tiab] OR carcinoma*[tiab] OR adenocarcinoma*[tiab] OR malignan*[tiab] OR tumor*[tiab] OR tumour*[tiab] OR oncolog*[tiab] OR sarcoma*[tiab] OR melanoma*[tiab] OR glioma*[tiab] OR glioblastoma*[tiab] OR leukemia*[tiab] OR leukaemia*[tiab] OR lymphoma*[tiab] OR myeloma*[tiab] OR \"solid tumor\"[tiab] OR \"solid tumors\"[tiab] OR \"solid tumour\"[tiab] OR \"solid tumours\"[tiab] OR \"non-small-cell lung\"[tiab] OR \"non-small cell lung\"[tiab] OR NSCLC[tiab] OR colorectal[tiab] OR \"colon cancer\"[tiab] OR \"rectal cancer\"[tiab] OR \"breast cancer\"[tiab] OR \"ovarian cancer\"[tiab] OR \"cervical cancer\"[tiab] OR \"renal cell\"[tiab] OR \"kidney cancer\"[tiab] OR \"gastric cancer\"[tiab] OR \"pancreatic cancer\"[tiab] OR \"prostate cancer\"[tiab] OR \"head and neck cancer\"[tiab]) AND ((\"Bevacizumab\"[Mesh] OR bevacizumab[tiab] OR Avastin[tiab] OR \"reference bevacizumab\"[tiab] OR \"originator bevacizumab\"[tiab] OR \"bevacizumab-awwb\"[tiab] OR \"bevacizumab-bvzr\"[tiab]) AND (\"Biosimilar Pharmaceuticals\"[Mesh] OR biosimilar*[tiab] OR bio-similar*[tiab] OR biocomparab*[tiab] OR \"follow-on biologic\"[tiab] OR \"follow-on biologics\"[tiab] OR \"follow-on biological\"[tiab] OR \"follow-on biologicals\"[tiab] OR \"similar biological medicinal product\"[tiab] OR \"similar biological medicinal products\"[tiab] OR \"similar biotherapeutic product\"[tiab] OR \"similar biotherapeutic products\"[tiab] OR \"subsequent-entry biologic\"[tiab] OR \"subsequent-entry biologics\"[tiab] OR Mvasi[tiab] OR Zirabev[tiab] OR Alymsys[tiab] OR Vegzelma[tiab] OR Avzivi[tiab] OR Aybintio[tiab] OR Oyavas[tiab] OR Abevmy[tiab] OR AryoTrust[tiab] OR Krabeva[tiab] OR Bevatas[tiab] OR Cizumab[tiab] OR Bevacirel[tiab] OR Stivant[tiab] OR \"ABP 215\"[tiab] OR ABP215[tiab] OR \"PF-06439535\"[tiab] OR PF06439535[tiab] OR SB8[tiab] OR \"SB-8\"[tiab] OR \"CT-P16\"[tiab] OR CTP16[tiab] OR FKB238[tiab] OR \"MYL-1402O\"[tiab] OR MYL1402O[tiab] OR MB02[tiab] OR \"MB-02\"[tiab] OR \"BI 695502\"[tiab] OR BAT1706[tiab] OR HD204[tiab] OR QL1101[tiab] OR IBI305[tiab] OR \"IBI-305\"[tiab] OR MIL60[tiab] OR \"MIL-60\"[tiab] OR HLX04[tiab] OR LY01008[tiab] OR TAB008[tiab] OR \"BCD-021\"[tiab] OR BCD021[tiab] OR BEVZ92[tiab] OR MSB0254[tiab] OR GB222[tiab])) AND ((randomized controlled trial[pt] OR controlled clinical trial[pt] OR randomized[tiab] OR placebo[tiab] OR drug therapy[sh] OR randomly[tiab] OR trial[tiab] OR groups[tiab]) NOT (animals[mh] NOT humans[mh]))",
+  "count": 194,
+  "not_found": [],
+  "blocks": {
+    "population": "(\"Neoplasms\"[Mesh] OR neoplasm*[tiab] OR cancer*[tiab] OR carcinoma*[tiab] OR adenocarcinoma*[tiab] OR malignan*[tiab] OR tumor*[tiab] OR tumour*[tiab] OR oncolog*[tiab] OR sarcoma*[tiab] OR melanoma*[tiab] OR glioma*[tiab] OR glioblastoma*[tiab] OR leukemia*[tiab] OR leukaemia*[tiab] OR lymphoma*[tiab] OR myeloma*[tiab] OR \"solid tumor\"[tiab] OR \"solid tumors\"[tiab] OR \"solid tumour\"[tiab] OR \"solid tumours\"[tiab] OR \"non-small-cell lung\"[tiab] OR \"non-small cell lung\"[tiab] OR NSCLC[tiab] OR colorectal[tiab] OR \"colon cancer\"[tiab] OR \"rectal cancer\"[tiab] OR \"breast cancer\"[tiab] OR \"ovarian cancer\"[tiab] OR \"cervical cancer\"[tiab] OR \"renal cell\"[tiab] OR \"kidney cancer\"[tiab] OR \"gastric cancer\"[tiab] OR \"pancreatic cancer\"[tiab] OR \"prostate cancer\"[tiab] OR \"head and neck cancer\"[tiab])",
+    "intervention": "((\"Bevacizumab\"[Mesh] OR bevacizumab[tiab] OR Avastin[tiab] OR \"reference bevacizumab\"[tiab] OR \"originator bevacizumab\"[tiab] OR \"bevacizumab-awwb\"[tiab] OR \"bevacizumab-bvzr\"[tiab]) AND (\"Biosimilar Pharmaceuticals\"[Mesh] OR biosimilar*[tiab] OR bio-similar*[tiab] OR biocomparab*[tiab] OR \"follow-on biologic\"[tiab] OR \"follow-on biologics\"[tiab] OR \"follow-on biological\"[tiab] OR \"follow-on biologicals\"[tiab] OR \"similar biological medicinal product\"[tiab] OR \"similar biological medicinal products\"[tiab] OR \"similar biotherapeutic product\"[tiab] OR \"similar biotherapeutic products\"[tiab] OR \"subsequent-entry biologic\"[tiab] OR \"subsequent-entry biologics\"[tiab] OR Mvasi[tiab] OR Zirabev[tiab] OR Alymsys[tiab] OR Vegzelma[tiab] OR Avzivi[tiab] OR Aybintio[tiab] OR Oyavas[tiab] OR Abevmy[tiab] OR AryoTrust[tiab] OR Krabeva[tiab] OR Bevatas[tiab] OR Cizumab[tiab] OR Bevacirel[tiab] OR Stivant[tiab] OR \"ABP 215\"[tiab] OR ABP215[tiab] OR \"PF-06439535\"[tiab] OR PF06439535[tiab] OR SB8[tiab] OR \"SB-8\"[tiab] OR \"CT-P16\"[tiab] OR CTP16[tiab] OR FKB238[tiab] OR \"MYL-1402O\"[tiab] OR MYL1402O[tiab] OR MB02[tiab] OR \"MB-02\"[tiab] OR \"BI 695502\"[tiab] OR BAT1706[tiab] OR HD204[tiab] OR QL1101[tiab] OR IBI305[tiab] OR \"IBI-305\"[tiab] OR MIL60[tiab] OR \"MIL-60\"[tiab] OR HLX04[tiab] OR LY01008[tiab] OR TAB008[tiab] OR \"BCD-021\"[tiab] OR BCD021[tiab] OR BEVZ92[tiab] OR MSB0254[tiab] OR GB222[tiab]))",
+    "design": "(randomized controlled trial[pt] OR controlled clinical trial[pt] OR randomized[tiab] OR placebo[tiab] OR drug therapy[sh] OR randomly[tiab] OR trial[tiab] OR groups[tiab]) NOT (animals[mh] NOT humans[mh])"
+  },
+  "notes": "Terms reported by PubMed as not found were removed. Where PubMed recognized an alternative form of the same development code, that recognized form was retained. No adult-age, progression-free-survival, hazard-ratio, outcome, date, or language restriction was applied. Direct biosimilar-versus-originator comparison and availability of a trial-reported PFS hazard ratio should be verified during screening.",
+  "first_attempt": {
+    "query": "(\"Neoplasms\"[Mesh] OR neoplasm*[tiab] OR cancer*[tiab] OR carcinoma*[tiab] OR adenocarcinoma*[tiab] OR malignan*[tiab] OR tumor*[tiab] OR tumour*[tiab] OR oncolog*[tiab] OR sarcoma*[tiab] OR melanoma*[tiab] OR glioma*[tiab] OR glioblastoma*[tiab] OR leukemia*[tiab] OR leukaemia*[tiab] OR lymphoma*[tiab] OR myeloma*[tiab] OR \"solid tumor\"[tiab] OR \"solid tumors\"[tiab] OR \"solid tumour\"[tiab] OR \"solid tumours\"[tiab] OR \"non-small-cell lung\"[tiab] OR \"non-small cell lung\"[tiab] OR NSCLC[tiab] OR colorectal[tiab] OR \"colon cancer\"[tiab] OR \"rectal cancer\"[tiab] OR \"breast cancer\"[tiab] OR \"ovarian cancer\"[tiab] OR \"cervical cancer\"[tiab] OR \"renal cell\"[tiab] OR \"kidney cancer\"[tiab] OR \"gastric cancer\"[tiab] OR \"pancreatic cancer\"[tiab] OR \"prostate cancer\"[tiab] OR \"head and neck cancer\"[tiab]) AND ((\"Bevacizumab\"[Mesh] OR bevacizumab[tiab] OR Avastin[tiab] OR \"reference bevacizumab\"[tiab] OR \"originator bevacizumab\"[tiab] OR \"reference product\"[tiab] OR \"reference medicine\"[tiab] OR \"bevacizumab-awwb\"[tiab] OR \"bevacizumab-bvzr\"[tiab] OR \"bevacizumab-maly\"[tiab] OR \"bevacizumab-adcd\"[tiab] OR \"bevacizumab-tnjn\"[tiab] OR \"bevacizumab-nwgd\"[tiab]) AND (\"Biosimilar Pharmaceuticals\"[Mesh] OR biosimilar*[tiab] OR bio-similar*[tiab] OR biocomparab*[tiab] OR \"follow-on biologic\"[tiab] OR \"follow-on biological\"[tiab] OR \"similar biological medicinal product\"[tiab] OR \"similar biotherapeutic product\"[tiab] OR \"subsequent-entry biologic\"[tiab] OR Mvasi[tiab] OR Zirabev[tiab] OR Alymsys[tiab] OR Vegzelma[tiab] OR Avzivi[tiab] OR Aybintio[tiab] OR Onbevzi[tiab] OR Oyavas[tiab] OR Abevmy[tiab] OR Equidacent[tiab] OR Byvasda[tiab] OR Hanbeitai[tiab] OR Avegra[tiab] OR AryoTrust[tiab] OR Krabeva[tiab] OR Bevatas[tiab] OR Cizumab[tiab] OR Bevacirel[tiab] OR Stivant[tiab] OR Bevagen[tiab] OR Bevax[tiab] OR \"ABP 215\"[tiab] OR ABP215[tiab] OR \"PF-06439535\"[tiab] OR PF06439535[tiab] OR SB8[tiab] OR \"SB-8\"[tiab] OR \"CT-P16\"[tiab] OR CTP16[tiab] OR FKB238[tiab] OR \"FKB-238\"[tiab] OR \"MYL-1402O\"[tiab] OR MYL1402O[tiab] OR MB02[tiab] OR \"MB-02\"[tiab] OR \"BI 695502\"[tiab] OR BI695502[tiab] OR BAT1706[tiab] OR \"BAT-1706\"[tiab] OR HD204[tiab] OR \"HD-204\"[tiab] OR QL1101[tiab] OR \"QL-1101\"[tiab] OR IBI305[tiab] OR \"IBI-305\"[tiab] OR MIL60[tiab] OR \"MIL-60\"[tiab] OR HLX04[tiab] OR \"HLX-04\"[tiab] OR LY01008[tiab] OR \"LY-01008\"[tiab] OR TAB008[tiab] OR \"TAB-008\"[tiab] OR \"BCD-021\"[tiab] OR BCD021[tiab] OR BEVZ92[tiab] OR \"BEVZ-92\"[tiab] OR MSB0254[tiab] OR \"MSB-0254\"[tiab] OR GB222[tiab] OR \"GB-222\"[tiab] OR \"DRL_BZ\"[tiab] OR DRLBZ[tiab] OR SIBP04[tiab] OR \"SIBP-04\"[tiab] OR JHL1149[tiab] OR \"JHL-1149\"[tiab])) AND ((randomized controlled trial[pt] OR controlled clinical trial[pt] OR randomized[tiab] OR placebo[tiab] OR drug therapy[sh] OR randomly[tiab] OR trial[tiab] OR groups[tiab]) NOT (animals[mh] NOT humans[mh]))",
+    "count": 318,
+    "not_found": [
+      "\"bevacizumab-maly\"[tiab]",
+      "\"bevacizumab-adcd\"[tiab]",
+      "\"bevacizumab-tnjn\"[tiab]",
+      "\"bevacizumab-nwgd\"[tiab]",
+      "\"FKB-238\"[tiab]",
+      "\"BAT-1706\"[tiab]",
+      "\"HD-204\"[tiab]",
+      "\"QL-1101\"[tiab]",
+      "\"HLX-04\"[tiab]",
+      "\"LY-01008\"[tiab]",
+      "\"TAB-008\"[tiab]",
+      "\"BEVZ-92\"[tiab]",
+      "\"MSB-0254\"[tiab]",
+      "\"GB-222\"[tiab]",
+      "\"DRL_BZ\"[tiab]",
+      "\"SIBP-04\"[tiab]",
+      "\"JHL-1149\"[tiab]",
+      "Onbevzi",
+      "Equidacent",
+      "Byvasda",
+      "Hanbeitai",
+      "Avegra",
+      "Bevagen",
+      "Bevax",
+      "BI695502",
+      "DRLBZ",
+      "JHL1149"
+    ]
+  },
+  "revised": true,
+  "n_fetched": 194,
+  "model": "openai/gpt-5.6-sol"
+}

@@ -1,0 +1,25 @@
+{
+  "query": "(((\"Infant, Newborn\"[Mesh] OR \"Infant, Premature\"[Mesh] OR \"Infant\"[Mesh] OR \"Intensive Care Units, Neonatal\"[Mesh] OR neonat*[tiab] OR newborn*[tiab] OR new-born*[tiab] OR \"new born\"[tiab] OR infant*[tiab] OR baby[tiab] OR babies[tiab] OR preterm*[tiab] OR pre-term*[tiab] OR prematur*[tiab] OR perinat*[tiab] OR NICU[tiab] OR \"neonatal intensive care\"[tiab] OR VLBW[tiab] OR ELBW[tiab] OR \"very low birth weight\"[tiab] OR \"extremely low birth weight\"[tiab]) AND (\"Seizures\"[Mesh] OR \"Epilepsy\"[Mesh] OR \"Status Epilepticus\"[Mesh] OR seizure*[tiab] OR convuls*[tiab] OR epilep*[tiab] OR ictal[tiab] OR electrographic*[tiab] OR electroclinical[tiab] OR \"status epilepticus\"[tiab] OR fit[tiab] OR fits[tiab])) AND ((\"Phenobarbital\"[Mesh] OR phenobarbital[tiab] OR phenobarbitone[tiab] OR phenobarb*[tiab] OR PB[tiab] OR PHB[tiab] OR Luminal[tiab] OR Gardenal[tiab] OR Solfoton[tiab]) AND (\"Levetiracetam\"[Mesh] OR levetiracetam[tiab] OR LEV[tiab] OR Keppra[tiab] OR Spritam[tiab] OR Elepsia[tiab] OR Matever[tiab] OR Epitam[tiab] OR Levera[tiab] OR Torleva[tiab]))) AND ((randomized controlled trial[pt] OR controlled clinical trial[pt] OR randomized[tiab] OR placebo[tiab] OR drug therapy[sh] OR randomly[tiab] OR trial[tiab] OR groups[tiab]) NOT (animals[mh] NOT humans[mh]))",
+  "count": 150,
+  "not_found": [],
+  "blocks": {
+    "population": "((\"Infant, Newborn\"[Mesh] OR \"Infant, Premature\"[Mesh] OR \"Infant\"[Mesh] OR \"Intensive Care Units, Neonatal\"[Mesh] OR neonat*[tiab] OR newborn*[tiab] OR new-born*[tiab] OR \"new born\"[tiab] OR infant*[tiab] OR baby[tiab] OR babies[tiab] OR preterm*[tiab] OR pre-term*[tiab] OR prematur*[tiab] OR perinat*[tiab] OR NICU[tiab] OR \"neonatal intensive care\"[tiab] OR VLBW[tiab] OR ELBW[tiab] OR \"very low birth weight\"[tiab] OR \"extremely low birth weight\"[tiab]) AND (\"Seizures\"[Mesh] OR \"Epilepsy\"[Mesh] OR \"Status Epilepticus\"[Mesh] OR seizure*[tiab] OR convuls*[tiab] OR epilep*[tiab] OR ictal[tiab] OR electrographic*[tiab] OR electroclinical[tiab] OR \"status epilepticus\"[tiab] OR fit[tiab] OR fits[tiab]))",
+    "intervention": "((\"Phenobarbital\"[Mesh] OR phenobarbital[tiab] OR phenobarbitone[tiab] OR phenobarb*[tiab] OR PB[tiab] OR PHB[tiab] OR Luminal[tiab] OR Gardenal[tiab] OR Solfoton[tiab]) AND (\"Levetiracetam\"[Mesh] OR levetiracetam[tiab] OR LEV[tiab] OR Keppra[tiab] OR Spritam[tiab] OR Elepsia[tiab] OR Matever[tiab] OR Epitam[tiab] OR Levera[tiab] OR Torleva[tiab]))",
+    "design": "(randomized controlled trial[pt] OR controlled clinical trial[pt] OR randomized[tiab] OR placebo[tiab] OR drug therapy[sh] OR randomly[tiab] OR trial[tiab] OR groups[tiab]) NOT (animals[mh] NOT humans[mh])"
+  },
+  "notes": "Removed the five terms PubMed reported as not found: electroictal, Gardinal, Roweepra, Desitrend, and Levepsy. Both drug concepts remain required because eligibility is defined by their direct comparison. No outcome, first-line, date, or language restrictions were added.",
+  "first_attempt": {
+    "query": "(((\"Infant, Newborn\"[Mesh] OR \"Infant, Premature\"[Mesh] OR \"Infant\"[Mesh] OR \"Intensive Care Units, Neonatal\"[Mesh] OR neonat*[tiab] OR newborn*[tiab] OR new-born*[tiab] OR \"new born\"[tiab] OR infant*[tiab] OR baby[tiab] OR babies[tiab] OR preterm*[tiab] OR pre-term*[tiab] OR prematur*[tiab] OR perinat*[tiab] OR NICU[tiab] OR \"neonatal intensive care\"[tiab] OR VLBW[tiab] OR ELBW[tiab] OR \"very low birth weight\"[tiab] OR \"extremely low birth weight\"[tiab]) AND (\"Seizures\"[Mesh] OR \"Epilepsy\"[Mesh] OR \"Status Epilepticus\"[Mesh] OR seizure*[tiab] OR convuls*[tiab] OR epilep*[tiab] OR ictal[tiab] OR electroictal[tiab] OR electrographic*[tiab] OR electroclinical[tiab] OR \"status epilepticus\"[tiab] OR fit[tiab] OR fits[tiab])) AND ((\"Phenobarbital\"[Mesh] OR phenobarbital[tiab] OR phenobarbitone[tiab] OR phenobarb*[tiab] OR PB[tiab] OR PHB[tiab] OR Luminal[tiab] OR Gardenal[tiab] OR Gardinal[tiab] OR Solfoton[tiab]) AND (\"Levetiracetam\"[Mesh] OR levetiracetam[tiab] OR LEV[tiab] OR Keppra[tiab] OR Spritam[tiab] OR Elepsia[tiab] OR Roweepra[tiab] OR Matever[tiab] OR Desitrend[tiab] OR Epitam[tiab] OR Levera[tiab] OR Levepsy[tiab] OR Torleva[tiab]))) AND ((randomized controlled trial[pt] OR controlled clinical trial[pt] OR randomized[tiab] OR placebo[tiab] OR drug therapy[sh] OR randomly[tiab] OR trial[tiab] OR groups[tiab]) NOT (animals[mh] NOT humans[mh]))",
+    "count": 150,
+    "not_found": [
+      "electroictal",
+      "Gardinal",
+      "Roweepra",
+      "Desitrend",
+      "Levepsy"
+    ]
+  },
+  "revised": true,
+  "n_fetched": 150,
+  "model": "openai/gpt-5.6-sol"
+}

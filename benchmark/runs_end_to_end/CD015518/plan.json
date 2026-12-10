@@ -1,0 +1,38 @@
+{
+  "research_question": "Among people with cancer receiving anticancer therapy, what is the effect of resistance training, compared with no training, on cancer-related fatigue measured at or before 12 weeks?",
+  "treatment_label": "Resistance training delivered during anticancer therapy",
+  "control_label": "No resistance training (usual care, wait-list, attention control, or other control without a structured exercise-training component)",
+  "outcome_description": "Cancer-related fatigue assessed with any validated or study-reported fatigue instrument at a post-baseline assessment occurring no later than 12 weeks; measurements taken after 12 weeks are not eligible for this outcome. When multiple eligible assessments are available within the window, use the assessment closest to 12 weeks, applying a prespecified hierarchy consistently.",
+  "positive_direction": "A positive standardized mean difference means that resistance training reduced cancer-related fatigue more than the no-training control condition.",
+  "higher_score_is_worse": true,
+  "search_queries": [
+    "cancer resistance training fatigue randomized trial",
+    "oncology strength exercise cancer-related fatigue controlled trial",
+    "anticancer therapy resistance exercise fatigue quantitative comparison"
+  ],
+  "inclusion_criteria": [
+    "Participants are people with any cancer type or stage who are receiving anticancer therapy, and the intervention includes structured resistance or strength training delivered during that therapy.",
+    "Eligible designs are individually randomized, cluster-randomized, cross-over, or quasi-randomized controlled trials comparing resistance training with a no-training control condition.",
+    "The study reports a quantitative cancer-related fatigue outcome at a post-baseline assessment of 12 weeks or less, using any fatigue instrument and providing or permitting retrieval of data suitable for effect-size calculation."
+  ],
+  "exclusion_criteria": [
+    "Not an original empirical study; systematic reviews, meta-analyses, editorials, opinion pieces, protocols without results, and theoretical papers are excluded.",
+    "No comparison between a resistance-training treatment condition and a no-training control condition.",
+    "No quantitative outcome data capable of producing an effect size; eligible information includes means and standard deviations, change scores with dispersion, t- or F-values, proportions, or convertible effect estimates such as odds ratios.",
+    "Completely unrelated to resistance training during anticancer therapy and cancer-related fatigue, or reports fatigue only at later follow-up windows greater than 12 weeks."
+  ],
+  "moderators_to_extract": [
+    "Cancer type and stage",
+    "Type of anticancer therapy",
+    "Resistance-training dose and format (frequency, intensity, duration, supervised versus unsupervised)",
+    "Fatigue instrument and whether fatigue was a primary outcome",
+    "Timing of the eligible fatigue assessment within the 0-12-week window",
+    "Trial design and risk-of-bias features"
+  ],
+  "search_start_year": 1990,
+  "effect_size_note": "Pool standardized mean differences across fatigue instruments, oriented so positive values favor resistance training; use Hedges' small-sample correction where applicable. Include only post-baseline fatigue assessments at 12 weeks or less and exclude later follow-up windows from this outcome.",
+  "target_effect_measure": "SMD",
+  "methodology_effect_measure_hint": null,
+  "split_by_timepoint": false,
+  "single_outcome_target": "cancer-related fatigue"
+}

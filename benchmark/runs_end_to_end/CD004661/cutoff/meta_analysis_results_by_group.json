@@ -1,0 +1,46 @@
+[
+  {
+    "outcome_group_key": "cerebral palsy",
+    "outcome_family": "cerebral palsy",
+    "comparison_family": null,
+    "follow_up_timepoint": null,
+    "label": "cerebral palsy",
+    "k": 2,
+    "n_total": 3325,
+    "study_ids": [
+      "study_1",
+      "study_2"
+    ],
+    "insufficient_data": false,
+    "single_effect_g": null,
+    "result": {
+      "pooled_g": 0.6663481088111131,
+      "pooled_effect": 0.6663481088111131,
+      "pooled_se": 0.191054016436828,
+      "ci_lower": 0.45822174602498156,
+      "ci_upper": 0.9690063947596668,
+      "z_value": -2.124755431279281,
+      "p_value": 0.03360702549651834,
+      "tau_squared": 0.008286,
+      "tau": 0.091,
+      "i_squared": 7.13,
+      "h_squared": 1.077,
+      "q_statistic": 1.077,
+      "q_df": 1,
+      "q_p_value": 0.2994,
+      "k": 2,
+      "n_total": 3325,
+      "method": "REML",
+      "effect_measure": "RR",
+      "computation_scale": "RR",
+      "effect_measure_source": "explicit_user_request",
+      "effect_measure_conflict": "user requested RR, but the paper(s) explicitly report OR -- user request kept as authoritative",
+      "favors_treatment": null
+    },
+    "effect_measure": "RR",
+    "computation_scale": "RR",
+    "effect_measure_source": "explicit_user_request",
+    "effect_measure_conflict": "user requested RR, but the paper(s) explicitly report OR -- user request kept as authoritative",
+    "split_reason": null
+  }
+]

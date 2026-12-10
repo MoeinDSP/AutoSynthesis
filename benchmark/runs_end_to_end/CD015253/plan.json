@@ -1,0 +1,38 @@
+{
+  "research_question": "Among children younger than 18 years with otitis media with effusion (OME), what is the effect of autoinflation using a nasal balloon, carnival blower, or commercial autoinflation device, compared with watchful waiting, no treatment, or standard care only, on persistent middle-ear effusion at the selected first follow-up at or before 6 weeks?",
+  "treatment_label": "Autoinflation using a nasal balloon, carnival blower, or commercial autoinflation device",
+  "control_label": "Watchful waiting, no treatment, or standard care only",
+  "outcome_description": "Dichotomous persistence of OME: number of children, or ears as reported, with persistent middle-ear effusion out of the total in each arm at the selected follow-up within 2 to 6 weeks. Persistence may be defined as a flat/type B tympanogram, type B or C2 tympanogram, or effusion still present on pneumatic otoscopy. When resolution or improvement is reported, calculate persistence as total minus resolved/improved; otherwise use directly reported persistence. Select the assessment closest to 4 weeks; if several assessments occur within 2 to 6 weeks, use the latest. Prefer per-child over per-ear data when both are available. For per-ear data from children with bilateral disease, adjust events and totals for within-child clustering by dividing each by the design effect: 1 + (average ears per child \u2212 1) \u00d7 0.5, and document the adjustment. Do not include hearing, symptom, quality-of-life, adverse-event, or persistence outcomes measured after 6 weeks.",
+  "positive_direction": "A positive Hedges g would mean less persistent middle-ear effusion with autoinflation than with control and therefore favour autoinflation; for the requested risk-ratio analysis, RR below 1 likewise favours autoinflation.",
+  "higher_score_is_worse": true,
+  "search_queries": [
+    "otitis media with effusion autoinflation children randomized trial",
+    "glue ear nasal balloon autoinflation controlled trial",
+    "middle ear effusion carnival blower commercial autoinflation device randomised comparison"
+  ],
+  "inclusion_criteria": [
+    "Randomised controlled trials in children younger than 18 years with OME, including individually randomised, cluster-randomised, or randomised cross-over trials when eligible parallel-period data can be extracted.",
+    "Trials comparing autoinflation delivered with a nasal balloon, carnival blower, or commercial device against watchful waiting, no treatment, or standard care only; in multi-arm trials, retain only the eligible autoinflation and no-treatment/standard-care arms.",
+    "Trials reporting quantitative arm-level data sufficient to derive the risk of persistent effusion at a follow-up from 2 through 6 weeks, whether reported per child or per ear and whether persistence is reported directly or can be calculated from resolution/improvement."
+  ],
+  "exclusion_criteria": [
+    "Not an original empirical study: exclude systematic reviews, meta-analyses, editorials, opinion pieces, theoretical papers, protocols without results, and other non-empirical reports; consolidate multiple reports of the same trial as one study, while treating a separately described pilot trial as its own study.",
+    "No eligible comparison between autoinflation and watchful waiting, no treatment, or standard care only: exclude sham-autoinflation, placebo, or other active-treatment controls; surgical-treatment trials; and studies in which autoinflation is added to another treatment in only one arm. In multi-arm trials, exclude all ineligible arms.",
+    "No quantitative outcome data capable of producing an effect size\u2014such as events and totals, proportions, means and SDs, t/F statistics, or odds ratios\u2014including studies that do not permit derivation of persistent effusion between 2 and 6 weeks. Exclude reports limited to hearing, symptoms, quality of life, adverse events, or persistence after 6 weeks.",
+    "Completely unrelated to the research topic, including adult-only populations, participants without OME, non-autoinflation interventions, and non-randomised, quasi-randomised, observational, cohort, case-control, or uncontrolled before-after studies."
+  ],
+  "moderators_to_extract": [
+    "Autoinflation method/device (nasal balloon, carnival blower, or commercial device)",
+    "Outcome definition/assessment method (type B; type B or C2; pneumatic otoscopy)",
+    "Unit of analysis and clustering adjustment (per child versus per ear; average ears per child and design effect)",
+    "Selected follow-up time in weeks",
+    "Participant age and OME laterality/baseline disease characteristics",
+    "Risk-of-bias domains and trial design (individual, cluster, or cross-over randomisation)"
+  ],
+  "search_start_year": 1950,
+  "effect_size_note": "Pool risk ratios (RRs) with a random-effects model, defining the event as persistent effusion; RR < 1 favours autoinflation. Use the follow-up closest to 4 weeks within 2\u20136 weeks, but when several eligible assessments are reported use the latest one. Convert resolution/improvement to persistence as total minus resolved/improved. Prefer per-child data. For per-ear bilateral data, divide both events and totals in each arm by DE = 1 + (average ears per child \u2212 1) \u00d7 0.5 and explicitly report that the assumed intrachild correlation of 0.5 was applied. Combine duplicate reports at the trial level, but count a distinct pilot trial separately. For multi-arm studies, include only the eligible autoinflation and no-treatment/watchful-waiting/standard-care arms. Assess heterogeneity (tau-squared and I-squared), conduct sensitivity analyses where feasible for clustered per-ear data and risk of bias, and evaluate reporting bias only if the number of included studies is sufficient. Follow PRISMA 2020 for search documentation, duplicate removal, screening flow, exclusion reasons, data extraction, risk-of-bias assessment, synthesis, certainty assessment, and reporting.",
+  "target_effect_measure": "RR",
+  "methodology_effect_measure_hint": null,
+  "split_by_timepoint": false,
+  "single_outcome_target": "persistent otitis media with effusion"
+}

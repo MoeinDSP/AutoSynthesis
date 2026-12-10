@@ -104,6 +104,11 @@ def record_outcome_taxonomy(
     return "taxonomy_recorded"
 
 
+# The only grounds on which the mapper may drop a correctly extracted row from pooling.
+EXCLUSION_REASONS = {"different_outcome", "different_timepoint", "different_comparator",
+                     "different_population", "not_a_group_comparison"}
+
+
 def _make_record_mapped_result(valid_names: Dict[str, str], valid_timepoints: Dict[str, str]):
     """Build the Phase 2 tool bound to THIS run's closed vocabulary
     (valid_names: lowercased name -> canonical name; valid_timepoints: same
@@ -129,6 +134,8 @@ def _make_record_mapped_result(valid_names: Dict[str, str], valid_timepoints: Di
         unit_of_analysis: Optional[str] = None,
         comparison_family: Optional[str] = None,
         notes: Optional[str] = None,
+        exclusion_reason: Optional[str] = None,
+        exclusion_evidence: Optional[str] = None,
     ) -> str:
         """Record the mapped outcome for ONE result row.
         row_index: the row's position in the "Extracted statistical results"
@@ -185,7 +192,16 @@ def _make_record_mapped_result(valid_names: Dict[str, str], valid_timepoints: Di
           for this batch (no genuine timepoint structure detected), this
           must always be null -- never invent a one-off label here.
         unit_of_analysis: ONLY when the paper explicitly states one (e.g. "per
-          participant", "per event", "per limb") -- null/omit otherwise."""
+          participant", "per event", "per limb") -- null/omit otherwise.
+        exclusion_reason: REQUIRED when meta_analysis_candidate is False, null
+          otherwise. Exactly one of: different_outcome | different_timepoint |
+          different_comparator | different_population | not_a_group_comparison.
+          different_population only when most participants (more than half) are
+          clearly outside the review's population -- a mixed sample whose majority
+          is eligible is the eligible population.
+        exclusion_evidence: REQUIRED when meta_analysis_candidate is False: the
+          specific fact from this row (quote its own outcome_name, group labels,
+          timepoint or population text) that contradicts the review question."""
         if row_index is None:
             return "ERROR: row_index is required."
         family_key = (outcome_family or "").strip().lower()
@@ -372,7 +388,20 @@ def mapping_node(state: GraphState) -> dict:
         "the same smartphone app was pooled into an 'app vs no/minimal intervention' analysis it "
         "should never have joined, because its own control arm was another app, not a genuine "
         "no/minimal-intervention condition.\n"
-        "4. Mark meta_analysis_candidate=True only if the result answers the user's meta-analysis question.\n"
+        "4. meta_analysis_candidate: True by default. Set it to False ONLY when you can name a specific "
+        "mismatch between THIS row and the review question, and then give exclusion_reason (one of "
+        "different_outcome, different_timepoint, different_comparator, different_population, "
+        "not_a_group_comparison) and exclusion_evidence (the fact from this row that shows the mismatch, "
+        "e.g. its outcome_name, group labels or timepoint text). These are NOT reasons to exclude: a "
+        "different instrument or scale for the same outcome, a named trial or programme, a multi-arm trial "
+        "(the row's own two groups are what count), the statistic type or missing numbers (conversion is "
+        "decided downstream), or the effect measure the paper reports. If the row's outcome, timepoint, "
+        "comparator and population all fit the question, it is a candidate.\n"
+        "   Population (different_population): a trial counts as the eligible population when most of its "
+        "participants (more than half) belong to it, or when its population is broadly the eligible one but "
+        "not described in full detail. Use different_population only when the population is clearly a "
+        "different one (another condition, care setting or age group), not when it is merely mixed or "
+        "described with less detail than the question.\n"
         "5. conversion_priority='direct' for means/SDs, t-tests with n, or simple two-group statistics.\n"
         "6. conversion_priority='convertible_with_assumptions' for odds/risk/hazard ratios, "
         "correlations, one-df F tests, or partial information.\n"
@@ -458,12 +487,32 @@ def mapping_node(state: GraphState) -> dict:
             ))
             follow_up_timepoint = None
 
+        # A row is only dropped from pooling as "not a candidate" when the mapper
+        # names WHICH part of the question it fails (structured category) and the
+        # evidence for it. An exclusion without both is kept as a candidate and
+        # flagged -- the confirmed failure mode (CD013456: three correctly extracted
+        # therapy-vs-wait-list trials rejected with no stated reason) is a silent,
+        # unexplained rejection of rows that match the plan.
+        candidate = mapping.get("meta_analysis_candidate", True) is not False
+        excl_reason = (mapping.get("exclusion_reason") or "").strip().lower()
+        excl_evidence = (mapping.get("exclusion_evidence") or "").strip()
+        if not candidate and (excl_reason not in EXCLUSION_REASONS or not excl_evidence):
+            validation_flags.append(ValidationFlag(
+                stage="outcome_classification", severity="warning",
+                subject_id=row.get("paper_id", f"row_{i}"),
+                message=f"Row {i} ('{row.get('outcome_name', '')}') was marked not a meta-analysis "
+                        f"candidate without a valid exclusion_reason/evidence "
+                        f"(reason={excl_reason or None!r}) -- kept as a candidate.",
+                auto_action="kept_candidate",
+            ))
+            candidate, excl_reason, excl_evidence = True, "", ""
         merged.append({**row, **{
             "target_construct":    mapping.get("target_construct", ""),
             "outcome_family":      outcome_family,
             "comparison_family":   mapping.get("comparison_family", ""),
             "effect_direction":    mapping.get("effect_direction", ""),
-            "meta_analysis_candidate": mapping.get("meta_analysis_candidate", True),
+            "meta_analysis_candidate": candidate,
+            "mapping_exclusion_reason": (f"{excl_reason}: {excl_evidence}" if not candidate else None),
             "conversion_priority": mapping.get("conversion_priority", "direct"),
             "follow_up_timepoint": follow_up_timepoint,
             "unit_of_analysis":    mapping.get("unit_of_analysis") or None,

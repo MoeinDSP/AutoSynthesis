@@ -1,0 +1,38 @@
+{
+  "research_question": "In adults hospitalised with acute heart failure, what is the effect of continuous intravenous infusion of a loop diuretic (furosemide, torsemide, or bumetanide), compared with intermittent intravenous bolus injection of the same loop diuretic, on net weight loss in kilograms during the in-hospital treatment period?",
+  "treatment_label": "Continuous intravenous infusion of a loop diuretic",
+  "control_label": "Intermittent intravenous bolus injection of the same loop diuretic",
+  "outcome_description": "Net weight loss in kilograms during the treatment period, represented as a positive quantity for kilograms lost and extracted as mean, SD, and number of participants in each delivery-mode group. Use the longest period reported that remains within the hospital stay (e.g., 72 hours, discharge, or resolution of congestion/decompensation), and record the period selected. Do not include percentage weight change or any outcomes other than net weight loss.",
+  "positive_direction": "A positive mean difference means greater net weight loss with continuous infusion than with intermittent bolus injection and therefore favours continuous infusion.",
+  "higher_score_is_worse": false,
+  "search_queries": [
+    "acute heart failure continuous infusion bolus loop diuretic randomized trial weight loss",
+    "furosemide continuous infusion intermittent bolus controlled trial acute decompensated heart failure",
+    "bumetanide torsemide infusion bolus randomized comparison hospital weight loss"
+  ],
+  "inclusion_criteria": [
+    "Randomised controlled trials, including individually randomised, cluster-randomised, cross-over, factorial, and multi-arm randomised trials, provided eligible continuous-infusion and intermittent-bolus groups can be compared; non-randomised and quasi-randomised studies are not eligible.",
+    "Hospitalised adults with acute or acutely decompensated heart failure who receive intravenous furosemide, torsemide, or bumetanide by continuous infusion versus intermittent bolus injection of the same loop diuretic.",
+    "Trials reporting quantitative net weight loss during an in-hospital treatment period, or sufficient weight-change data to derive it, with data allowing extraction or estimation of a mean, SD, and participant count for each eligible delivery-mode group."
+  ],
+  "exclusion_criteria": [
+    "Not an original empirical study: systematic reviews, meta-analyses, editorials, opinion pieces, theoretical papers, protocols without results, and other non-empirical reports are excluded.",
+    "No eligible comparison between continuous infusion and intermittent bolus injection of the same loop diuretic; this includes comparisons of a loop diuretic with another drug, ultrafiltration, placebo, or no treatment.",
+    "No quantitative net-weight-loss data capable of producing the requested effect size; eligible inputs must provide or permit derivation of arm-level means and SDs (including conversion from SE/SEM or estimation from medians and interquartile ranges), or equivalent statistics such as t/F values sufficient for calculation.",
+    "Completely unrelated to the research topic, including studies not conducted in hospitalised adults with acute heart failure or studies reporting only urine output, fluid balance, mortality, length of stay, readmission, renal function, or other non-weight outcomes."
+  ],
+  "moderators_to_extract": [
+    "Loop diuretic used (furosemide, torsemide, or bumetanide)",
+    "Duration and endpoint of the weight-loss assessment period",
+    "Total loop-diuretic dose and dose balance/equivalence between delivery modes",
+    "Heart-failure population and baseline severity (including ejection-fraction phenotype and renal function where available)",
+    "Trial structure (two-arm versus factorial or multi-arm)",
+    "Risk-of-bias domains, including allocation concealment, missing outcome data, and selective reporting"
+  ],
+  "search_start_year": 1960,
+  "effect_size_note": "Pool arm-level net weight loss as a mean difference in kilograms using a random-effects model, calculated as continuous infusion minus bolus. Assign groups by delivery mode rather than column position. Treat kilograms lost as positive; if a report codes weight loss as a negative change in body weight, reverse the sign. Exclude percentage weight change. Convert pounds to kilograms by dividing by 2.205. Convert SE/SEM to SD using SD = SE \u00d7 sqrt(n). If only a median and interquartile range are available, estimate the mean and SD using a recognised standard method and document the method. If the number analysed for weight loss is unavailable, use the number randomised per arm and document this substitution. For factorial or multi-arm trials, combine all eligible dose arms within each delivery mode: sum participant counts, calculate participant-weighted pooled means, and calculate pooled SDs using the standard formula that incorporates both within-arm variance and between-arm mean differences. Use the longest reported weight-loss period that remains within the hospital stay and record the selected period for each trial. Do not pool urine output, fluid balance, mortality, length of stay, readmission, renal function, or any other outcome.",
+  "target_effect_measure": "MD",
+  "methodology_effect_measure_hint": null,
+  "split_by_timepoint": false,
+  "single_outcome_target": "net weight loss"
+}

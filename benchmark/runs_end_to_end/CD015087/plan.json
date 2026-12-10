@@ -1,0 +1,38 @@
+{
+  "research_question": "Among children younger than 18 years undergoing any surgical procedure under general anaesthesia, what is the effect of perioperative diclofenac, administered by any route before, during, or after surgery, compared with an opioid analgesic administered by any route, on the risk of receiving any rescue or supplementary analgesic medication during the first 24 postoperative hours?",
+  "treatment_label": "Perioperative diclofenac by any route (including rectal, intravenous, intramuscular, or oral), given before, during, or after surgery",
+  "control_label": "Opioid analgesic by any route (including systemic, caudal, or epidural morphine, fentanyl, sufentanil, pethidine/meperidine, papaveretum, nalbuphine, or another opioid)",
+  "outcome_description": "Single dichotomous study-level count of children who received any rescue or supplementary analgesic after surgery within the first 24 hours, using the longest reported postoperative observation window up to 24 hours. Extract events and randomized/analysed totals for each eligible arm; convert reported percentages or graphically presented percentages to integer counts using group size. Do not use a first-2-hour count if a longer eligible window is reported. For multi-arm trials, retain the diclofenac arm, combine all eligible opioid arms by summing events and totals, and omit placebo/no-analgesia, local-anaesthetic-only, paracetamol, and other-NSAID arms. Pool risk ratios with a random-effects model; RR below 1 favors diclofenac. Do not substitute pain scores, time to first rescue, rescue dose or opioid consumption, or adverse-event outcomes.",
+  "positive_direction": "A favorable treatment effect means fewer children required postoperative rescue or supplementary analgesia in the diclofenac arm than in the opioid arm (for the requested RR, values below 1 favor diclofenac; if represented on a positively oriented standardized scale, positive values would favor diclofenac).",
+  "higher_score_is_worse": true,
+  "search_queries": [
+    "diclofenac opioid children postoperative rescue analgesia randomized trial",
+    "pediatric surgery diclofenac morphine fentanyl supplementary analgesia controlled",
+    "diclofenac paediatric general anaesthesia analgesic complementation trial"
+  ],
+  "inclusion_criteria": [
+    "Randomised controlled trials (individually randomised, cluster-randomised, or cross-over where eligible paired-period data can be used) and quasi-randomised trials comparing perioperative diclofenac with an opioid analgesic; non-randomised and observational designs are not eligible.",
+    "Participants are children younger than 18 years undergoing any surgical procedure under general anaesthesia; diclofenac may be given before, during, or after surgery by any route, and the opioid comparator may be given by any route, including systemic, caudal, or epidural administration.",
+    "Reports a quantitative dichotomous count, percentage, or figure from which the number receiving any postoperative rescue/supplementary analgesic and the group total can be obtained for an observation window within the first 24 postoperative hours."
+  ],
+  "exclusion_criteria": [
+    "Not an original empirical study: systematic reviews, meta-analyses, editorials, opinion pieces, theoretical papers, protocols without results, and other non-empirical reports are excluded.",
+    "No eligible direct comparison between diclofenac and an opioid control; this includes comparisons only against placebo/no analgesia, paracetamol, another NSAID, or a local anaesthetic, as well as studies without a treatment-versus-control comparison.",
+    "No quantitative rescue-analgesia outcome data capable of producing an effect size after all reasonable extraction or author-contact attempts; eligible data include events and totals, convertible percentages, graphically extractable percentages, or other statistics sufficient to reconstruct events and totals. Studies reporting only pain intensity, time to rescue, analgesic dose/consumption, nausea/vomiting, bleeding, or other adverse events are excluded.",
+    "Completely unrelated to the research topic or conducted exclusively in adults, outside surgery under general anaesthesia, or without postoperative rescue/supplementary analgesia assessed within 24 hours."
+  ],
+  "moderators_to_extract": [
+    "Age distribution or age category",
+    "Type of surgical procedure",
+    "Diclofenac route, dose, and timing relative to surgery",
+    "Opioid agent, route, and dose",
+    "Length of postoperative rescue-analgesia observation window",
+    "Randomisation design and risk-of-bias domain ratings"
+  ],
+  "search_start_year": 1970,
+  "effect_size_note": "For each study, calculate the risk ratio as risk in the diclofenac arm divided by risk in the combined eligible opioid arm and pool log risk ratios using a random-effects model with 95% confidence intervals. RR < 1 favors diclofenac. In multi-arm trials, sum events and totals across all eligible opioid arms to avoid double-counting the diclofenac group. Use the longest postoperative window available up to 24 hours and one effect estimate per study. Convert percentages, including those read from figures, to counts using group totals with transparent rounding and sensitivity checks when graphical imprecision could alter counts. Predefine handling of zero cells: use no continuity correction for studies with events in at least one arm when the selected RR method permits, apply a small continuity correction if required by the estimator, and exclude double-zero studies from the RR synthesis because they provide no relative-risk information. Assess heterogeneity with tau-squared, I-squared, and a prediction interval when estimable; perform sensitivity analyses by risk of bias, extracted-versus-reconstructed counts, observation-window length, and alternative reasonable zero-cell/rounding assumptions. Follow PRISMA 2020 for searching, screening, duplicate independent selection and extraction, risk-of-bias assessment, synthesis reporting, and a flow diagram.",
+  "target_effect_measure": "RR",
+  "methodology_effect_measure_hint": null,
+  "split_by_timepoint": false,
+  "single_outcome_target": "receipt of postoperative rescue analgesia within 24 hours"
+}

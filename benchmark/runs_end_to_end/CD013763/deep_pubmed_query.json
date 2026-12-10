@@ -1,0 +1,28 @@
+{
+  "query": "(\"Surgical Procedures, Operative\"[Mesh] OR \"General Surgery\"[Mesh] OR \"Perioperative Care\"[Mesh] OR \"Postoperative Care\"[Mesh] OR \"Anesthesia, General\"[Mesh] OR surger*[tiab] OR surgical*[tiab] OR operativ*[tiab] OR operation*[tiab] OR perioperativ*[tiab] OR intraoperativ*[tiab] OR postoperativ*[tiab] OR anaesthe*[tiab] OR anesthe*[tiab]) AND ((\"Nerve Block\"[Mesh] AND erector[tiab] AND spinae[tiab]) OR \"erector spinae plane block\"[tiab] OR \"erector spinae plane blocks\"[tiab] OR \"erector spinae block\"[tiab] OR \"erector spinae blocks\"[tiab] OR \"erector spinal plane block\"[tiab] OR ESPB[tiab] OR \"ESP block\"[tiab] OR \"ESP blocks\"[tiab] OR \"ESP blockade\"[tiab] OR \"US-guided ESPB\"[tiab] OR \"US guided ESPB\"[tiab] OR \"USG ESPB\"[tiab] OR \"ultrasound-guided ESPB\"[tiab] OR \"ultrasound guided ESPB\"[tiab] OR ((erector[tiab] AND spinae[tiab]) AND (block*[tiab] OR blockade*[tiab] OR inject*[tiab])) OR ((erector[tiab] AND spinal[tiab] AND plane[tiab]) AND (block*[tiab] OR blockade*[tiab] OR inject*[tiab]))) AND ((randomized controlled trial[pt] OR controlled clinical trial[pt] OR randomized[tiab] OR placebo[tiab] OR drug therapy[sh] OR randomly[tiab] OR trial[tiab] OR groups[tiab]) NOT (animals[mh] NOT humans[mh]))",
+  "count": 1306,
+  "not_found": [],
+  "blocks": {
+    "population": "(\"Surgical Procedures, Operative\"[Mesh] OR \"General Surgery\"[Mesh] OR \"Perioperative Care\"[Mesh] OR \"Postoperative Care\"[Mesh] OR \"Anesthesia, General\"[Mesh] OR surger*[tiab] OR surgical*[tiab] OR operativ*[tiab] OR operation*[tiab] OR perioperativ*[tiab] OR intraoperativ*[tiab] OR postoperativ*[tiab] OR anaesthe*[tiab] OR anesthe*[tiab])",
+    "intervention": "((\"Nerve Block\"[Mesh] AND erector[tiab] AND spinae[tiab]) OR \"erector spinae plane block\"[tiab] OR \"erector spinae plane blocks\"[tiab] OR \"erector spinae block\"[tiab] OR \"erector spinae blocks\"[tiab] OR \"erector spinal plane block\"[tiab] OR ESPB[tiab] OR \"ESP block\"[tiab] OR \"ESP blocks\"[tiab] OR \"ESP blockade\"[tiab] OR \"US-guided ESPB\"[tiab] OR \"US guided ESPB\"[tiab] OR \"USG ESPB\"[tiab] OR \"ultrasound-guided ESPB\"[tiab] OR \"ultrasound guided ESPB\"[tiab] OR ((erector[tiab] AND spinae[tiab]) AND (block*[tiab] OR blockade*[tiab] OR inject*[tiab])) OR ((erector[tiab] AND spinal[tiab] AND plane[tiab]) AND (block*[tiab] OR blockade*[tiab] OR inject*[tiab])))",
+    "design": "(randomized controlled trial[pt] OR controlled clinical trial[pt] OR randomized[tiab] OR placebo[tiab] OR drug therapy[sh] OR randomly[tiab] OR trial[tiab] OR groups[tiab]) NOT (animals[mh] NOT humans[mh])"
+  },
+  "notes": "Removed the unsupported ESPB MeSH heading and the quoted phrases reported as absent by PubMed. Added a valid broader nerve-block MeSH combination and unquoted word combinations with truncation to retrieve spelling and wording variants without relying on absent phrase-index entries. Adult-age, ultrasound, comparator, outcome, date, and language restrictions were not required; eligibility should be confirmed during screening.",
+  "first_attempt": {
+    "query": "((\"Surgical Procedures, Operative\"[Mesh] OR \"General Surgery\"[Mesh] OR \"Perioperative Care\"[Mesh] OR \"Postoperative Care\"[Mesh] OR \"Anesthesia, General\"[Mesh] OR surger*[tiab] OR surgical*[tiab] OR operativ*[tiab] OR operation*[tiab] OR perioperativ*[tiab] OR intraoperativ*[tiab] OR postoperativ*[tiab] OR anaesthe*[tiab] OR anesthe*[tiab])) AND ((\"Erector Spinae Plane Block\"[Mesh] OR \"erector spinae plane block\"[tiab] OR \"erector spinae plane blocks\"[tiab] OR \"erector spinae plane blockade\"[tiab] OR \"erector spinae plane injection\"[tiab] OR \"erector spinae block\"[tiab] OR \"erector spinae blocks\"[tiab] OR \"erector spinae blockade\"[tiab] OR \"erector spinae muscle plane block\"[tiab] OR \"erector spinal plane block\"[tiab] OR \"erector spinalis plane block\"[tiab] OR ESPB[tiab] OR \"ESP block\"[tiab] OR \"ESP blocks\"[tiab] OR \"ESP blockade\"[tiab] OR \"ESP plane block\"[tiab] OR \"US-guided ESPB\"[tiab] OR \"US guided ESPB\"[tiab] OR \"USG ESPB\"[tiab] OR \"ultrasound-guided ESPB\"[tiab] OR \"ultrasound guided ESPB\"[tiab] OR \"ultrasonography-guided ESPB\"[tiab] OR \"ultrasonography guided ESPB\"[tiab] OR ((\"erector spinae\"[tiab] OR \"erector spinalis\"[tiab]) AND (block*[tiab] OR blockade*[tiab] OR injection*[tiab] OR analges*[tiab])))) AND ((randomized controlled trial[pt] OR controlled clinical trial[pt] OR randomized[tiab] OR placebo[tiab] OR drug therapy[sh] OR randomly[tiab] OR trial[tiab] OR groups[tiab]) NOT (animals[mh] NOT humans[mh]))",
+    "count": 1306,
+    "not_found": [
+      "\"Erector Spinae Plane Block\"[Mesh]",
+      "\"erector spinae plane injection\"[tiab]",
+      "\"erector spinae blockade\"[tiab]",
+      "\"erector spinae muscle plane block\"[tiab]",
+      "\"erector spinalis plane block\"[tiab]",
+      "\"ESP plane block\"[tiab]",
+      "\"ultrasonography-guided ESPB\"[tiab]",
+      "\"ultrasonography guided ESPB\"[tiab]"
+    ]
+  },
+  "revised": true,
+  "n_fetched": 1306,
+  "model": "openai/gpt-5.6-sol"
+}

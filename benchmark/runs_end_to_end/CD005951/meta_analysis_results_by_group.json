@@ -1,0 +1,72 @@
+[
+  {
+    "outcome_group_key": "intracerebral haematoma expansion by 24 hours::measure=OR",
+    "outcome_family": "intracerebral haematoma expansion by 24 hours",
+    "comparison_family": null,
+    "follow_up_timepoint": null,
+    "label": "intracerebral haematoma expansion by 24 hours",
+    "k": 8,
+    "n_total": 11404,
+    "study_ids": [
+      "study_3",
+      "study_4",
+      "study_9",
+      "study_1",
+      "study_2",
+      "study_5",
+      "study_7",
+      "study_10"
+    ],
+    "insufficient_data": false,
+    "single_effect_g": null,
+    "result": {
+      "pooled_g": 0.8778855688526989,
+      "pooled_effect": 0.8778855688526989,
+      "pooled_se": 0.04075349470441165,
+      "ci_lower": 0.810491514512923,
+      "ci_upper": 0.9508835789144321,
+      "z_value": -3.1957756356455937,
+      "p_value": 0.0013945550881943652,
+      "tau_squared": 0.0,
+      "tau": 0.0,
+      "i_squared": 0.0,
+      "h_squared": 1.0,
+      "q_statistic": 0.375,
+      "q_df": 4,
+      "q_p_value": 0.9845,
+      "k": 5,
+      "n_total": 6783,
+      "method": "REML",
+      "effect_measure": "RR",
+      "computation_scale": "RR",
+      "effect_measure_source": "explicit_user_request",
+      "effect_measure_conflict": "user requested RR, but the paper(s) explicitly report OR -- user request kept as authoritative; 3 row(s) excluded from native RR pooling for lacking raw inputs: ['study_9', 'study_7', 'study_10']",
+      "favors_treatment": null
+    },
+    "effect_measure": "RR",
+    "computation_scale": "RR",
+    "effect_measure_source": "explicit_user_request",
+    "effect_measure_conflict": "user requested RR, but the paper(s) explicitly report OR -- user request kept as authoritative; 3 row(s) excluded from native RR pooling for lacking raw inputs: ['study_9', 'study_7', 'study_10']",
+    "split_reason": "rows in this outcome group report incompatible effect measures (OR, RR); auto-split and pooled separately rather than mixed on a common fallback scale"
+  },
+  {
+    "outcome_group_key": "intracerebral haematoma expansion by 24 hours::measure=RR",
+    "outcome_family": "intracerebral haematoma expansion by 24 hours",
+    "comparison_family": null,
+    "follow_up_timepoint": null,
+    "label": "intracerebral haematoma expansion by 24 hours",
+    "k": 1,
+    "n_total": 40,
+    "study_ids": [
+      "study_6"
+    ],
+    "insufficient_data": true,
+    "single_effect_g": -0.185073,
+    "result": null,
+    "effect_measure": "RR",
+    "computation_scale": "RR",
+    "effect_measure_source": "explicit_user_request",
+    "effect_measure_conflict": null,
+    "split_reason": "rows in this outcome group report incompatible effect measures (OR, RR); auto-split and pooled separately rather than mixed on a common fallback scale"
+  }
+]

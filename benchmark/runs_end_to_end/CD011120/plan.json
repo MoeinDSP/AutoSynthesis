@@ -1,0 +1,38 @@
+{
+  "research_question": "Among people who use tobacco, what is the effect of behavioural support on tobacco-use cessation compared with a matched brief-advice or no-behavioural-support control, analysed in one pooled meta-analysis with three separate intervention-combination subgroups: (1) behavioural support alone versus brief advice or no intervention, (2) behavioural support plus nicotine replacement therapy (NRT) versus brief advice plus the same NRT, and (3) behavioural support plus varenicline versus varenicline alone?",
+  "treatment_label": "Behavioural support alone, behavioural support + NRT, or behavioural support + varenicline",
+  "control_label": "Matched control: brief advice or no intervention, brief advice + the same NRT, or varenicline alone, respectively",
+  "outcome_description": "Tobacco-use cessation (abstinence from smoking or other tobacco use), measured as a dichotomous cessation outcome using the trial-defined abstinence criterion, whether self-reported or biochemically validated. Pool risk ratios in one analysis while retaining three prespecified intervention-combination subgroups. To avoid duplicate dependent estimates, use one eligible cessation time point per comparison according to a prespecified hierarchy (prefer the longest reported follow-up).",
+  "positive_direction": "A positive treatment effect (RR greater than 1) means that behavioural support produces a higher probability of tobacco-use cessation than its matched control condition.",
+  "higher_score_is_worse": false,
+  "search_queries": [
+    "behavioural support tobacco cessation randomized trial",
+    "behavioral counseling nicotine replacement cessation controlled trial",
+    "behavioral support varenicline smoking cessation trial"
+  ],
+  "inclusion_criteria": [
+    "Randomised controlled trials (individually randomised, cluster-randomised, or cross-over where usable between-condition data are available) and quasi-randomised trials comparing eligible conditions.",
+    "Participants are current users of cigarettes or other tobacco products, in any demographic or clinical population and any care, community, workplace, or digital setting.",
+    "The study compares behavioural support with an appropriate matched control in at least one prespecified subgroup and reports a quantitative tobacco-cessation outcome at any follow-up."
+  ],
+  "exclusion_criteria": [
+    "Not an original empirical study; systematic reviews, meta-analyses, editorials, opinion pieces, protocols without results, and theoretical papers are excluded.",
+    "No comparison between an eligible behavioural-support treatment and a matched control condition.",
+    "No quantitative outcome data that can produce an effect size; usable event counts or proportions, or equivalent statistics from which a risk ratio can be derived, are required (with means and SDs, t/F-values, or odds ratios considered only if they permit recovery or conversion of an eligible cessation effect).",
+    "Completely unrelated to behavioural support for tobacco-use cessation."
+  ],
+  "moderators_to_extract": [
+    "Intervention-combination subgroup (behavioural support alone; behavioural support + NRT; behavioural support + varenicline)",
+    "Behavioural-support modality, intensity, and number/duration of contacts",
+    "Participant tobacco-product type and baseline dependence or treatment-seeking status",
+    "Delivery setting and provider type",
+    "Cessation definition and biochemical-validation status",
+    "Follow-up duration"
+  ],
+  "search_start_year": 1960,
+  "effect_size_note": "Pool dichotomous cessation outcomes as risk ratios (RRs), oriented so RR > 1 favours behavioural support. Conduct one overall pooled analysis with three prespecified subgroups: behavioural support alone versus brief advice/no intervention; behavioural support + NRT versus brief advice + the same NRT; and behavioural support + varenicline versus varenicline alone. Maintain the matched pharmacotherapy in each comparison so the subgroup contrast isolates the added behavioural-support component. If a multi-arm trial compares multiple eligible behavioural-support variants with one shared control, retain every eligible variant as a separate row and divide the shared control group's sample size and event count proportionally across those rows (preserving the original control event rate), rather than selecting one intervention or double-counting the full control. Account for cluster randomisation using an effective sample size when needed. Prefer intention-to-treat denominators and treat participants lost to follow-up as continuing tobacco users when consistent with the trial data and cessation conventions. Use one cessation estimate per independent comparison, preferring the longest reported follow-up when multiple time points are available.",
+  "target_effect_measure": "RR",
+  "methodology_effect_measure_hint": null,
+  "split_by_timepoint": false,
+  "single_outcome_target": "tobacco-use cessation"
+}

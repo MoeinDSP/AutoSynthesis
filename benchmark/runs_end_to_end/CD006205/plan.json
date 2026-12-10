@@ -1,0 +1,38 @@
+{
+  "research_question": "Among adults with early-stage oral cavity (including oral tongue) squamous cell carcinoma and a clinically node-negative neck, what is the effect of elective neck dissection performed at primary tumour surgery, compared with therapeutic neck dissection performed only after nodal relapse during observation, on disease-free survival?",
+  "treatment_label": "Elective (immediate, prophylactic) neck dissection at the time of primary tumour surgery",
+  "control_label": "Therapeutic (delayed) neck dissection after watchful waiting, performed only if nodal disease appears",
+  "outcome_description": "Disease-free survival, also termed event-free, relapse-free, or recurrence-free survival, defined as time to new disease, disease progression, recurrence, or death from any cause. Extract the hazard ratio and 95% confidence interval comparing elective with therapeutic neck dissection, preferring intention-to-treat estimates and the longest reported follow-up. Do not substitute overall survival/death HRs or pool locoregional recurrence, recurrence proportions, adverse events, or quality of life.",
+  "positive_direction": "A favorable treatment effect means longer disease-free survival with elective neck dissection. Under the requested HR orientation (elective versus therapeutic), this is represented by HR < 1 (log HR < 0); HR > 1 favors therapeutic neck dissection.",
+  "higher_score_is_worse": false,
+  "search_queries": [
+    "oral cavity squamous cell carcinoma elective therapeutic neck dissection randomized trial disease-free survival",
+    "oral tongue cancer clinically node-negative elective neck dissection watchful waiting controlled trial recurrence-free survival",
+    "early oral cancer prophylactic delayed neck dissection randomized event-free survival hazard ratio"
+  ],
+  "inclusion_criteria": [
+    "Randomised controlled trials in adults, including individually randomised or cluster-randomised trials, comparing the eligible neck-management strategies; non-randomised, quasi-randomised, observational, single-arm, and before-after studies are ineligible.",
+    "Adults with early-stage oral cavity squamous cell carcinoma, including oral tongue cancer, and a clinically node-negative neck at baseline.",
+    "Direct comparison of elective neck dissection at the time of primary tumour surgery versus observation with therapeutic neck dissection only upon nodal relapse, with disease-free/event-free/relapse-free/recurrence-free survival data reported as an HR with 95% CI or sufficient log-rank information for an accepted indirect HR estimate."
+  ],
+  "exclusion_criteria": [
+    "Not an original empirical study: systematic reviews, meta-analyses, editorials, opinion pieces, protocols without results, and theoretical papers are excluded.",
+    "No comparison between elective neck dissection and a therapeutic/watchful-waiting control condition; also exclude single-arm studies, non-randomised comparisons, and trials evaluating radiotherapy or sentinel-node biopsy only without the eligible neck-dissection comparison.",
+    "No quantitative disease-free survival data capable of producing an eligible effect size: exclude studies lacking a disease-free/event-free/relapse-free/recurrence-free HR and 95% CI and lacking sufficient log-rank observed-minus-expected/variance data or arm-level event counts plus a log-rank p-value. Overall-survival or death-only HRs, means/SDs, recurrence proportions, and other non-time-to-event outcomes are insufficient for this outcome.",
+    "Completely unrelated to early-stage oral cavity/oral tongue squamous cell carcinoma with a clinically node-negative neck, or reporting only ineligible outcomes such as overall survival alone, locoregional recurrence, recurrence rates, adverse events, or quality of life."
+  ],
+  "moderators_to_extract": [
+    "Oral primary site (oral tongue versus other oral cavity sites)",
+    "Tumour stage and T-stage distribution",
+    "Extent/type of elective and therapeutic neck dissection",
+    "Length of follow-up",
+    "Disease-free survival definition and event components",
+    "HR source and analysis method (reported Cox HR versus Peto O-E/V versus Parmar indirect estimate; intention-to-treat versus other analysis)"
+  ],
+  "search_start_year": 1960,
+  "effect_size_note": "Pool hazard ratios using a random-effects model on log(HR), with 95% confidence intervals. Use the paper-reported disease-free survival HR and 95% CI when available, preferring intention-to-treat analysis and the longest follow-up; compute SE[log(HR)] = [log(upper CI) - log(lower CI)]/(2\u00d71.96). Orient all estimates as elective versus therapeutic; if reported as therapeutic versus elective, use HR_new = 1/HR_old and swap/invert CI limits (new lower = 1/old upper; new upper = 1/old lower). If no eligible HR is reported, estimate log(HR) and its variance only when adequate log-rank information is available, using Peto's O-E/V method where observed-minus-expected and variance are reported, or standard Parmar indirect methods when arm-level event counts and a log-rank p-value permit estimation; record the method used. If neither an HR nor adequate indirect statistics are available, omit the study from the quantitative synthesis. Interpret HR < 1 as longer disease-free survival favoring elective neck dissection.",
+  "target_effect_measure": "HR",
+  "methodology_effect_measure_hint": null,
+  "split_by_timepoint": false,
+  "single_outcome_target": "disease-free survival"
+}

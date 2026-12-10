@@ -29,6 +29,7 @@ class GraphState(TypedDict):
     paper_files:    List[str]
     output_dir:     str
     pooling_model:  Optional[str]   # dashboard's pooling-model choice; copied onto plan by plan_node
+    exhaustive_search: Optional[bool]  # dashboard's opt-in deep PubMed search; copied onto plan by plan_node
 
     # --- Stage outputs ---
     plan:             Optional[Any]   # MetaAnalysisPlan

@@ -1,0 +1,38 @@
+{
+  "research_question": "Among adults undergoing liver (hepatic) resection, what is the effect of fibrin-based haemostatic agents compared with active, non-fibrin-based haemostatic agents or standard surgical haemostasis on all-cause perioperative mortality?",
+  "treatment_label": "Fibrin-based haemostatic agent (fibrin sealant, fibrin glue, fibrin patch, or fibrin-coated collagen)",
+  "control_label": "Active non-fibrin haemostatic agent or technique (e.g., oxidised cellulose, collagen sponge, argon beam coagulation, electrocautery, or standard surgical haemostasis), excluding no-agent controls",
+  "outcome_description": "All-cause perioperative mortality, measured as the number of participants who died in hospital or within approximately 30\u201390 days after liver resection, according to each trial's definition, divided by the number randomised in each arm. Use intention-to-treat denominators; if only a safety or treated population is reported, use it and flag this deviation. Include zero-event arms when mortality is explicitly reported, but exclude trials that do not report mortality. Do not use treatment-related mortality alone or late mortality at one year or more. Do not extract or pool blood loss, time to haemostasis, transfusion, bile leak, reoperation, infection, or any other outcome.",
+  "positive_direction": "For a standardized direction convention, a positive effect would indicate lower perioperative mortality with the fibrin-based agent and therefore favor fibrin treatment. For the explicitly requested, un-reversed risk ratio, however, RR > 1 means more deaths with the fibrin-based agent and favors the non-fibrin comparator, whereas RR < 1 favors the fibrin-based agent.",
+  "higher_score_is_worse": true,
+  "search_queries": [
+    "fibrin sealant fibrin glue liver resection randomized trial mortality",
+    "fibrin patch fibrin-coated collagen hepatic resection controlled trial death",
+    "topical fibrin haemostatic agent hepatectomy randomized comparison perioperative mortality"
+  ],
+  "inclusion_criteria": [
+    "Randomised controlled trials only, including individually randomised and cluster-randomised parallel-group trials and eligible randomised cross-over evidence if perioperative mortality can validly be assigned to the first treatment period; exclude quasi-randomised and all non-randomised designs.",
+    "Adults undergoing liver or hepatic resection for any indication, extent of resection, or operative approach, with a fibrin-based haemostatic agent applied intraoperatively and compared against an active non-fibrin haemostatic agent, non-fibrin technique, or standard surgical haemostasis.",
+    "Trials reporting quantitative all-cause perioperative mortality for both eligible arms, including an explicit report of zero deaths, with arm-level event counts and denominators or equivalent data from which these can be obtained."
+  ],
+  "exclusion_criteria": [
+    "Not an original empirical study: systematic reviews, meta-analyses, editorials, opinion pieces, theoretical papers, protocols without results, and other non-empirical publications are excluded.",
+    "No eligible comparison between a fibrin-based treatment and a non-fibrin control condition; specifically exclude no-haemostatic-agent controls, comparisons between two fibrin-based agents, and studies in which eligible arms cannot be separated.",
+    "No quantitative perioperative all-cause mortality data capable of producing an effect size (arm-level deaths and totals, proportions, or an equivalent risk-ratio estimate); this includes trials that do not report mortality, report treatment-related deaths only, or report only late mortality at one year or more.",
+    "Completely unrelated to the research topic, including studies not involving adult liver resection or not evaluating intraoperative fibrin-based haemostasis; non-randomised, observational, cohort, case-control, and uncontrolled before-after studies are also excluded."
+  ],
+  "moderators_to_extract": [
+    "Type of fibrin-based agent (sealant/glue, patch, fibrin-coated collagen)",
+    "Type of non-fibrin comparator or technique",
+    "Perioperative mortality window and definition (in-hospital, 30-day, 60-day, 90-day, or other eligible definition)",
+    "Liver-resection indication and extent or operative approach",
+    "Mortality denominator population (randomised/ITT versus safety or treated population)",
+    "Overall risk of bias and randomisation design"
+  ],
+  "search_start_year": 1970,
+  "effect_size_note": "Pool arm-level all-cause perioperative deaths using a risk ratio calculated as risk in the fibrin-based arm divided by risk in the non-fibrin comparator arm, under a random-effects model. RR > 1 indicates more deaths with fibrin treatment. Use the number randomised as the denominator whenever available and document use of a safety or treated population. Assign arms from treatment descriptions rather than column position. For multi-arm trials, retain the fibrin-based arm and eligible non-fibrin comparator; when there are two eligible non-fibrin arms, combine them by summing deaths and participants to avoid double-counting. Retain explicitly reported zero-event arms; handle zero cells with the analysis method's prespecified continuity-correction or zero-cell procedure, and note that double-zero studies do not contribute to a conventional RR estimate. Do not substitute treatment-related or late mortality and do not pool any non-mortality outcome. Report heterogeneity and uncertainty alongside the random-effects summary, and assess risk of bias using the appropriate Cochrane tool and reporting according to PRISMA 2020.",
+  "target_effect_measure": "RR",
+  "methodology_effect_measure_hint": null,
+  "split_by_timepoint": false,
+  "single_outcome_target": "perioperative mortality"
+}

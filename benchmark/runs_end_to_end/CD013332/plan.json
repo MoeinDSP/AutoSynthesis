@@ -1,0 +1,38 @@
+{
+  "research_question": "In adults undergoing cardiac surgery through a sternotomy, what is the effect of an implantable gentamicin-collagen sponge or gentamicin-impregnated collagen implant placed locally in the sternal wound during closure, compared with no topical antimicrobial, on superficial surgical site infection?",
+  "treatment_label": "Local gentamicin-collagen sponge (gentamicin-impregnated collagen implant) placed in the sternotomy wound during closure",
+  "control_label": "No topical antimicrobial placed in the sternotomy wound (otherwise comparable perioperative care, including systemic antibiotic prophylaxis as applicable)",
+  "outcome_description": "Superficial surgical site infection of the sternotomy wound, analyzed as a dichotomous event/no-event outcome using the number of superficial SSI events and total randomized participants per arm. Extract superficial SSI separately from deep SSI, mediastinitis, and combined/total SSI; do not substitute those related outcomes for the target outcome. Pool Risk Ratios on an intention-to-treat denominator wherever trial data permit.",
+  "positive_direction": "For direction-harmonized effects, a positive effect means the gentamicin-collagen sponge favors treatment by reducing superficial SSI risk relative to no topical antimicrobial; because the requested pooled measure is a Risk Ratio, RR < 1 favors the sponge and RR > 1 favors control.",
+  "higher_score_is_worse": true,
+  "search_queries": [
+    "gentamicin collagen sponge sternotomy cardiac surgery randomized trial superficial infection",
+    "gentamicin impregnated collagen implant sternal wound controlled trial surgical site infection",
+    "local gentamicin collagen cardiac surgery comparison superficial SSI"
+  ],
+  "inclusion_criteria": [
+    "Adults undergoing cardiac surgery involving a sternotomy, with a study arm receiving a gentamicin-collagen sponge or gentamicin-impregnated collagen implant placed locally in the sternal wound during closure and a comparator arm receiving no topical antimicrobial.",
+    "Randomised controlled trials (including individually randomised, cluster-randomised, and cross-over trials where applicable) and quasi-randomised trials; superficial SSI data must arise from an eligible randomized or quasi-randomized treatment comparison.",
+    "Reports quantitative, arm-specific superficial sternotomy SSI events and randomized totals, or provides sufficient information to obtain or derive these data separately from deep SSI, mediastinitis, and combined/total SSI."
+  ],
+  "exclusion_criteria": [
+    "Not an original empirical study; systematic reviews, meta-analyses, editorials, opinion pieces, theoretical papers, protocols without results, and narrative reviews are excluded.",
+    "No comparison between the specified gentamicin-collagen sponge treatment and a control condition with no topical antimicrobial.",
+    "No quantitative superficial SSI outcome data capable of producing an effect size; arm-specific event counts and denominators, proportions, odds ratios, or other sufficient statistics are required, and a deep, mediastinitis, or combined/total SSI result alone is insufficient.",
+    "Completely unrelated to local gentamicin-collagen implantation in sternotomy wounds during adult cardiac surgery, including studies only of systemic antibiotics, antiseptic washes, other topical antimicrobials, or non-collagen gentamicin formulations."
+  ],
+  "moderators_to_extract": [
+    "Randomization method and unit of randomization (individual, cluster, or quasi-randomized)",
+    "Cardiac procedure mix and urgency (for example CABG, valve, combined, elective, or emergency)",
+    "Gentamicin-collagen implant regimen (product, dose, number of sponges, and placement technique)",
+    "Superficial SSI definition, diagnostic criteria, and ascertainment method",
+    "Duration of postoperative SSI surveillance",
+    "Baseline infection-risk profile and co-interventions, including diabetes prevalence, obesity, and systemic antibiotic prophylaxis"
+  ],
+  "search_start_year": 1980,
+  "effect_size_note": "Primary synthesis: Risk Ratio (RR) with 95% confidence interval, calculated from superficial SSI event counts and total randomized per arm. Use the randomized denominator according to intention-to-treat where possible. Keep superficial SSI distinct from deep SSI, mediastinitis, and any combined/total SSI endpoint. For zero-event trials, use an RR-appropriate method specified a priori; trials with zero events in both arms do not inform a conventional RR but should be retained and reported. Account for clustering before pooling cluster-randomized trials and avoid double-counting shared controls or multiple intervention arms.",
+  "target_effect_measure": "RR",
+  "methodology_effect_measure_hint": null,
+  "split_by_timepoint": false,
+  "single_outcome_target": "superficial surgical site infection"
+}

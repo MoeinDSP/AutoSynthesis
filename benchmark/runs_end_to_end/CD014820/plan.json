@@ -1,0 +1,38 @@
+{
+  "research_question": "Among adults or children at risk of acute kidney injury (AKI) in any setting (including cardiac surgery, critical illness, trauma, contrast exposure, and kidney transplantation), what is the effect of an erythropoiesis-stimulating agent (ESA) versus placebo or usual care without an ESA on the incidence of AKI during trial follow-up? Pool the risk ratio of participants developing AKI using a random-effects model.",
+  "treatment_label": "Erythropoiesis-stimulating agent (epoetin alfa, beta or zeta; darbepoetin; methoxy polyethylene glycol-epoetin beta; or another ESA)",
+  "control_label": "Placebo or usual care without an ESA and without another active kidney-protective drug",
+  "outcome_description": "Binary incidence of acute kidney injury during the trial's follow-up: number of participants who developed AKI (events) divided by the number randomised in each arm (total). Use each trial's defined threshold for AKI and record that definition; when multiple definitions are reported, select KDIGO first, then AKIN, then RIFLE, and otherwise the trial's primary AKI definition. Count participants with AKI rather than episodes. Do not substitute dialysis requirement, continuous serum creatinine, an undefined label of kidney dysfunction, mortality, haemoglobin, transfusion, thromboembolic events, or length of stay. Use intention-to-treat denominators; if only the number analysed is available, use it and flag this. Retain double-zero trials in the dataset with zero events and arm sizes, although they will not contribute to a conventional RR estimate unless the selected method accommodates them. Omit trials that do not report AKI and document the omission. For multi-arm trials, use only eligible ESA and control arms and combine multiple eligible ESA-dose arms by summing events and participants. Assign arms according to treatment, not table position.",
+  "positive_direction": "For the requested RR, values below 1 indicate fewer participants developing AKI with an ESA and therefore favour ESA; values above 1 favour control. If an equivalent standardized effect were represented as a signed Hedges g, a positive value would be oriented to mean lower AKI incidence with ESA (favouring ESA).",
+  "higher_score_is_worse": true,
+  "search_queries": [
+    "erythropoiesis stimulating agent acute kidney injury randomized trial prevention",
+    "epoetin darbepoetin acute kidney injury placebo controlled trial",
+    "ESA renal injury cardiac surgery critical illness contrast transplantation randomized"
+  ],
+  "inclusion_criteria": [
+    "Randomised controlled trials only, including individually randomised, cluster-randomised, or randomised cross-over trials where eligible first-period data can be isolated; participants may be adults or children in any clinical setting and must be at risk of AKI.",
+    "Trials comparing an eligible ESA (including epoetin alfa, beta or zeta, darbepoetin, methoxy polyethylene glycol-epoetin beta, or another ESA), whether administered specifically to prevent AKI or for another condition, with placebo or usual care without an ESA.",
+    "Trials reporting a defined binary AKI outcome during follow-up with the number of participants developing AKI and an arm denominator, or sufficient quantitative information to derive those data."
+  ],
+  "exclusion_criteria": [
+    "Not an original empirical study: systematic reviews, meta-analyses, editorials, opinion pieces, theoretical papers, protocols without results, and other non-empirical publications are excluded.",
+    "No randomised comparison between an eligible ESA treatment condition and placebo or usual care without an ESA; also exclude studies in which the control arm receives another active kidney-protective drug.",
+    "No quantitative outcome data that can produce the requested effect size: AKI event counts and arm totals (or derivable proportions) are required; reports limited to means and SDs, t/F-values for continuous renal measures, dialysis, or undefined kidney dysfunction do not qualify for this outcome.",
+    "Completely unrelated to ESA exposure, risk of AKI, or defined incident AKI, including studies reporting no AKI outcome."
+  ],
+  "moderators_to_extract": [
+    "Clinical setting or AKI-risk context (for example cardiac surgery, critical illness, trauma, contrast exposure, or kidney transplantation)",
+    "ESA agent, total dose or dose category, dosing schedule, and route of administration",
+    "Timing of ESA administration relative to the AKI-risk exposure",
+    "AKI definition and severity threshold used (KDIGO, AKIN, RIFLE, creatinine threshold, eGFR threshold, or other defined criterion)",
+    "Participant age group and key baseline kidney-risk characteristics, including baseline kidney function or chronic kidney disease",
+    "Control type (placebo versus usual care) and duration of outcome follow-up"
+  ],
+  "search_start_year": 1985,
+  "effect_size_note": "For each trial, calculate AKI risk as events/total in the ESA and control groups and pool ESA/control risk ratios with a random-effects model. RR < 1 favours ESA. Use the number randomised as the denominator whenever available; otherwise use the number analysed and flag the deviation from intention-to-treat. Combine multiple eligible ESA-dose arms by summing their AKI events and participant totals, while retaining only eligible no-ESA control arms. Keep double-zero trials visible in study tables and the analytic dataset but acknowledge that they are non-estimable under standard RR calculations. Record the selected AKI definition using the hierarchy KDIGO, AKIN, RIFLE, then the trial's primary defined criterion. Do not pool any non-AKI outcomes.",
+  "target_effect_measure": "RR",
+  "methodology_effect_measure_hint": null,
+  "split_by_timepoint": false,
+  "single_outcome_target": "incidence of acute kidney injury"
+}

@@ -1,0 +1,69 @@
+[
+  {
+    "outcome_group_key": "intracerebral haematoma expansion by 24 hours::measure=RR",
+    "outcome_family": "intracerebral haematoma expansion by 24 hours",
+    "comparison_family": null,
+    "follow_up_timepoint": null,
+    "label": "intracerebral haematoma expansion by 24 hours",
+    "k": 5,
+    "n_total": 8639,
+    "study_ids": [
+      "study_4",
+      "study_1",
+      "study_3",
+      "study_5",
+      "study_6"
+    ],
+    "insufficient_data": false,
+    "single_effect_g": null,
+    "result": {
+      "pooled_g": 0.8719514185070943,
+      "pooled_effect": 0.8719514185070943,
+      "pooled_se": 0.05152617017062095,
+      "ci_lower": 0.7881940152825019,
+      "ci_upper": 0.9646092985925934,
+      "z_value": -2.6592616701894407,
+      "p_value": 0.007831211431041303,
+      "tau_squared": 0.0,
+      "tau": 0.0,
+      "i_squared": 0.0,
+      "h_squared": 1.0,
+      "q_statistic": 0.324,
+      "q_df": 2,
+      "q_p_value": 0.8503,
+      "k": 3,
+      "n_total": 4264,
+      "method": "REML",
+      "effect_measure": "RR",
+      "computation_scale": "RR",
+      "effect_measure_source": "explicit_user_request",
+      "effect_measure_conflict": "2 row(s) excluded from native RR pooling for lacking raw inputs: ['study_5', 'study_6']",
+      "favors_treatment": null
+    },
+    "effect_measure": "RR",
+    "computation_scale": "RR",
+    "effect_measure_source": "explicit_user_request",
+    "effect_measure_conflict": "2 row(s) excluded from native RR pooling for lacking raw inputs: ['study_5', 'study_6']",
+    "split_reason": "rows in this outcome group report incompatible effect measures (OR, RR); auto-split and pooled separately rather than mixed on a common fallback scale"
+  },
+  {
+    "outcome_group_key": "intracerebral haematoma expansion by 24 hours::measure=OR",
+    "outcome_family": "intracerebral haematoma expansion by 24 hours",
+    "comparison_family": null,
+    "follow_up_timepoint": null,
+    "label": "intracerebral haematoma expansion by 24 hours",
+    "k": 1,
+    "n_total": 171,
+    "study_ids": [
+      "study_2"
+    ],
+    "insufficient_data": true,
+    "single_effect_g": -0.022406,
+    "result": null,
+    "effect_measure": "RR",
+    "computation_scale": "RR",
+    "effect_measure_source": "explicit_user_request",
+    "effect_measure_conflict": "user requested RR, but the paper(s) explicitly report OR -- user request kept as authoritative",
+    "split_reason": "rows in this outcome group report incompatible effect measures (OR, RR); auto-split and pooled separately rather than mixed on a common fallback scale"
+  }
+]

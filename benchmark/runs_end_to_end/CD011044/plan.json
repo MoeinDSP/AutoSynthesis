@@ -1,0 +1,38 @@
+{
+  "research_question": "Among adults with advanced pancreatic cancer, what is the effect on overall survival of fluoropyrimidine-based combination chemotherapy (including combinations of nab-paclitaxel or gemcitabine with S-1, capecitabine, or 5-FU/leucovorin) compared directly with gemcitabine plus nab-paclitaxel?",
+  "treatment_label": "Fluoropyrimidine-based combination chemotherapy",
+  "control_label": "Gemcitabine plus nab-paclitaxel",
+  "outcome_description": "Overall survival only, analyzed as a time-to-event outcome using the Risk Ratio reported from each paper's own Cox proportional-hazards/survival analysis (including an extractable log[HR] with standard error or a reported RR with 95% confidence interval). Progression-free survival, response, and adverse-event outcomes are outside scope.",
+  "positive_direction": "A positive oriented effect means longer overall survival and therefore favors the fluoropyrimidine-based combination over gemcitabine plus nab-paclitaxel.",
+  "higher_score_is_worse": false,
+  "search_queries": [
+    "advanced pancreatic cancer fluoropyrimidine combination gemcitabine nab-paclitaxel survival trial",
+    "pancreatic cancer S-1 capecitabine 5-FU nab-paclitaxel overall survival randomized",
+    "metastatic pancreatic adenocarcinoma fluoropyrimidine combination versus gemcitabine nab-paclitaxel controlled"
+  ],
+  "inclusion_criteria": [
+    "Adults with advanced, unresectable, recurrent, or metastatic pancreatic cancer receiving a fluoropyrimidine-based combination regimen and a direct comparator group receiving gemcitabine plus nab-paclitaxel.",
+    "Randomized controlled trials (individually randomized, cluster-randomized, or cross-over) and quasi-randomized trials that directly assign eligible participants to the two specified treatment conditions.",
+    "Reports overall survival quantitatively using the paper's own Cox proportional-hazards or equivalent time-to-event survival analysis, with an extractable log(HR) and standard error or a Cox-model RR and 95% confidence interval."
+  ],
+  "exclusion_criteria": [
+    "Not an original empirical study; systematic reviews, meta-analyses, editorials, opinion pieces, theoretical papers, protocols without results, and other non-empirical reports are excluded.",
+    "No direct comparison between the eligible fluoropyrimidine-based combination treatment and gemcitabine plus nab-paclitaxel control; this includes studies comparing only different doses or schedules of gemcitabine plus nab-paclitaxel and studies using any other comparator, such as best supportive care, gemcitabine alone, or fluoropyrimidine alone.",
+    "No quantitative outcome data that can produce an effect size (means and SDs, t/F-values, proportions, or odds ratios are ordinarily required); for this overall-survival analysis specifically, the report must provide its own Cox/time-to-event RR with 95% CI or log(HR) with SE, and studies providing only Kaplan\u2013Meier curves, medians, response counts, adverse-event counts, or other substitute statistics are not usable.",
+    "Completely unrelated to advanced pancreatic cancer, the specified chemotherapy comparison, or overall survival."
+  ],
+  "moderators_to_extract": [
+    "Specific fluoropyrimidine agent and combination regimen",
+    "Disease setting (locally advanced, recurrent, metastatic, or mixed)",
+    "Line of therapy",
+    "Cox estimate type and adjustment status (unadjusted versus adjusted, including covariates)",
+    "Randomization method/study design",
+    "Follow-up duration"
+  ],
+  "search_start_year": 2010,
+  "effect_size_note": "Use only the Risk Ratio from each paper's own Cox proportional-hazards/time-to-event analysis. Extract log(HR) and its SE when supplied, or a reported Cox-model RR and its 95% CI, converting the CI to the log-scale SE as needed. Orient estimates consistently so the beneficial direction favors the fluoropyrimidine-based combination. Do not reconstruct or approximate a hazard ratio from Kaplan\u2013Meier curves, median survival, response rates, progression-free survival, adverse-event counts, or any other statistic. If no eligible Cox-model overall-survival estimate is reported, mark the study unusable for this outcome. Do not combine dose/schedule-only comparisons of gemcitabine plus nab-paclitaxel or comparisons against any ineligible comparator.",
+  "target_effect_measure": "RR",
+  "methodology_effect_measure_hint": null,
+  "split_by_timepoint": false,
+  "single_outcome_target": "overall survival"
+}

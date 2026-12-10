@@ -1,0 +1,48 @@
+[
+  {
+    "outcome_group_key": "ptsd symptom severity",
+    "outcome_family": "PTSD symptom severity",
+    "comparison_family": null,
+    "follow_up_timepoint": null,
+    "label": "PTSD symptom severity",
+    "k": 4,
+    "n_total": 276,
+    "study_ids": [
+      "study_1",
+      "study_2",
+      "study_3",
+      "study_4"
+    ],
+    "insufficient_data": false,
+    "single_effect_g": null,
+    "result": {
+      "pooled_g": -1.2127194705902071,
+      "pooled_effect": -1.2127194705902071,
+      "pooled_se": 0.26620526173125336,
+      "ci_lower": -1.7344721960785223,
+      "ci_upper": -0.6909667451018919,
+      "z_value": -4.555580392000306,
+      "p_value": 5.224113046485903e-06,
+      "tau_squared": 0.182476,
+      "tau": 0.4272,
+      "i_squared": 67.97,
+      "h_squared": 3.122,
+      "q_statistic": 8.571,
+      "q_df": 3,
+      "q_p_value": 0.0356,
+      "k": 4,
+      "n_total": 276,
+      "method": "REML",
+      "effect_measure": "SMD",
+      "computation_scale": "SMD",
+      "effect_measure_source": "explicit_user_request",
+      "effect_measure_conflict": "user requested SMD, but the paper(s) explicitly report HEDGES_G -- user request kept as authoritative",
+      "favors_treatment": true
+    },
+    "effect_measure": "SMD",
+    "computation_scale": "SMD",
+    "effect_measure_source": "explicit_user_request",
+    "effect_measure_conflict": "user requested SMD, but the paper(s) explicitly report HEDGES_G -- user request kept as authoritative",
+    "split_reason": null
+  }
+]

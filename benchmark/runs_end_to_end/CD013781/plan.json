@@ -1,0 +1,38 @@
+{
+  "research_question": "Among adults undergoing cardiac surgery, what is the effect of perioperative levosimendan compared with placebo on all-cause mortality?",
+  "treatment_label": "Perioperative levosimendan",
+  "control_label": "Placebo",
+  "outcome_description": "All-cause mortality, using each eligible trial's reported number of deaths and total number randomized in each arm. Pool as a risk ratio. Trials with zero deaths in both arms are not estimable and will be excluded from the pooled effect without applying a continuity correction; their existence and exclusion will be reported. Mortality at the trial's reported follow-up will be used, with one mortality estimate selected per trial according to a prespecified hierarchy favoring the longest complete reported follow-up when multiple time points are available.",
+  "positive_direction": "A positive standardized effect, if expressed as Hedges g, would mean lower all-cause mortality with levosimendan than with placebo (treatment benefit); for the requested risk-ratio analysis, an RR below 1 indicates benefit from levosimendan.",
+  "higher_score_is_worse": true,
+  "search_queries": [
+    "levosimendan placebo cardiac surgery randomized trial mortality",
+    "levosimendan cardiac surgery controlled trial deaths",
+    "levosimendan perioperative cardiac surgery placebo survival"
+  ],
+  "inclusion_criteria": [
+    "Adults aged 18 years or older undergoing any type of cardiac surgery and receiving perioperative levosimendan or placebo.",
+    "Randomized controlled trials (including individually randomized, cluster-randomized, and cross-over trials where first-period data are usable) and quasi-randomized trials comparing levosimendan with placebo.",
+    "Reports all-cause mortality with quantitative arm-level data, or sufficient information to derive the numbers of deaths and total participants randomized per arm."
+  ],
+  "exclusion_criteria": [
+    "Not an original empirical study; systematic reviews, meta-analyses, editorials, opinion pieces, protocols without results, and theoretical papers are excluded.",
+    "No comparison between levosimendan treatment and a placebo control condition.",
+    "No quantitative outcome data capable of producing an effect size; specifically, no usable arm-level deaths and randomized totals, proportions, odds ratios, or other statistics from which mortality effects can be derived.",
+    "Completely unrelated to levosimendan use in adults undergoing cardiac surgery."
+  ],
+  "moderators_to_extract": [
+    "Type of cardiac surgery (e.g., CABG, valve, combined, other)",
+    "Baseline cardiac function or left ventricular ejection fraction eligibility",
+    "Levosimendan dose, loading dose use, infusion duration, and timing relative to surgery",
+    "Mortality follow-up duration",
+    "Trial design and randomization unit",
+    "Urgency of surgery and baseline operative-risk category"
+  ],
+  "search_start_year": 1995,
+  "effect_size_note": "Use intention-to-treat denominators: deaths and total randomized per arm. Calculate trial-level risk ratios and pool them on the log-RR scale with 95% confidence intervals. Trials reporting zero deaths in both arms are non-estimable and must be excluded from pooling without continuity correction, while being listed descriptively and included in the PRISMA accounting. For a trial with zero deaths in only one arm, use the prespecified standard continuity-correction method required by the RR estimator and assess its influence in sensitivity analysis. Identify multiple reports from the same trial and combine them as one study. Conduct duplicate screening and extraction, assess risk of bias with the Cochrane RoB 2 tool, quantify heterogeneity with I\u00b2 and tau\u00b2, use a random-effects primary model with a fixed-effect sensitivity analysis, inspect small-study effects with funnel plots and an appropriate asymmetry test only when at least 10 estimable trials are available, perform sensitivity analyses excluding quasi-randomized and high-risk-of-bias trials, and grade certainty of evidence using GRADE. Report selection using a PRISMA 2020 flow diagram and provide excluded full texts with reasons.",
+  "target_effect_measure": "RR",
+  "methodology_effect_measure_hint": null,
+  "split_by_timepoint": false,
+  "single_outcome_target": "all-cause mortality"
+}

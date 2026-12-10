@@ -1,0 +1,69 @@
+[
+  {
+    "outcome_group_key": "all-cause mortality::measure=OR",
+    "outcome_family": "all-cause mortality",
+    "comparison_family": null,
+    "follow_up_timepoint": "Long-term (>6 months)",
+    "label": "all-cause mortality",
+    "k": 5,
+    "n_total": 1939,
+    "study_ids": [
+      "study_1",
+      "study_3",
+      "study_4",
+      "study_5",
+      "study_6"
+    ],
+    "insufficient_data": false,
+    "single_effect_g": null,
+    "result": {
+      "pooled_g": 0.7694282455948261,
+      "pooled_effect": 0.7694282455948261,
+      "pooled_se": 0.11152146666228828,
+      "ci_lower": 0.6183592768604731,
+      "ci_upper": 0.9574042911184718,
+      "z_value": -2.350288119279232,
+      "p_value": 0.018758884277644567,
+      "tau_squared": 0.008919,
+      "tau": 0.0944,
+      "i_squared": 13.57,
+      "h_squared": 1.157,
+      "q_statistic": 4.166,
+      "q_df": 4,
+      "q_p_value": 0.384,
+      "k": 5,
+      "n_total": 1939,
+      "method": "REML",
+      "effect_measure": "RR",
+      "computation_scale": "RR",
+      "effect_measure_source": "explicit_user_request",
+      "effect_measure_conflict": "user requested RR, but the paper(s) explicitly report OR -- user request kept as authoritative",
+      "favors_treatment": null
+    },
+    "effect_measure": "RR",
+    "computation_scale": "RR",
+    "effect_measure_source": "explicit_user_request",
+    "effect_measure_conflict": "user requested RR, but the paper(s) explicitly report OR -- user request kept as authoritative",
+    "split_reason": "rows in this outcome group report incompatible effect measures (HR, OR); auto-split and pooled separately rather than mixed on a common fallback scale"
+  },
+  {
+    "outcome_group_key": "all-cause mortality::measure=HR",
+    "outcome_family": "all-cause mortality",
+    "comparison_family": null,
+    "follow_up_timepoint": "Long-term (>6 months)",
+    "label": "all-cause mortality",
+    "k": 1,
+    "n_total": 1715,
+    "study_ids": [
+      "study_7"
+    ],
+    "insufficient_data": true,
+    "single_effect_g": -0.028267,
+    "result": null,
+    "effect_measure": "RR",
+    "computation_scale": "RR",
+    "effect_measure_source": "explicit_user_request",
+    "effect_measure_conflict": "user requested RR, but the paper(s) explicitly report HR -- user request kept as authoritative",
+    "split_reason": "rows in this outcome group report incompatible effect measures (HR, OR); auto-split and pooled separately rather than mixed on a common fallback scale"
+  }
+]

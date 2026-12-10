@@ -1,0 +1,38 @@
+{
+  "research_question": "Among women with histologically diagnosed endometrial hyperplasia, with or without atypia, do randomised controlled trials show that metformin plus megestrol acetate increases complete histological regression at the end of treatment (approximately 3\u20136 months) compared with megestrol acetate alone?",
+  "treatment_label": "Metformin plus megestrol acetate",
+  "control_label": "Megestrol acetate alone",
+  "outcome_description": "Complete histological regression of endometrial hyperplasia at the end of the treatment course (approximately 3\u20136 months), defined as return to proliferative, secretory, or atrophic/otherwise normal endometrium. The event is a woman with complete regression; persistence, progression, and partial response are non-events. Extract event counts and denominators for the eligible treatment and control arms only. If atypical and non-atypical hyperplasia results are reported separately, sum events and denominators across those strata. Convert percentages to counts using arm sizes, and use randomised group sizes when analysed denominators are not reported. Ignore metformin-alone, placebo, LNG-IUS, and all other ineligible arms.",
+  "positive_direction": "An odds ratio above 1 indicates greater odds of complete histological regression with metformin plus megestrol acetate than with megestrol acetate alone and therefore favours combination treatment.",
+  "higher_score_is_worse": false,
+  "search_queries": [
+    "metformin megestrol acetate endometrial hyperplasia randomized trial regression",
+    "metformin plus megestrol endometrial hyperplasia controlled histological response",
+    "megestrol metformin atypical endometrial hyperplasia randomised treatment outcome"
+  ],
+  "inclusion_criteria": [
+    "Randomised controlled trials, including individually randomised, cluster-randomised, or cross-over trials where eligible parallel-arm end-of-treatment data can be extracted, enrolling women with histologically diagnosed endometrial hyperplasia with or without atypia.",
+    "Trials directly comparing metformin plus megestrol acetate with megestrol acetate alone; eligible trials are included regardless of metformin or megestrol dose, treatment duration, or presence of atypia, and only these two arms are extracted from multi-arm trials.",
+    "Trials, including those identified in the uploaded papers, reporting or permitting derivation of quantitative end-of-treatment complete histological regression data for the eligible arms, using analysed denominators where reported or randomised group sizes otherwise."
+  ],
+  "exclusion_criteria": [
+    "Not an original empirical trial report, including systematic reviews, meta-analyses, editorials, opinion pieces, theoretical papers, and trial protocols.",
+    "No direct comparison between metformin plus megestrol acetate and a megestrol-acetate-alone control condition; reports containing only metformin alone, placebo, LNG-IUS, or another comparator are excluded, while ineligible arms in otherwise eligible multi-arm trials are ignored.",
+    "No quantitative outcome data from which the prespecified effect size can be produced, such as event counts, proportions/percentages with arm denominators, means with SDs, t/F values, or reported odds ratios; for this binary outcome, sufficient regression events and arm denominators must be available or derivable.",
+    "Completely unrelated to metformin plus megestrol acetate versus megestrol acetate alone for endometrial hyperplasia."
+  ],
+  "moderators_to_extract": [
+    "Presence of atypia (without atypia, atypical, or mixed population)",
+    "Metformin dose and dosing schedule",
+    "Megestrol acetate dose and dosing schedule",
+    "Treatment duration and timing of end-of-treatment biopsy",
+    "Participant metabolic characteristics, including obesity, insulin resistance, diabetes, or polycystic ovary syndrome",
+    "Risk-of-bias domain ratings and analysis population used (intention-to-treat versus per-protocol/available case)"
+  ],
+  "search_start_year": 1990,
+  "effect_size_note": "Pool odds ratios from event counts, coding complete regression as the event. Compare metformin plus megestrol acetate against megestrol acetate alone, so OR > 1 favours combination therapy. Use histology at the end of treatment (about 3\u20136 months), combine atypia strata within a trial, derive counts from percentages where needed, and use randomised denominators if analysed Ns are unavailable. Avoid double-counting duplicate reports of the same trial.",
+  "target_effect_measure": "OR",
+  "methodology_effect_measure_hint": null,
+  "split_by_timepoint": false,
+  "single_outcome_target": "complete histological regression of endometrial hyperplasia"
+}

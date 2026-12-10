@@ -16,6 +16,7 @@ import uuid
 from typing import Dict, List, Optional, TYPE_CHECKING, Tuple
 
 from config import (
+    DEEP_PUBMED_SEARCH,
     ENABLED_SEARCH_DATABASES,
     MANUAL_IMPORT_PATHS,
     MAX_PAPERS_PER_QUERY,
@@ -374,6 +375,26 @@ class _CandidateIndex:
         if not existing.trial_registry_id and raw.get("trial_registry_id"):
             existing.trial_registry_id = raw["trial_registry_id"]
 
+def run_deep_pubmed(plan: MetaAnalysisPlan, output_dir: Optional[str] = None) -> Tuple[List[dict], dict]:
+    """Deep PubMed search with the search-query LLM; saves the query and PubMed's check to deep_pubmed_query.json."""
+    from utils.deep_pubmed_search import deep_pubmed_search
+    records, info = deep_pubmed_search(plan, query_variant_llm)
+    info["model"] = SEARCH_QUERY_VARIANT_MODEL
+    if output_dir:
+        save_json(info, os.path.join(output_dir, "deep_pubmed_query.json"))
+    return records, info
+
+
+def run_embase(plan: MetaAnalysisPlan, output_dir: Optional[str], api_key: str) -> Tuple[List[dict], dict]:
+    """Embase search with the search-query LLM; saves the query and Embase's record count to embase_query.json."""
+    from utils.embase_search import embase_search
+    records, info = embase_search(plan, query_variant_llm, api_key)
+    info["model"] = SEARCH_QUERY_VARIANT_MODEL
+    if output_dir:
+        save_json(info, os.path.join(output_dir, "embase_query.json"))
+    return records, info
+
+
 def search_node(state: GraphState) -> dict:
     """Stage 1 (search mode): discover papers and screen before full-text fetch."""
     plan: MetaAnalysisPlan = state["plan"]
@@ -484,6 +505,20 @@ def search_node(state: GraphState) -> dict:
         if total_cap is not None and len(all_retrieved) >= total_cap:
             logger.info(f"[SearchAgent] Reached arXiv-only search cap: {total_cap} unique papers.")
             break
+
+    # Deep PubMed search: one sensitive Cochrane-style query, all records (see utils/deep_pubmed_search.py).
+    if DEEP_PUBMED_SEARCH or getattr(plan, "exhaustive_search", False):
+        deep_records, deep_info = run_deep_pubmed(plan, state.get("output_dir"))
+        for raw in deep_records:
+            _ingest(raw, raw["source"])
+
+    # Embase: only when an Embase API key was given (dashboard box or EMBASE_API_KEY).
+    from utils.embase_search import api_key_for
+    embase_key = api_key_for(state.get("output_dir"))
+    if embase_key:
+        embase_records, _ = run_embase(plan, state.get("output_dir"), embase_key)
+        for raw in embase_records:
+            _ingest(raw, raw["source"])
 
     logger.info(
         f"[SearchAgent] {len(all_retrieved)} unique papers identified "

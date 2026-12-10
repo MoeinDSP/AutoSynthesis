@@ -1,0 +1,68 @@
+[
+  {
+    "outcome_group_key": "recovery from wasting::measure=RR",
+    "outcome_family": "recovery from wasting",
+    "comparison_family": null,
+    "follow_up_timepoint": null,
+    "label": "recovery from wasting",
+    "k": 4,
+    "n_total": 3808,
+    "study_ids": [
+      "study_2",
+      "study_4",
+      "study_5",
+      "study_7"
+    ],
+    "insufficient_data": false,
+    "single_effect_g": null,
+    "result": {
+      "pooled_g": 1.0763245259175795,
+      "pooled_effect": 1.0763245259175795,
+      "pooled_se": 0.025997819686996937,
+      "ci_lower": 1.0228544814871166,
+      "ci_upper": 1.1325897339838698,
+      "z_value": 2.8291611052158236,
+      "p_value": 0.00466701988972013,
+      "tau_squared": 0.001512,
+      "tau": 0.0389,
+      "i_squared": 65.07,
+      "h_squared": 2.863,
+      "q_statistic": 7.566,
+      "q_df": 3,
+      "q_p_value": 0.0559,
+      "k": 4,
+      "n_total": 3808,
+      "method": "REML",
+      "effect_measure": "RR",
+      "computation_scale": "RR",
+      "effect_measure_source": "explicit_user_request",
+      "effect_measure_conflict": null,
+      "favors_treatment": null
+    },
+    "effect_measure": "RR",
+    "computation_scale": "RR",
+    "effect_measure_source": "explicit_user_request",
+    "effect_measure_conflict": null,
+    "split_reason": "rows in this outcome group report incompatible effect measures (HR, RR); auto-split and pooled separately rather than mixed on a common fallback scale"
+  },
+  {
+    "outcome_group_key": "recovery from wasting::measure=HR",
+    "outcome_family": "recovery from wasting",
+    "comparison_family": null,
+    "follow_up_timepoint": null,
+    "label": "recovery from wasting",
+    "k": 1,
+    "n_total": 1963,
+    "study_ids": [
+      "study_3"
+    ],
+    "insufficient_data": true,
+    "single_effect_g": 0.122978,
+    "result": null,
+    "effect_measure": "RR",
+    "computation_scale": "RR",
+    "effect_measure_source": "explicit_user_request",
+    "effect_measure_conflict": "user requested RR, but the paper(s) explicitly report HR -- user request kept as authoritative",
+    "split_reason": "rows in this outcome group report incompatible effect measures (HR, RR); auto-split and pooled separately rather than mixed on a common fallback scale"
+  }
+]

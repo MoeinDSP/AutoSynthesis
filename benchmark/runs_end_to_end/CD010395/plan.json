@@ -1,0 +1,38 @@
+{
+  "research_question": "In adults, what is the effect of remote or Web 2.0 physical activity interventions, compared with placebo, no intervention, or minimal intervention, on continuous self-reported physical activity at approximately 12 months of follow-up?",
+  "treatment_label": "Remote or Web 2.0 physical activity intervention",
+  "control_label": "Placebo, no intervention, or minimal intervention",
+  "outcome_description": "Continuous self-reported physical activity at the eligible assessment closest to 12 months. Extract raw arm-level mean, standard deviation, and analyzed N for each randomized group. Accept different self-report instruments and units, but exclude cardiorespiratory fitness, device-measured activity, dichotomous physical activity outcomes such as meeting guidelines, and 24-month follow-up data. When multiple eligible assessments are available, select the assessment closest to 12 months using a prespecified tie-break rule favoring the later assessment if equally distant.",
+  "positive_direction": "A positive standardized mean difference means that the remote or Web 2.0 intervention produced greater self-reported physical activity than placebo, no intervention, or minimal intervention at approximately 12 months.",
+  "higher_score_is_worse": false,
+  "search_queries": [
+    "remote physical activity intervention randomized trial 12 month self reported activity",
+    "web 2.0 physical activity program controlled trial 12 month outcome",
+    "internet mobile digital physical activity intervention randomized self report follow-up"
+  ],
+  "inclusion_criteria": [
+    "Adults (18 years or older) receiving a remote or Web 2.0 intervention intended to increase physical activity, compared with placebo, no intervention, or a minimal-intervention control.",
+    "Randomized controlled trials only, including individually randomized, cluster-randomized, or randomized cross-over trials where eligible between-group data can be isolated.",
+    "Reports a continuous self-reported physical activity assessment at or closest to the prespecified 12-month follow-up, with raw arm-level mean, SD, and N available or obtainable for each eligible group."
+  ],
+  "exclusion_criteria": [
+    "Not an original completed empirical study, including systematic reviews, meta-analyses, editorials, opinion pieces, theoretical papers, and study protocols; also exclude non-randomized, quasi-randomized, observational, cohort, case-control, and uncontrolled before-after studies.",
+    "No comparison between an eligible remote or Web 2.0 physical activity intervention and a placebo, no-intervention, or minimal-intervention control condition.",
+    "No quantitative continuous self-reported physical activity data capable of producing the requested effect size from arm-level means, SDs, and Ns; exclude dichotomous outcomes, device-only activity outcomes, cardiorespiratory fitness outcomes, and reports providing only ineligible statistics that cannot be converted or obtained.",
+    "Completely unrelated to the research topic, or reports only an ineligible follow-up such as 24 months without an eligible approximately 12-month assessment."
+  ],
+  "moderators_to_extract": [
+    "Remote intervention delivery modality (web platform, mobile app, telephone, videoconference, social media, or multicomponent)",
+    "Intervention intensity and degree of human support",
+    "Participant population and baseline health status",
+    "Type of self-reported physical activity instrument and activity domain assessed",
+    "Control condition type (placebo/attention control, no intervention, or minimal intervention)",
+    "Exact timing of the selected assessment relative to 12 months"
+  ],
+  "search_start_year": 1990,
+  "effect_size_note": "Pool the continuous outcome as a standardized mean difference because instruments and units may differ across studies. Compute SMD from raw arm-level mean, SD, and N, orienting all scales so positive values favor greater physical activity in the intervention group. Use only the eligible assessment closest to 12 months and do not extract 24-month data. For multi-arm trials, combine eligible intervention arms when conceptually appropriate or otherwise avoid double-counting the shared control; account for clustering in cluster-randomized trials and use only an eligible period from cross-over trials.",
+  "target_effect_measure": "SMD",
+  "methodology_effect_measure_hint": null,
+  "split_by_timepoint": false,
+  "single_outcome_target": "self-reported physical activity"
+}

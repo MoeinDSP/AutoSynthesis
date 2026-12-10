@@ -1,0 +1,38 @@
+{
+  "research_question": "In adults with coronary heart disease, heart failure, or atrial fibrillation, what is the effect of a psychological intervention\u2014delivered alone or as an adjunct to cardiac rehabilitation or pharmacotherapy\u2014compared with no psychological intervention on validated depression symptom scores at the longest available follow-up from 6 to 12 months after randomisation?",
+  "treatment_label": "Psychological intervention, delivered alone or added to cardiac rehabilitation or pharmacotherapy",
+  "control_label": "No psychological intervention (e.g., usual care, wait-list/attention control, or the same cardiac rehabilitation or pharmacotherapy without the psychological component)",
+  "outcome_description": "Depression symptom severity measured with any validated depression instrument (including BDI, BDI-II, BDI-FS, CDS, HADS-D, HAM-D, PHQ-9, or ZDS) at 6\u201312 months after randomisation. Treat all validated instruments as measures of one common depression construct and pool them together. Select one eligible depression endpoint per intervention\u2013control comparison: the longest available follow-up within the 6\u201312-month window. Do not extract or analyse anxiety, health-related quality of life, self-efficacy, mortality, major adverse cardiovascular events, or any other outcome.",
+  "positive_direction": "A positive standardized mean difference means the psychological-intervention condition had fewer or less severe depression symptoms than the no-psychological-intervention control condition at follow-up.",
+  "higher_score_is_worse": true,
+  "search_queries": [
+    "coronary heart disease psychological intervention depression randomized trial",
+    "heart failure psychotherapy depression controlled trial",
+    "atrial fibrillation psychological treatment depression randomized comparison"
+  ],
+  "inclusion_criteria": [
+    "Adults (18 years or older) with coronary heart disease, heart failure, or atrial fibrillation; mixed cardiac samples are eligible when relevant participants or data are applicable to at least one of these conditions.",
+    "Randomised controlled trials (individually randomised, cluster-randomised, or cross-over) and quasi-randomised trials comparing a psychological intervention, alone or added to cardiac rehabilitation or pharmacotherapy, with a condition receiving no psychological intervention.",
+    "Reports a validated quantitative depression symptom measure at one or more eligible follow-ups from 6 through 12 months after randomisation, with sufficient information to calculate or obtain an effect size."
+  ],
+  "exclusion_criteria": [
+    "Not an original empirical study; systematic reviews, meta-analyses, editorials, opinion pieces, protocols without results, and theoretical papers are excluded.",
+    "No comparison between a psychological-intervention condition and a control condition receiving no psychological intervention.",
+    "No quantitative depression outcome data capable of producing an effect size; eligible information includes means and standard deviations, change-score data, t/F statistics, or other convertible quantitative data (with proportions or odds ratios considered only if they can validly inform the prespecified continuous depression effect).",
+    "Completely unrelated to psychological interventions for depression symptoms in adults with coronary heart disease, heart failure, or atrial fibrillation."
+  ],
+  "moderators_to_extract": [
+    "Cardiac diagnosis (coronary heart disease, heart failure, atrial fibrillation, or mixed)",
+    "Psychological intervention type or theoretical approach",
+    "Delivery context (stand-alone, with cardiac rehabilitation, or with pharmacotherapy)",
+    "Intervention format and intensity (individual/group/digital; number or duration of sessions)",
+    "Control type (usual care, wait-list, attention control, cardiac rehabilitation alone, or pharmacotherapy alone)",
+    "Exact follow-up time selected within the 6\u201312-month window"
+  ],
+  "search_start_year": 1960,
+  "effect_size_note": "Pool depression severity as standardized mean differences across all validated instruments, oriented so positive values favor the psychological intervention. Use the longest available eligible depression follow-up between 6 and 12 months for each intervention\u2013control comparison. If a study has multiple eligible depression instruments at that selected time, apply a prespecified hierarchy or combine correlated measures to avoid double-counting participants; do not create instrument-specific outcome groups. Account for shared controls in multi-arm trials and clustering or cross-over design where applicable.",
+  "target_effect_measure": "SMD",
+  "methodology_effect_measure_hint": null,
+  "split_by_timepoint": false,
+  "single_outcome_target": "depression symptoms"
+}

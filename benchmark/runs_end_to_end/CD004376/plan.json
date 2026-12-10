@@ -1,0 +1,38 @@
+{
+  "research_question": "Among adults with knee osteoarthritis, what is the sustainable longer-term effect of an exercise intervention, compared with no treatment, usual care, or limited/minimal education, on quality of life measured after the intervention period and up to and including 12 months post-intervention?",
+  "treatment_label": "Exercise intervention for knee osteoarthritis",
+  "control_label": "No treatment, usual care, or limited/minimal education",
+  "outcome_description": "Quality of life at longer-term follow-up after completion of the intervention, up to and including 12 months post-intervention; exclude measurements taken immediately at the end of the intervention. For each study, use the instrument that the paper itself identifies or frames in its methods/outcomes description as the quality-of-life measure, rather than selecting a measure solely because of its name or table position. Harmonize scale direction so higher values represent better quality of life and pool across instruments using standardized mean differences.",
+  "positive_direction": "A positive standardized mean difference means that exercise produced better longer-term quality of life than no treatment, usual care, or limited/minimal education.",
+  "higher_score_is_worse": false,
+  "search_queries": [
+    "knee osteoarthritis exercise quality of life randomized trial follow-up",
+    "knee OA exercise usual care controlled trial quality of life 12 month",
+    "knee osteoarthritis physical exercise minimal education trial long-term outcome"
+  ],
+  "inclusion_criteria": [
+    "Adults with clinically or radiographically diagnosed knee osteoarthritis who receive an exercise intervention, including land-based, aquatic, supervised, home-based, strengthening, aerobic, neuromuscular, or mixed exercise programs.",
+    "Randomised controlled trials (individually randomised, cluster-randomised, or cross-over where eligible between-group data can be obtained) and quasi-randomised trials comparing exercise with no treatment, usual care, or limited/minimal education.",
+    "Reports a quantitative quality-of-life outcome that the study itself identifies as a quality-of-life measure, assessed after the intervention period at a longer-term follow-up no later than 12 months post-intervention, with sufficient information to calculate a standardized mean difference."
+  ],
+  "exclusion_criteria": [
+    "Not an original empirical study; systematic reviews, meta-analyses, editorials, opinion pieces, protocols without results, and theoretical papers are excluded.",
+    "No eligible comparison between exercise and no treatment, usual care, or limited/minimal education; exclude attention-control/placebo comparators and co-intervention/add-on comparisons in which exercise plus another treatment is compared with that other treatment alone.",
+    "No quantitative quality-of-life outcome data capable of producing an effect size; eligible information includes means and standard deviations or convertible statistics such as t/F values, while proportions or odds ratios are usable only if they can validly inform the requested continuous standardized effect.",
+    "Completely unrelated to exercise, knee osteoarthritis, adult participants, longer-term follow-up, or quality of life; also exclude quality-of-life data measured only immediately at the end of the intervention."
+  ],
+  "moderators_to_extract": [
+    "exercise modality and program components",
+    "exercise dose and duration, including supervision and adherence",
+    "control type (no treatment, usual care, or limited/minimal education)",
+    "timing of the eligible post-intervention follow-up",
+    "quality-of-life instrument used and whether it is generic or disease-specific",
+    "participant clinical characteristics, including age and baseline knee osteoarthritis severity"
+  ],
+  "search_start_year": 1990,
+  "effect_size_note": "Pool as standardized mean differences across differing quality-of-life instruments. Prefer the eligible follow-up closest to 12 months when a study reports multiple post-intervention assessments within the longer-term window, to avoid statistically dependent inclusion of multiple timepoints from the same comparison. Reverse-score instruments where necessary so positive effects consistently favor exercise. Use the paper's explicit designation of its quality-of-life outcome rather than defaulting to the first similarly named result.",
+  "target_effect_measure": "SMD",
+  "methodology_effect_measure_hint": null,
+  "split_by_timepoint": false,
+  "single_outcome_target": "quality of life"
+}

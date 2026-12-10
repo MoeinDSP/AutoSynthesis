@@ -1,0 +1,67 @@
+[
+  {
+    "outcome_group_key": "live birth or ongoing pregnancy when live birth is unavailable::measure=RR",
+    "outcome_family": "live birth or ongoing pregnancy when live birth is unavailable",
+    "comparison_family": null,
+    "follow_up_timepoint": null,
+    "label": "live birth or ongoing pregnancy when live birth is unavailable",
+    "k": 3,
+    "n_total": 418,
+    "study_ids": [
+      "study_1",
+      "study_2",
+      "study_4"
+    ],
+    "insufficient_data": false,
+    "single_effect_g": null,
+    "result": {
+      "pooled_g": 1.4914365395878924,
+      "pooled_effect": 1.4914365395878924,
+      "pooled_se": 0.5808249773554893,
+      "ci_lower": 0.47775546307581246,
+      "ci_upper": 4.655902702393444,
+      "z_value": 0.6882275928292423,
+      "p_value": 0.4913094704469581,
+      "tau_squared": 0.479018,
+      "tau": 0.6921,
+      "i_squared": 44.53,
+      "h_squared": 1.803,
+      "q_statistic": 3.511,
+      "q_df": 2,
+      "q_p_value": 0.1728,
+      "k": 3,
+      "n_total": 418,
+      "method": "REML",
+      "effect_measure": "OR",
+      "computation_scale": "OR",
+      "effect_measure_source": "explicit_user_request",
+      "effect_measure_conflict": "user requested OR, but the paper(s) explicitly report RR -- user request kept as authoritative",
+      "favors_treatment": null
+    },
+    "effect_measure": "OR",
+    "computation_scale": "OR",
+    "effect_measure_source": "explicit_user_request",
+    "effect_measure_conflict": "user requested OR, but the paper(s) explicitly report RR -- user request kept as authoritative",
+    "split_reason": "rows in this outcome group report incompatible effect measures (OR, RR); auto-split and pooled separately rather than mixed on a common fallback scale"
+  },
+  {
+    "outcome_group_key": "live birth or ongoing pregnancy when live birth is unavailable::measure=OR",
+    "outcome_family": "live birth or ongoing pregnancy when live birth is unavailable",
+    "comparison_family": null,
+    "follow_up_timepoint": null,
+    "label": "live birth or ongoing pregnancy when live birth is unavailable",
+    "k": 1,
+    "n_total": 80,
+    "study_ids": [
+      "study_3"
+    ],
+    "insufficient_data": true,
+    "single_effect_g": 0.963562,
+    "result": null,
+    "effect_measure": "OR",
+    "computation_scale": "OR",
+    "effect_measure_source": "explicit_user_request",
+    "effect_measure_conflict": null,
+    "split_reason": "rows in this outcome group report incompatible effect measures (OR, RR); auto-split and pooled separately rather than mixed on a common fallback scale"
+  }
+]

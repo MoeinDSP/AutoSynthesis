@@ -1,0 +1,41 @@
+[
+  {
+    "study_id": "study_2",
+    "report_id": "R2",
+    "cohens_d": -0.350027,
+    "hedges_g": -0.348927,
+    "variance": 0.016850389610738238,
+    "se": 0.1298090505732872,
+    "ci_lower": -0.6033527391236428,
+    "ci_upper": -0.09450126087635707,
+    "weight": null,
+    "n_total": 241,
+    "computation_method": "hr_to_d_approx",
+    "outcome_name": "disease-free survival",
+    "outcome_family": "disease-free survival",
+    "comparison_family": null,
+    "effect_direction": "Favours platinum; HR 0.53 indicates longer disease-free survival with carboplatin in the BRCA1/2-wild-type TNBC subgroup.",
+    "favors_treatment": false,
+    "unit_of_analysis": null,
+    "trial_cluster_id": null,
+    "conversion_method": "hr_to_d_approx",
+    "follow_up_timepoint": null,
+    "outcome_group_key": "disease-free survival",
+    "reported_effect_measure": "hazard ratio",
+    "outcome_units": null,
+    "raw_measure_inputs": {
+      "sd_treatment": 38.56484789104462,
+      "sd_control": 46.86310601852948,
+      "n_treatment": 120.0,
+      "n_control": 121.0,
+      "reported_ratio": 0.53,
+      "reported_ratio_measure": "HR",
+      "reported_ratio_ci_lower": 0.29,
+      "reported_ratio_ci_upper": 0.96
+    },
+    "effect_measure": "UNKNOWN",
+    "computation_scale": "HEDGES_G",
+    "native_value": null,
+    "native_variance": null
+  }
+]

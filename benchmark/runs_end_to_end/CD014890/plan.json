@@ -1,0 +1,38 @@
+{
+  "research_question": "Among children aged up to six years who are learning a second language (L2), what is the effect of vocabulary interventions (including shared book reading, dialogic reading, explicit word teaching, or dual-language instruction), compared with standard care, usual classroom instruction, or no intervention, on distal expressive vocabulary in the L2 measured at the first assessment immediately after the intervention?",
+  "treatment_label": "Vocabulary intervention for young children learning an L2 (e.g., shared book reading, dialogic reading, explicit word teaching, or dual-language instruction)",
+  "control_label": "Standard care, usual classroom instruction, or no intervention without another vocabulary intervention",
+  "outcome_description": "Distal expressive vocabulary in the second language at the first post-intervention assessment: a standardised or general measure requiring children to produce, name, label, or define untaught words, rather than recognise them or respond to intervention-taught words. Extract post-test mean, SD, and number of children per arm, selecting one measure per trial\u2014the standardised, broadest eligible measure. Exclude composite scores that cannot separate expressive from receptive vocabulary. Convert SE/SEM to SD as SD = SE \u00d7 sqrt(n); use adjusted post-test means if these are the only means available and record that choice. For cluster-randomised trials, use reported cluster-adjusted results where available; otherwise reduce effective sample sizes using design effect = 1 + (average cluster size \u2212 1) \u00d7 ICC, using the reported ICC or 0.15 if unavailable, and document the ICC source. For multi-arm trials, combine eligible intervention arms by pooling means and SDs and summing participants, or select the arm best matching the review question with justification, while using the shared control only once.",
+  "positive_direction": "A positive Hedges' g indicates better immediate distal expressive second-language vocabulary in the vocabulary-intervention group than in the control group and therefore favours the intervention.",
+  "higher_score_is_worse": false,
+  "search_queries": [
+    "second language vocabulary intervention preschool randomized trial expressive vocabulary",
+    "dual language shared book dialogic reading young children controlled trial vocabulary",
+    "explicit word teaching L2 early childhood randomized expressive vocabulary outcome"
+  ],
+  "inclusion_criteria": [
+    "Randomised controlled trials, including individually randomised and cluster-randomised trials, comparing an eligible vocabulary intervention with standard care, usual classroom instruction, or no intervention.",
+    "Children aged up to and including six years who are learning a second language (the societal or school language), including samples wholly eligible or with separately extractable data for eligible children.",
+    "Trials reporting a quantitative immediate post-intervention measure of distal expressive vocabulary in the L2, based on general or untaught words and requiring spoken word production, with sufficient data to calculate an effect size."
+  ],
+  "exclusion_criteria": [
+    "Not an original empirical study: systematic reviews, meta-analyses, editorials, opinion pieces, theoretical papers, protocols without results, and other non-empirical reports are excluded.",
+    "No eligible comparison between a vocabulary-intervention condition and standard care, usual classroom instruction, or no intervention; this includes single-group studies and trials whose control group receives another vocabulary intervention.",
+    "No quantitative outcome data capable of producing an effect size (e.g., post-test means and SDs or convertible SE/SEM, t/F statistics, proportions, or odds ratios); also exclude outcomes available only as an inseparable receptive-expressive total score.",
+    "Completely unrelated to the review topic or otherwise ineligible, including non-randomised studies; monolingual or older-child samples without separately extractable eligible data; receptive, taught-word/proximal, first-language, delayed follow-up, reading, phonological-awareness, or other non-target outcomes; and tests constructed from words directly taught during the intervention."
+  ],
+  "moderators_to_extract": [
+    "Intervention type (shared book reading, dialogic reading, explicit word teaching, dual-language instruction, or multicomponent)",
+    "Randomisation unit and clustering adjustment (individual vs cluster; reported vs assumed ICC)",
+    "Child age at baseline",
+    "L2 and home-language combination",
+    "Intervention dosage and duration",
+    "Outcome measure type and standardisation status"
+  ],
+  "search_start_year": 1990,
+  "effect_size_note": "Pool post-intervention standardised mean differences as bias-corrected Hedges' g under a random-effects model, with g > 0 favouring intervention. Use post-test values rather than change scores and the first assessment after intervention completion only. Prefer unadjusted post-test means and SDs when available; if only model-adjusted means are reported, use them and flag the estimate. Select one eligible outcome per trial: the standardised, broadest distal expressive L2 measure. Convert SE/SEM to SD using SD = SE \u00d7 sqrt(n). Account for clustering using reported cluster-adjusted estimates or a design-effect correction; assume ICC = 0.15 only when no ICC is reported. Combine eligible multi-arm intervention groups using standard pooled-mean and pooled-SD formulas and include the control once, or select and justify the single best-matching arm. Estimate between-study heterogeneity (tau\u00b2) and report I\u00b2 with a confidence interval where feasible; conduct sensitivity analyses for assumed ICCs, adjusted means, outcome-selection decisions, and risk of bias when data permit. Follow PRISMA 2020 for searching, screening, study-flow reporting, duplicate independent selection/extraction, risk-of-bias assessment with RoB 2 (including the cluster-RCT variant as applicable), and certainty assessment with GRADE. Assess small-study effects with a funnel plot and an appropriate asymmetry test only if at least 10 studies are pooled.",
+  "target_effect_measure": "SMD",
+  "methodology_effect_measure_hint": null,
+  "split_by_timepoint": false,
+  "single_outcome_target": "distal expressive second-language vocabulary"
+}

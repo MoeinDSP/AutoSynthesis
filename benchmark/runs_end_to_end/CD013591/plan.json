@@ -1,0 +1,38 @@
+{
+  "research_question": "In adults with overweight or obesity, what is the effect of a smartphone app intervention, compared with no intervention or a genuine minimal non-app intervention, on body weight in kilograms at short-term follow-up (3 to <6 months, preferably 3\u20134 months)?",
+  "treatment_label": "Smartphone app intervention for weight management",
+  "control_label": "No intervention or minimal non-app intervention (e.g., printed materials, paper food diary, or usual care)",
+  "outcome_description": "Body weight in kilograms measured at one short-term endpoint from 3 to <6 months after baseline, prioritizing a 3\u20134 month assessment when multiple eligible assessments are available. Use one endpoint per study. When both change-from-baseline and follow-up values are reported for the same endpoint, prefer change-from-baseline. Do not extract or pool BMI, physical activity, self-efficacy, dietary behaviour, quality of life, or any other outcome. Exclude assessments at 6 months and at 12 months or longer. Pool the between-group effect as a mean difference in kilograms, harmonizing direction so positive values favor the smartphone app.",
+  "positive_direction": "A positive effect means that the smartphone app produced greater weight loss (or lower body weight) in kilograms than no intervention or a minimal non-app control.",
+  "higher_score_is_worse": true,
+  "search_queries": [
+    "smartphone app weight loss overweight obesity randomized trial",
+    "mobile application body weight obesity controlled trial",
+    "smartphone weight management app quantitative comparison"
+  ],
+  "inclusion_criteria": [
+    "Adults with overweight or obesity who receive a smartphone app-based intervention intended to affect weight, compared with no intervention, usual care, or a genuinely minimal non-app control such as printed materials or a paper food diary.",
+    "Randomised controlled trials (individually randomised, cluster-randomised, or cross-over where eligible between-condition data can be obtained) and quasi-randomised trials.",
+    "Reports body weight in kilograms, or data convertible to kilograms, at an eligible short-term endpoint from 3 to <6 months, with sufficient quantitative information to estimate a between-group mean difference; select one endpoint per study, preferably at 3\u20134 months, and prefer change-from-baseline over follow-up values when both are available."
+  ],
+  "exclusion_criteria": [
+    "Not an original empirical study; systematic reviews, meta-analyses, editorials, opinion pieces, theoretical papers, protocols without results, and other non-empirical reports are excluded.",
+    "No eligible comparison between the smartphone app treatment and a genuine no/minimal non-app control; specifically exclude studies in which both arms receive any smartphone app, including another app or a different version of the same app, as well as non-randomised, observational, cohort, case-control, and uncontrolled before-after studies.",
+    "No quantitative body-weight data capable of producing the requested effect size (e.g., means and SDs or convertible SEs/CIs, t/F statistics, or other sufficient numerical data); studies reporting only BMI, physical activity, self-efficacy, dietary behaviour, quality of life, other outcomes, or only ineligible follow-ups at 6 months or at least 12 months are excluded.",
+    "Completely unrelated to smartphone app-based weight management in adults with overweight or obesity."
+  ],
+  "moderators_to_extract": [
+    "Randomisation design (individual, cluster, or quasi-randomised)",
+    "Control condition type (no intervention, usual care, printed materials, paper food diary, or other minimal non-app control)",
+    "Follow-up timing within the eligible window (3\u20134 months vs >4 to <6 months)",
+    "App intervention intensity and presence of non-app co-interventions",
+    "Baseline mean body weight and obesity severity",
+    "Risk-of-bias level"
+  ],
+  "search_start_year": 2007,
+  "effect_size_note": "Pool mean differences in kilograms. Prefer change-from-baseline values over follow-up values at the same eligible endpoint; do not combine change and follow-up estimates from the same study. If necessary, convert weight units to kilograms and reverse the computed sign so that greater weight loss/lower weight in the app arm is positive. For multi-arm studies, include only eligible app-versus-genuine-minimal/non-app comparisons and avoid double-counting shared controls. For cross-over trials, use only an eligible pre-crossover comparison unless an appropriate paired estimate is available without carryover concerns.",
+  "target_effect_measure": "MD",
+  "methodology_effect_measure_hint": null,
+  "split_by_timepoint": false,
+  "single_outcome_target": "body weight in kilograms"
+}

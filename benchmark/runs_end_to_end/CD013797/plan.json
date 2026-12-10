@@ -1,0 +1,38 @@
+{
+  "research_question": "Among adolescents and adults with asthma that remains uncontrolled on medium-dose inhaled corticosteroids (ICS), do randomised controlled trials show that adding a long-acting beta2 agonist (LABA) in the same inhaler to the same medium-dose ICS reduces the risk of experiencing at least one moderate or severe asthma exacerbation during the full treatment period, compared with that medium-dose ICS alone?",
+  "treatment_label": "Medium-dose ICS plus LABA in one inhaler",
+  "control_label": "The same medium-dose ICS alone at the same dose",
+  "outcome_description": "Number of participants with at least one moderate or severe asthma exacerbation during the full randomised treatment period, divided by the number randomised or analysed in each arm (intention-to-treat population when available). An eligible exacerbation is one requiring systemic corticosteroids, an emergency visit, or hospitalisation. When definitions differ, select the definition closest to moderate-or-severe exacerbation; if only severe exacerbations are reported, use that outcome. Use participant incidence counts rather than event rates per person-year whenever participant counts are reported. Pool Risk Ratios comparing ICS/LABA with ICS alone; RR below 1 favours ICS/LABA.",
+  "positive_direction": "For harmonised effect direction, a positive benefit effect means that medium-dose ICS/LABA prevents moderate or severe asthma exacerbations compared with the same medium-dose ICS alone; for the requested Risk Ratio itself, values below 1 favour ICS/LABA.",
+  "higher_score_is_worse": true,
+  "search_queries": [
+    "asthma medium dose inhaled corticosteroid LABA randomized controlled trial exacerbation",
+    "ICS LABA versus ICS alone asthma trial moderate severe exacerbation",
+    "fluticasone salmeterol budesonide formoterol asthma controlled trial exacerbation participants"
+  ],
+  "inclusion_criteria": [
+    "Randomised controlled trials, including individually randomised, cluster-randomised, cross-over, or quasi-randomised trials if presented as random allocation, enrolling adolescents and/or adults with asthma uncontrolled on medium-dose ICS.",
+    "Trials directly comparing a medium-dose ICS plus LABA delivered in one inhaler against the same ICS alone at the same medium dose; include any eligible ICS or LABA brand, dose schedule, trial duration, and sample size, and retain only these two eligible arms in multi-arm trials.",
+    "Trials reporting, or allowing derivation of, the number of participants with at least one moderate or severe exacerbation (or severe exacerbation if that is the closest available definition) and a corresponding randomised or analysed denominator in each eligible arm during the full treatment period."
+  ],
+  "exclusion_criteria": [
+    "Not an original empirical trial report, including systematic reviews, meta-analyses, narrative reviews, protocols, editorials, opinion pieces, and theoretical papers.",
+    "No eligible comparison between medium-dose ICS/LABA in one inhaler and the same medium-dose ICS-alone control at the same dose; arms involving high-dose ICS, high-dose ICS/LABA, ICS plus LAMA, or other comparators are ignored rather than substituted.",
+    "No quantitative participant-level outcome data capable of producing the requested effect size\u2014specifically, no counts or derivable proportions for participants with at least one eligible exacerbation and denominators in both eligible arms; exacerbation rates per person-year without participant counts are insufficient.",
+    "Completely unrelated to adolescents or adults with uncontrolled asthma, medium-dose ICS/LABA treatment, or the exacerbation outcome of interest."
+  ],
+  "moderators_to_extract": [
+    "Age group (adolescent, adult, or mixed)",
+    "ICS/LABA drug combination and dosing schedule",
+    "Trial treatment duration",
+    "Exacerbation definition used (moderate-or-severe versus severe only)",
+    "Baseline asthma severity or exacerbation history",
+    "Risk-of-bias domain ratings and funding source"
+  ],
+  "search_start_year": 1990,
+  "effect_size_note": "Use participant counts to calculate a Risk Ratio as [participants with at least one exacerbation / denominator] in the medium-dose ICS/LABA arm divided by the corresponding risk in the same-dose ICS-alone arm. Use the full treatment period and the number randomised, or the analysed intention-to-treat denominator when reported. In multi-arm trials, include only the eligible medium-dose ICS/LABA and same-dose medium-dose ICS arms. If the ICS-alone arm is shared with ineligible comparisons, retain its full reported denominator and event count without splitting. RR < 1 favours ICS/LABA. Apply an appropriate prespecified continuity correction for trials with a zero cell in one arm; studies with zero events in both arms do not inform a conventional RR and should be described separately or handled in a suitable sensitivity model.",
+  "target_effect_measure": "RR",
+  "methodology_effect_measure_hint": null,
+  "split_by_timepoint": false,
+  "single_outcome_target": "moderate or severe asthma exacerbations"
+}

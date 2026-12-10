@@ -1,0 +1,48 @@
+[
+  {
+    "outcome_group_key": "serum or plasma ferritin concentration",
+    "outcome_family": "serum or plasma ferritin concentration",
+    "comparison_family": null,
+    "follow_up_timepoint": null,
+    "label": "serum or plasma ferritin concentration",
+    "k": 4,
+    "n_total": 647,
+    "study_ids": [
+      "study_1",
+      "study_2",
+      "study_4",
+      "study_7"
+    ],
+    "insufficient_data": false,
+    "single_effect_g": null,
+    "result": {
+      "pooled_g": 3.7231938632590333,
+      "pooled_effect": 3.7231938632590333,
+      "pooled_se": 2.6887849926846332,
+      "ci_lower": -1.54672788457464,
+      "ci_upper": 8.993115611092707,
+      "z_value": 1.3847123787839906,
+      "p_value": 0.16614043242668342,
+      "tau_squared": 16.035245,
+      "tau": 4.0044,
+      "i_squared": 80.69,
+      "h_squared": 5.179,
+      "q_statistic": 13.194,
+      "q_df": 2,
+      "q_p_value": 0.0014,
+      "k": 3,
+      "n_total": 515,
+      "method": "REML",
+      "effect_measure": "MD",
+      "computation_scale": "MD",
+      "effect_measure_source": "explicit_user_request",
+      "effect_measure_conflict": "1 row(s) excluded from native MD pooling for lacking raw inputs: ['study_4']",
+      "favors_treatment": true
+    },
+    "effect_measure": "MD",
+    "computation_scale": "MD",
+    "effect_measure_source": "explicit_user_request",
+    "effect_measure_conflict": "1 row(s) excluded from native MD pooling for lacking raw inputs: ['study_4']",
+    "split_reason": null
+  }
+]

@@ -1,0 +1,38 @@
+{
+  "research_question": "Among perimenopausal and postmenopausal women, what is the effect of estrogen alone\u2014oral, transdermal, or vaginal estradiol or conjugated estrogens at any dose\u2014compared with placebo or no treatment on end-of-treatment overall or composite sexual function?",
+  "treatment_label": "Estrogen alone (oral, transdermal, or vaginal estradiol or conjugated estrogens, at any dose)",
+  "control_label": "Placebo or no treatment",
+  "outcome_description": "One overall/composite sexual-function outcome per trial, represented by the mean, SD, and number of women per arm at the end of treatment. Prefer a validated total/full sexual-function score (e.g., FSFI total or McCoy Female Sexuality Questionnaire total); if unavailable, use a sexual domain or item from a broader quality-of-life scale (e.g., MENQoL or Women's Health Questionnaire). Orient all measures so higher scores indicate better sexual function, reversing signs for scales where higher scores indicate greater bother or worse symptoms. Use end-of-treatment values; if only change-from-baseline means and SDs are reported, use change scores for both arms and record this choice, never mixing endpoint and change data across arms. Convert SE/SEM to SD as SD = SE \u00d7 sqrt(n), checking table footnotes to distinguish SD from SE. When several within-treatment time points are reported, select the last assessment at or before treatment completion unless the publication itself combines time points. For multi-arm trials, retain eligible estrogen-alone and placebo/no-treatment arms; combine multiple eligible estrogen-dose arms using pooled means and SDs and summed sample sizes, and omit estrogen-plus-progestogen/testosterone arms. Do not include post-treatment-only follow-up measurements or nonsexual outcomes such as vaginal atrophy, vasomotor symptoms, bone outcomes, endometrial outcomes, or adverse effects.",
+  "positive_direction": "A positive SMD (Hedges' g) means better sexual function with estrogen alone than with placebo or no treatment and therefore favours estrogen.",
+  "higher_score_is_worse": false,
+  "search_queries": [
+    "estrogen estradiol conjugated estrogens menopause sexual function randomized placebo trial",
+    "oral transdermal vaginal estrogen menopausal women sexuality controlled trial",
+    "perimenopausal postmenopausal estrogen sexual function quantitative placebo comparison"
+  ],
+  "inclusion_criteria": [
+    "Randomised controlled trials in perimenopausal or postmenopausal women, using an eligible placebo or no-treatment control condition.",
+    "Trials comparing estrogen alone\u2014oral, transdermal, or vaginal estradiol or conjugated estrogens at any dose\u2014with placebo or no treatment; eligible multi-arm trials must contain at least one estrogen-alone arm and one eligible control arm.",
+    "Trials reporting an overall/composite sexual-function score, or an eligible sexual-function domain/item when no overall score is available, with end-of-treatment or change-score quantitative data sufficient to calculate an effect size."
+  ],
+  "exclusion_criteria": [
+    "Not an original empirical study: systematic reviews, meta-analyses, editorials, opinion pieces, theoretical papers, protocols, and other non-empirical reports are excluded.",
+    "No eligible comparison between estrogen alone and placebo or no treatment; this includes controls receiving another hormone, testosterone, DHEA, tibolone, or a vaginal moisturizer, and comparisons available only against an active treatment.",
+    "No quantitative sexual-function outcome data capable of producing an effect size (e.g., arm-level means and SDs or convertible SEs, t/F statistics, proportions, or odds ratios); studies reporting sexual function only after treatment has stopped are also excluded.",
+    "Completely unrelated to the research topic or outside the target population/outcome, including trials limited to premenopausal women, women treated after cancer, nonsexual outcomes only, or combination-treatment arms without an eligible estrogen-alone comparison."
+  ],
+  "moderators_to_extract": [
+    "Estrogen route (oral, transdermal, vaginal)",
+    "Estrogen formulation (estradiol versus conjugated estrogens)",
+    "Estrogen dose and treatment duration",
+    "Menopausal stage (perimenopausal versus postmenopausal)",
+    "Sexual-function instrument and outcome type (validated total score versus domain/item)",
+    "Outcome data type (end-of-treatment score versus change from baseline)"
+  ],
+  "search_start_year": 1960,
+  "effect_size_note": "Pool standardised mean differences as Hedges' g using a random-effects model. Select one sexual-function measure per trial according to the prespecified hierarchy. Reverse the direction of worse-is-higher scales before effect-size calculation. For eligible multi-dose estrogen arms, combine means and SDs using standard pooled-group formulas and sum sample sizes. Use endpoint data preferentially and change scores only when endpoint data are unavailable for both arms.",
+  "target_effect_measure": "SMD",
+  "methodology_effect_measure_hint": null,
+  "split_by_timepoint": false,
+  "single_outcome_target": "overall sexual function"
+}

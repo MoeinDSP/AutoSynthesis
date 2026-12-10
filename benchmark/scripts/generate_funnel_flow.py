@@ -47,8 +47,6 @@ def make(keys, suffix):
         for sp in ("top", "right", "left"): ax.spines[sp].set_visible(False)
         ax.spines["bottom"].set_color("#BBBBBB")
         ax.set_title(NAME[k], loc="left", fontsize=14, fontweight="bold", pad=10)
-        if k in FOUND:
-            ax.annotate(f"found {FOUND[k]:,} papers", xy=(0, 1), xycoords="axes fraction", xytext=(len(NAME[k]) * 9.5 + 12, 11.5), textcoords="offset points", fontsize=11, color="#666666", va="baseline")
     axes[0].set_ylabel("Number of papers")
     fig.tight_layout()
     fig.savefig(os.path.join(FIG, f"funnel_flow{suffix}.pdf"), bbox_inches="tight")

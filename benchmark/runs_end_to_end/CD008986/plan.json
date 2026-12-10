@@ -1,0 +1,38 @@
+{
+  "research_question": "In hospitalised adult patients, what is the effect of medication review compared with standard care on all-cause mortality at the longest available follow-up?",
+  "treatment_label": "Medication review for hospitalised adults",
+  "control_label": "Standard care without the study medication-review intervention",
+  "outcome_description": "All-cause mortality only, analysed as the number of deaths among the number of participants assigned to each group at the longest follow-up reported by each study. Do not extract, classify, or pool readmissions, emergency department contacts, adverse drug events, health-related quality of life, cause-specific mortality, or any other outcome. Include only direct comparisons of medication review versus standard care, not head-to-head comparisons of different medication-review approaches.",
+  "positive_direction": "A positive treatment effect means that medication review reduces all-cause mortality compared with standard care (for the requested RR, values below 1 favour medication review; if an SMD/Hedges g were ever used for a consistently oriented mortality indicator, a positive value would likewise indicate lower mortality with medication review).",
+  "higher_score_is_worse": true,
+  "search_queries": [
+    "hospital medication review mortality randomized trial",
+    "inpatient pharmacist medication review death controlled trial",
+    "hospitalised adults medicines review all-cause mortality comparison"
+  ],
+  "inclusion_criteria": [
+    "Adults (18 years or older) hospitalised in any inpatient setting, with studies of mixed populations eligible when adult inpatient results are separately available or the population is predominantly adult and hospitalised.",
+    "Direct evaluation of a medication-review intervention versus standard or usual care, with medication review permitted to be delivered by any qualified professional or multidisciplinary team and at any point during the hospital episode.",
+    "Randomised controlled trials (individually randomised, cluster-randomised, or cross-over where eligible mortality data are available) and quasi-randomised trials that report quantitative all-cause mortality data for both groups at a follow-up time; use the longest available follow-up from each study."
+  ],
+  "exclusion_criteria": [
+    "Not an original empirical study: systematic reviews, meta-analyses, editorials, opinion pieces, protocols without results, and theoretical papers are excluded.",
+    "No comparison between a medication-review treatment condition and a standard-care control condition, including studies that compare only different types or intensities of medication review.",
+    "No quantitative all-cause mortality outcome data capable of producing an effect size; eligible information must permit extraction or derivation of deaths and denominators, proportions, or an RR/OR with adequate precision information.",
+    "Completely unrelated to medication review in hospitalised adults or not reporting all-cause mortality; studies reporting only readmissions, emergency department contacts, adverse drug events, health-related quality of life, or other non-mortality outcomes are excluded."
+  ],
+  "moderators_to_extract": [
+    "Randomisation unit and design (individual, cluster, cross-over, or quasi-randomised)",
+    "Hospital setting or specialty (for example, general medicine, geriatrics, surgery, or intensive care)",
+    "Medication-review provider (pharmacist, physician, or multidisciplinary team)",
+    "Medication-review timing and intensity, including whether recommendations were communicated or implemented",
+    "Mean or median participant age and baseline mortality risk",
+    "Duration of the longest available follow-up"
+  ],
+  "search_start_year": 1960,
+  "effect_size_note": "Pool all-cause mortality as a risk ratio (RR) comparing medication review with standard care, using the longest available follow-up from each study and one eligible mortality estimate per independent comparison. RR < 1 favours medication review. Account for cluster randomisation using appropriately adjusted estimates or effective sample-size methods; handle multi-arm studies without double-counting the shared control. Do not analyse any non-mortality outcome.",
+  "target_effect_measure": "RR",
+  "methodology_effect_measure_hint": null,
+  "split_by_timepoint": false,
+  "single_outcome_target": "all-cause mortality"
+}

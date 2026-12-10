@@ -1,0 +1,38 @@
+{
+  "research_question": "Among children with conduct problems, what is the end-of-treatment effect of a personalised parenting or family intervention (tailored to the individual or adapted to a subgroup), compared with the standard non-personalised version of the same active intervention, on the mother-reported Eyberg Child Behavior Inventory (ECBI) Problem scale?",
+  "treatment_label": "Personalised, tailored, or subgroup-adapted version of a parenting or family intervention",
+  "control_label": "Standard non-personalised version of the same active parenting or family intervention",
+  "outcome_description": "Child conduct problems measured exclusively with the ECBI Problem scale at the first assessment after treatment ended. Extract the post-treatment mean, SD, and n for each randomised arm; use the mother's report when multiple reporters are available and convert SEs to SDs where necessary. Exclude ECBI Intensity scores, other child-behaviour measures, parent outcomes, and later follow-up assessments. Pool unadjusted between-group post-treatment mean differences in ECBI Problem scale points using a random-effects model; MD below 0 favours the personalised intervention.",
+  "positive_direction": "For harmonised standardized effects, a positive Hedges g would mean fewer child conduct problems and therefore favour the personalised intervention; for the requested raw mean difference, the equivalent favourable direction is MD below 0 because lower ECBI Problem scores are better.",
+  "higher_score_is_worse": true,
+  "search_queries": [
+    "personalised tailored parenting intervention child conduct problems randomized trial ECBI",
+    "adapted family intervention conduct problems controlled trial Eyberg Problem scale",
+    "individualized subgroup parenting program ECBI Problem randomized comparison"
+  ],
+  "inclusion_criteria": [
+    "Randomised controlled trials, including individually randomised, cluster-randomised, and randomised cross-over trials where eligible parallel-period data can be isolated; non-randomised and quasi-randomised studies are not eligible.",
+    "Children have conduct problems or clinically relevant disruptive/externalising behaviour, and the experimental intervention is a personalised, tailored, or subgroup-adapted parenting or family intervention compared directly with the standard non-personalised version of the same active intervention.",
+    "The study reports the ECBI Problem scale at the first post-treatment assessment, with quantitative arm-level data or convertible statistics sufficient to derive post-treatment mean, SD, and n."
+  ],
+  "exclusion_criteria": [
+    "Not an original empirical study: systematic reviews, meta-analyses, editorials, opinion pieces, protocols without results, and theoretical papers are excluded.",
+    "No eligible comparison between a personalised treatment and the standard non-personalised version of the same active intervention; this includes waitlist, no-treatment, usual-care, attention-only, or otherwise unmatched control conditions.",
+    "No quantitative ECBI Problem-scale outcome data capable of producing an effect size (e.g., arm-level means with SDs or SEs, t/F statistics, proportions, or odds ratios), including cases where required post-treatment data cannot be obtained or derived.",
+    "Completely unrelated to personalised parenting/family interventions for child conduct problems, or reporting only the ECBI Intensity scale, other behaviour scales, parent outcomes, or follow-up assessments after the first post-treatment assessment."
+  ],
+  "moderators_to_extract": [
+    "Type and level of personalisation (individual tailoring versus subgroup adaptation)",
+    "Basis for tailoring or subgroup adaptation",
+    "Intervention type and delivery format",
+    "Child age and baseline conduct-problem severity",
+    "Randomisation unit (individual versus cluster)",
+    "Treatment duration and number of sessions"
+  ],
+  "search_start_year": 1980,
+  "effect_size_note": "Use the first assessment after treatment ended. Extract unadjusted post-treatment ECBI Problem-scale mean, SD, and n by arm, preferring the mother's report if several reporters are available. Convert SE to SD using SD = SE \u00d7 sqrt(n). Calculate MD as personalised minus standard non-personalised intervention, so MD < 0 favours personalisation, and pool using a random-effects model. Do not combine later follow-ups, ECBI Intensity scores, other child-behaviour scales, or parent outcomes. Account for cluster randomisation or cross-over design as required and avoid double-counting shared groups.",
+  "target_effect_measure": "MD",
+  "methodology_effect_measure_hint": null,
+  "split_by_timepoint": false,
+  "single_outcome_target": "ECBI Problem scale at end of treatment"
+}

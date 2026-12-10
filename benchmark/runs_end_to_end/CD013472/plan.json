@@ -1,0 +1,38 @@
+{
+  "research_question": "Among preterm infants born before 37 weeks of gestation, what is the effect of music or voice interventions delivered during a session\u2014including recorded music, live singing, parental voice, or lullabies, with or without kangaroo care/skin-to-skin contact\u2014compared with standard care, usual NICU environment, silence, or no music, on heart rate measured during the intervention session?",
+  "treatment_label": "Music or voice intervention during the session (recorded music, live singing, parental voice, or lullabies, with or without kangaroo care/skin-to-skin contact)",
+  "control_label": "Standard care, usual NICU environment, silence, or no music",
+  "outcome_description": "Heart rate in beats per minute measured while music or voice is being delivered. Extract the final during-session mean, SD, and number of infants in each arm; prefer during-session final values over change from baseline. If only mean change and SD of change are available, use change scores for both arms and flag their use; never mix a final value in one arm with a change score in the other. Convert SE/SEM to SD using SD = SE \u00d7 sqrt(n), checking table footnotes to determine whether \u00b1 denotes SD or SE, and convert heart-rate units to bpm when necessary. Exclude measurements obtained before the session, immediately after it, or at later follow-up.",
+  "positive_direction": "A positive standardized effect would mean that the music or voice intervention favors treatment by producing a lower heart rate during the session; for the requested raw mean difference, MD < 0 bpm favors music/voice.",
+  "higher_score_is_worse": true,
+  "search_queries": [
+    "preterm infant music heart rate randomized trial",
+    "premature neonate singing parental voice heart rate controlled",
+    "preterm NICU lullaby recorded music heart rate experiment"
+  ],
+  "inclusion_criteria": [
+    "Randomised controlled trials only, including individually randomised, cluster-randomised, and randomised cross-over trials, enrolling preterm infants born before 37 completed weeks of gestation.",
+    "Trials comparing recorded music, live singing, parental voice, or lullabies, with or without kangaroo care/skin-to-skin contact, against standard care, the usual NICU environment, silence, or no music.",
+    "Trials reporting quantitative heart-rate data during delivery of the intervention that can be expressed in bpm and used to calculate an arm-level mean difference, including final values or, when final values are unavailable, change-from-baseline values reported consistently for both arms."
+  ],
+  "exclusion_criteria": [
+    "Not an original empirical study: systematic reviews, meta-analyses, editorials, opinion pieces, theoretical papers, protocols without results, and other non-empirical reports are excluded.",
+    "No eligible comparison between the music/voice treatment and a standard-care, usual-environment, silence, or no-music control; trials using another active intervention as the control are excluded.",
+    "No quantitative during-intervention heart-rate data capable of producing an effect size (for this review, usable arm-level means with SDs or convertible SE/SEM and sample sizes are required; reports limited to other outcomes or heart rate before, after, or at later follow-up are excluded).",
+    "Completely unrelated to the research topic, or ineligible by population/design, including studies of term infants or older children and non-randomised studies."
+  ],
+  "moderators_to_extract": [
+    "Intervention modality (recorded music, live singing, parental voice, lullaby)",
+    "Co-intervention with kangaroo care/skin-to-skin contact (yes/no)",
+    "Randomisation design (parallel, cluster, cross-over; first-period versus combined paired cross-over data)",
+    "Gestational age and postmenstrual/postnatal age at intervention",
+    "Intervention dose and delivery features (session duration, frequency, volume/intensity, live versus recorded)",
+    "Heart-rate data type used (during-session final value versus change from baseline)"
+  ],
+  "search_start_year": 1970,
+  "effect_size_note": "Pool as a raw mean difference in bpm, defined as intervention minus control, so MD < 0 indicates a lower heart rate and favors music/voice. Use the pooling model supplied by the pipeline and report fixed-effect and random-effects estimates when both are available. Use only heart rate recorded during intervention delivery. Prefer final during-session values; if only change scores are reported, use mean change and SD of change in both arms and record that change scores were used. Do not combine a final value from one arm with a change score from the other. Convert SE/SEM to SD as SE \u00d7 sqrt(n), verify whether \u00b1 is SD or SE from footnotes, and standardize units to bpm. Use the reported number randomised or analysed and identify arms by treatment descriptions rather than column order. For multiple eligible music arms sharing one control, combine intervention arms where appropriate or split the shared control equally so control participants are not double-counted. For cross-over trials, use first-period results when reported; if only combined paired data are available, use the reported means and SDs and flag the cross-over source. Do not pool oxygen saturation, respiratory rate, pain, weight gain, length of stay, sleep, feeding, neurodevelopment, or heart rate outside the intervention period.",
+  "target_effect_measure": "MD",
+  "methodology_effect_measure_hint": null,
+  "split_by_timepoint": false,
+  "single_outcome_target": "heart rate during the intervention session"
+}

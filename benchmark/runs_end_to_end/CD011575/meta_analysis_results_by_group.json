@@ -1,0 +1,49 @@
+[
+  {
+    "outcome_group_key": "all-cause mortality",
+    "outcome_family": "all-cause mortality",
+    "comparison_family": null,
+    "follow_up_timepoint": null,
+    "label": "all-cause mortality",
+    "k": 5,
+    "n_total": 8557,
+    "study_ids": [
+      "study_1",
+      "study_2",
+      "study_3",
+      "study_4",
+      "study_5"
+    ],
+    "insufficient_data": false,
+    "single_effect_g": null,
+    "result": {
+      "pooled_g": 1.159402033613101,
+      "pooled_effect": 1.159402033613101,
+      "pooled_se": 0.20523317773598962,
+      "ci_lower": 0.7754240384658229,
+      "ci_upper": 1.7335199953379326,
+      "z_value": 0.7206650775256971,
+      "p_value": 0.47111560370715266,
+      "tau_squared": 0.104722,
+      "tau": 0.3236,
+      "i_squared": 60.8,
+      "h_squared": 2.551,
+      "q_statistic": 10.288,
+      "q_df": 4,
+      "q_p_value": 0.0358,
+      "k": 5,
+      "n_total": 8557,
+      "method": "REML",
+      "effect_measure": "RR",
+      "computation_scale": "RR",
+      "effect_measure_source": "explicit_user_request",
+      "effect_measure_conflict": "user requested RR, but the paper(s) explicitly report HR -- user request kept as authoritative",
+      "favors_treatment": null
+    },
+    "effect_measure": "RR",
+    "computation_scale": "RR",
+    "effect_measure_source": "explicit_user_request",
+    "effect_measure_conflict": "user requested RR, but the paper(s) explicitly report HR -- user request kept as authoritative",
+    "split_reason": null
+  }
+]

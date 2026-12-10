@@ -1,0 +1,38 @@
+{
+  "research_question": "Among preterm infants born before 37 weeks and at risk of bronchopulmonary dysplasia (BPD), what is the effect of early systemic low-dose dexamethasone, started before 7 days of postnatal age and with a total cumulative course dose below 2 mg/kg, compared with placebo or no treatment, on the combined outcome of death or BPD at 36 weeks' postmenstrual age?",
+  "treatment_label": "Early low-dose systemic dexamethasone (started before postnatal day 7; cumulative course dose <2 mg/kg)",
+  "control_label": "Placebo or no treatment",
+  "outcome_description": "Combined binary outcome of death before 36 weeks' postmenstrual age or BPD at 36 weeks' postmenstrual age, using events divided by the number randomised in each eligible arm (intention-to-treat). BPD is defined as oxygen requirement, oxygen dependence, or chronic lung disease at 36 weeks' postmenstrual age. If death and BPD among survivors are reported separately, sum deaths before 36 weeks and BPD cases among survivors, with the number randomised as denominator. Do not substitute BPD alone among survivors, death alone, BPD at 28 days, or any other clinical, neurodevelopmental, safety, or growth outcome.",
+  "positive_direction": "A positive direction-harmonised effect favors early low-dose dexamethasone by indicating fewer infants with death or BPD at 36 weeks' postmenstrual age; for the requested risk-ratio analysis, this benefit is represented by RR < 1.",
+  "higher_score_is_worse": true,
+  "search_queries": [
+    "preterm infants early systemic dexamethasone randomized trial bronchopulmonary dysplasia death",
+    "neonatal low dose dexamethasone placebo controlled trial chronic lung disease 36 weeks",
+    "premature infants dexamethasone randomized oxygen dependence mortality 36 weeks"
+  ],
+  "inclusion_criteria": [
+    "Randomised controlled trials, including individually randomised and eligible cluster-randomised or cross-over trials if applicable, enrolling infants born before 37 weeks' gestation and at risk of BPD.",
+    "Trials comparing systemic dexamethasone started before 7 completed postnatal days, with cumulative dose below 2 mg/kg over the entire course, against placebo or no treatment; calculate cumulative dose from dose, schedule, and duration when not stated.",
+    "Trials reporting, or permitting derivation of, the number randomised and the number experiencing the combined outcome of death before 36 weeks' postmenstrual age or BPD/oxygen requirement/oxygen dependence/chronic lung disease at 36 weeks' postmenstrual age in each eligible arm."
+  ],
+  "exclusion_criteria": [
+    "Not an original empirical randomised study: systematic reviews, meta-analyses, editorials, opinion pieces, theoretical papers, and other non-original reports are excluded.",
+    "No eligible comparison between early low-dose systemic dexamethasone and placebo or no treatment; exclude controls receiving another steroid or a different dexamethasone dose, as well as hydrocortisone and inhaled or intratracheal steroid interventions.",
+    "No quantitative outcome data capable of producing the requested effect size (arm-level events and totals, means plus SDs, t/F-values, proportions, or odds ratios required); specifically exclude reports from which death or BPD at 36 weeks cannot be derived using randomised denominators.",
+    "Completely unrelated to the research topic, or ineligible timing/population/regimen/outcome: treatment begins at 7 days or later, cumulative dexamethasone dose is \u22652 mg/kg, infants are not preterm, dexamethasone is used only for extubation in infants already ventilator-dependent after 7 days, or only BPD among survivors, death alone, BPD at 28 days, cerebral palsy, neurodevelopment, infection, hypertension, hyperglycaemia, or growth is reported."
+  ],
+  "moderators_to_extract": [
+    "Gestational age and birth-weight distribution",
+    "Postnatal age at dexamethasone initiation",
+    "Calculated cumulative dexamethasone dose and dosing schedule",
+    "Baseline BPD risk and respiratory-support/ventilation status",
+    "BPD definition and method of assessing oxygen requirement at 36 weeks",
+    "Trial characteristics, including publication year, placebo versus no-treatment control, and risk-of-bias domains"
+  ],
+  "search_start_year": 1980,
+  "effect_size_note": "Extract arm-level event counts and numbers randomised and analyse by intention to treat. For each arm, define events as deaths before 36 weeks' postmenstrual age plus surviving infants with BPD at 36 weeks; these categories should be mutually exclusive. Treat 'chronic lung disease at 36 weeks' or 'oxygen dependence at 36 weeks' as BPD when combined with deaths. Assign arms from treatment descriptions and independently calculate total cumulative dose where necessary. In multi-arm trials, retain only the eligible low-dose dexamethasone and placebo/no-treatment arms; ignore ineligible steroid arms, or combine multiple arms that satisfy the same eligible dose category without double-counting controls. Pool risk ratios using a fixed-effect Mantel-Haenszel model when available; otherwise use a random-effects model. RR < 1 favors dexamethasone. Do not pool any non-target outcome.",
+  "target_effect_measure": "RR",
+  "methodology_effect_measure_hint": null,
+  "split_by_timepoint": false,
+  "single_outcome_target": "death or BPD at 36 weeks' postmenstrual age"
+}

@@ -1,0 +1,28 @@
+{
+  "query": "((\"Lupus Erythematosus, Systemic\"[Mesh] OR \"systemic lupus erythematosus\"[tiab] OR \"systemic lupus erythematosis\"[tiab] OR \"systemic lupus\"[tiab] OR \"lupus erythematosus\"[tiab] OR \"lupus erythematosus disseminatus\"[tiab] OR \"disseminated lupus erythematosus\"[tiab] OR \"Libman-Sacks disease\"[tiab] OR \"Libman Sacks disease\"[tiab] OR lupus*[tiab] OR SLE[tiab]) AND (belimumab[nm] OR belimumab*[tiab] OR Benlysta[tiab] OR \"LymphoStat-B\"[tiab] OR \"LymphoStat B\"[tiab] OR \"anti-BLyS\"[tiab] OR \"anti BLyS\"[tiab] OR \"BLyS antibody\"[tiab] OR \"BAFF antibody\"[tiab] OR \"anti-BAFF\"[tiab] OR \"anti BAFF\"[tiab]) AND ((randomized controlled trial[pt] OR controlled clinical trial[pt] OR randomized[tiab] OR placebo[tiab] OR drug therapy[sh] OR randomly[tiab] OR trial[tiab] OR groups[tiab]) NOT (animals[mh] NOT humans[mh])))",
+  "count": 1040,
+  "not_found": [],
+  "blocks": {
+    "population": "(\"Lupus Erythematosus, Systemic\"[Mesh] OR \"systemic lupus erythematosus\"[tiab] OR \"systemic lupus erythematosis\"[tiab] OR \"systemic lupus\"[tiab] OR \"lupus erythematosus\"[tiab] OR \"lupus erythematosus disseminatus\"[tiab] OR \"disseminated lupus erythematosus\"[tiab] OR \"Libman-Sacks disease\"[tiab] OR \"Libman Sacks disease\"[tiab] OR lupus*[tiab] OR SLE[tiab])",
+    "intervention": "(belimumab[nm] OR belimumab*[tiab] OR Benlysta[tiab] OR \"LymphoStat-B\"[tiab] OR \"LymphoStat B\"[tiab] OR \"anti-BLyS\"[tiab] OR \"anti BLyS\"[tiab] OR \"BLyS antibody\"[tiab] OR \"BAFF antibody\"[tiab] OR \"anti-BAFF\"[tiab] OR \"anti BAFF\"[tiab])",
+    "design": "(randomized controlled trial[pt] OR controlled clinical trial[pt] OR randomized[tiab] OR placebo[tiab] OR drug therapy[sh] OR randomly[tiab] OR trial[tiab] OR groups[tiab]) NOT (animals[mh] NOT humans[mh])"
+  },
+  "notes": "Replaced the invalid belimumab MeSH heading with the PubMed Substance Name field belimumab[nm] and removed unrecognized identifiers and phrases. No outcome, placebo, dose, route, adult, disease-activity, date, or language restriction was added; these criteria should be applied during screening.",
+  "first_attempt": {
+    "query": "((\"Lupus Erythematosus, Systemic\"[Mesh] OR \"systemic lupus erythematosus\"[tiab] OR \"systemic lupus erythematosis\"[tiab] OR \"systemic lupus\"[tiab] OR \"lupus erythematosus\"[tiab] OR \"lupus erythematosus disseminatus\"[tiab] OR \"disseminated lupus erythematosus\"[tiab] OR \"Libman-Sacks disease\"[tiab] OR \"Libman Sacks disease\"[tiab] OR lupus*[tiab] OR SLE[tiab]) AND (\"Belimumab\"[Mesh] OR belimumab*[tiab] OR Benlysta[tiab] OR \"LymphoStat-B\"[tiab] OR \"LymphoStat B\"[tiab] OR HGS1006[tiab] OR HGS-1006[tiab] OR GSK1550188[tiab] OR GSK-1550188[tiab] OR \"356547-88-1\"[tiab] OR \"anti-BLyS\"[tiab] OR \"anti BLyS\"[tiab] OR \"BLyS antibody\"[tiab] OR \"B-lymphocyte stimulator antibody\"[tiab] OR \"B lymphocyte stimulator antibody\"[tiab] OR \"BAFF antibody\"[tiab] OR \"anti-BAFF\"[tiab] OR \"anti BAFF\"[tiab]) AND ((randomized controlled trial[pt] OR controlled clinical trial[pt] OR randomized[tiab] OR placebo[tiab] OR drug therapy[sh] OR randomly[tiab] OR trial[tiab] OR groups[tiab]) NOT (animals[mh] NOT humans[mh])))",
+    "count": 984,
+    "not_found": [
+      "\"Belimumab\"[Mesh]",
+      "\"356547-88-1\"[tiab]",
+      "\"B-lymphocyte stimulator antibody\"[tiab]",
+      "\"B lymphocyte stimulator antibody\"[tiab]",
+      "HGS1006",
+      "HGS-1006",
+      "GSK1550188",
+      "GSK-1550188"
+    ]
+  },
+  "revised": true,
+  "n_fetched": 1040,
+  "model": "openai/gpt-5.6-sol"
+}

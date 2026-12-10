@@ -1,0 +1,38 @@
+{
+  "research_question": "Among adults with post-traumatic stress disorder (PTSD), what is the effect of active repetitive transcranial magnetic stimulation (rTMS), including conventional rTMS, deep TMS, and theta-burst stimulation, compared with sham stimulation, on change in validated PTSD symptom severity from baseline to the assessment immediately after treatment?",
+  "treatment_label": "Active rTMS (including conventional rTMS, deep TMS, and theta-burst stimulation)",
+  "control_label": "Sham rTMS (sham coil or sham stimulation)",
+  "outcome_description": "Change in PTSD symptom severity from baseline to the assessment closest to and immediately after completion of the treatment course, measured using the trial's primary validated PTSD scale (e.g., CAPS, PCL, or Davidson Trauma Scale). Prefer the intention-to-treat result, defined as all randomized participants or all participants included in the trial's primary analysis, and accept the trial's stated primary missing-data approach (including mixed models, LOCF, multiple imputation, or all-randomized analysis) without requiring an explicit imputation statement. Extract mean change, SD of change, and arm-specific n. Use directly reported change scores and SDs when available. If only baseline and post-treatment means and SDs are reported, derive mean change as post-treatment minus baseline and derive SD(change) = sqrt[SD_baseline^2 + SD_post^2 - 2(0.5)(SD_baseline)(SD_post)], clearly marking these values as derived under an assumed within-person correlation of 0.5. Convert SE/SEM to SD using SD = SE \u00d7 sqrt(n), checking table footnotes to determine whether \u00b1 denotes SD or SE. Use arm sizes randomized or analyzed in the primary analysis, obtaining them from participant-flow diagrams or result tables if necessary. Ensure higher scores represent worse PTSD by reversing any oppositely oriented scale. Exclude later follow-up assessments and all non-PTSD outcomes. For multi-arm trials, retain active rTMS and sham arms only; when two eligible active arms share one sham group, combine active arms by summing sample sizes and combining means and SDs using standard formulas, then include the sham group once.",
+  "positive_direction": "Under the user-specified active-minus-sham change-score convention, a positive Hedges' g means that active rTMS produced less symptom reduction (or greater worsening) than sham and therefore favors sham; a negative Hedges' g means greater PTSD symptom reduction with active rTMS and favors rTMS.",
+  "higher_score_is_worse": true,
+  "search_queries": [
+    "PTSD repetitive transcranial magnetic stimulation randomized sham trial",
+    "post-traumatic stress disorder deep TMS sham controlled outcome",
+    "PTSD theta burst stimulation randomized sham experiment"
+  ],
+  "inclusion_criteria": [
+    "Randomized, sham-controlled trials, including individually randomized, cluster-randomized, or randomized cross-over trials where eligible first-period data can be isolated, that compare active rTMS (conventional rTMS, deep TMS, or theta-burst stimulation) with sham rTMS.",
+    "Adults (aged 18 years or older) with PTSD diagnosed using trial-defined clinical or validated diagnostic criteria; mixed samples are eligible only when adult PTSD data are separately extractable.",
+    "Reports a quantitative baseline-to-immediate-post-treatment change in PTSD symptom severity on a validated PTSD scale, or sufficient baseline and post-treatment arm-level data to derive that change and its variance."
+  ],
+  "exclusion_criteria": [
+    "Not an original empirical study; systematic reviews, meta-analyses, editorials, opinion pieces, protocols without results, and theoretical papers are excluded.",
+    "No comparison between an active rTMS treatment condition and a sham rTMS control condition; open-label, uncontrolled, and active-comparator-only studies are excluded.",
+    "No quantitative outcome data that can produce an effect size, such as means and SDs (including derivable change-score data), t/F values, proportions, or odds ratios; studies remain eligible if required data can be obtained from authors.",
+    "Completely unrelated to rTMS for adult PTSD or reporting only non-PTSD outcomes, later follow-up outcomes, depression, anxiety, quality of life, adverse events, or dropout outcomes without an eligible immediate post-treatment PTSD severity result."
+  ],
+  "moderators_to_extract": [
+    "rTMS modality and protocol (conventional rTMS, deep TMS, intermittent/continuous theta-burst; frequency and total pulses)",
+    "stimulation target and laterality",
+    "number of treatment sessions and treatment-course duration",
+    "PTSD scale and assessment type (clinician-rated versus self-report)",
+    "PTSD population characteristics, including trauma type, baseline severity, and comorbid depression",
+    "risk-of-bias and analysis characteristics, including ITT approach and whether change-score SD was reported or derived"
+  ],
+  "search_start_year": 1990,
+  "effect_size_note": "Pool standardized mean differences as Hedges' g using a random-effects model. Compute effects from change scores defined as post-treatment minus baseline, with active rTMS minus sham; because higher PTSD scores are worse, g < 0 indicates a greater symptom reduction with active rTMS and favors rTMS. Apply the small-sample Hedges correction. Use the immediate post-treatment assessment only and the trial's primary validated PTSD scale. Prefer directly reported mean changes and SDs; otherwise derive changes and SDs using an assumed baseline\u2013post correlation of 0.5 and label them as derived. Convert SE/SEM to SD as SD = SE \u00d7 sqrt(n). Use ITT or the trial's primary analysis arm sizes. Combine multiple eligible active arms before comparison with a shared sham arm, using standard pooled-group formulas, so the sham group is counted once. Estimate the pooled effect with a random-effects model, report 95% CIs, tau-squared, and I-squared, and conduct sensitivity analyses for derived change-score SDs using alternative plausible correlations where data permit. Do not pool non-PTSD outcomes.",
+  "target_effect_measure": "SMD",
+  "methodology_effect_measure_hint": null,
+  "split_by_timepoint": false,
+  "single_outcome_target": "PTSD symptom severity change"
+}

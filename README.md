@@ -24,7 +24,7 @@ publication bias and risk-of-bias assessment.
 This repository contains the code and data for the paper *AutoSynthesis: An agentic system for automated meta-analysis*:
 
 * **AutoSynthesis** ([`app/`](app)) is a system of LLM agents, built with LangGraph, that carries out a meta-analysis from a research question to a report. The statistics are computed with R `metafor`.
-* **The benchmark** ([`benchmark/`](benchmark)) compares AutoSynthesis with the pooled results of 100 Cochrane reviews. It includes all saved model outputs, so every benchmark number and figure can be reproduced **in about a minute, without an API key and without any LLM calls**.
+* **The benchmark** ([`benchmark/`](benchmark)) compares AutoSynthesis with the pooled results of 100 Cochrane reviews, both when given the studies included by Cochrane and in fully automatic end-to-end runs. It includes all saved model outputs, so every benchmark number and figure can be reproduced **in about a minute, without an API key and without any LLM calls**.
 * **The case studies** ([`case_studies/`](case_studies)) are the three example meta-analyses shown in the paper.
 
 **New here?** Follow the [**Tutorial**](TUTORIAL.md). It covers reproducing the benchmark, following one review from the prompt to the pooled estimate, browsing the demo, and running your own meta-analysis.
@@ -62,7 +62,8 @@ AutoSynthesis/
 │   ├── Dockerfile, docker-compose.yml, requirements.txt, .env.example
 ├── benchmark/              Cochrane benchmark (see benchmark/README.md)
 │   ├── data/               inputs: Cochrane values, AutoSynthesis values, review list and prompts
-│   ├── runs/               AutoSynthesis outputs per review and model
+│   ├── runs/               AutoSynthesis outputs per review and model (Cochrane study set)
+│   ├── runs_end_to_end/    outputs of the fully automatic end-to-end runs (GPT-5.6 Sol)
 │   ├── scripts/            analysis and figure scripts
 │   ├── figures/  results/  outputs (re-created by reproduce.sh)
 │   └── reproduce.sh        runs everything
@@ -169,8 +170,11 @@ All benchmark figures are written to `benchmark/figures/` by the scripts in `ben
 | `unitfree_breakdown_year_topic_025.pdf` | Unit-free agreement by publication year and topic | `generate_topic_breakdown.py` |
 | `funnel_flow_gpt.pdf` | Papers per pipeline stage | `generate_funnel_flow.py` |
 | `sensitivity_pooling_models.pdf` | Share of reviews within ±0.20 and ±0.05 of Cochrane under five pooling models | `sensitivity_pooling_models.py` |
-| `venn_search_vs_truth_gpt.pdf` | Papers found by the search agent vs the studies included by Cochrane | `generate_venn_search.py` |
+| `venn_search_vs_truth_gpt.pdf` | Records found by the search (keyword queries, web search, Cochrane-style PubMed search) vs the studies included by Cochrane | `generate_end_to_end_figures.py` |
+| `end_to_end_agreement_flow.pdf` | End-to-end evaluation: agreement with Cochrane and Cochrane-included studies at each stage | `generate_end_to_end_figures.py` |
+| `end_to_end_concordance.pdf` | End-to-end evaluation: pooled estimates vs Cochrane | `generate_end_to_end_figures.py` |
 | Numbers in the text (agreement counts, direction, significance, CI overlap) | — | `benchmark_metrics.py` → `results/benchmark_summary.json`, `results/benchmark_audit_per_review.csv` |
+| Numbers of the end-to-end evaluation (search recall, study flow, agreement in both settings) | — | `end_to_end_metrics.py` → `results/end_to_end_summary.json` |
 | Case-study figures (forest, funnel, cumulative, heterogeneity, PRISMA, risk of bias) | — | Produced by AutoSynthesis itself; saved in `case_studies/<review>/figures/` |
 
 ---
@@ -190,6 +194,8 @@ The language models do not calculate the statistics. Pooling, heterogeneity and 
 
 * **Pooling model**, chosen in the web app's *Pooling model* menu or named in the question: fixed effect; random effects with any of metafor's τ² estimators (REML, DerSimonian–Laird, ML, Hedges, Hunter–Schmidt, Sidik–Jonkman, Paule–Mandel, empirical Bayes); or unrestricted weighted least squares (UWLS; Stanley & Doucouliagos 2015). The default is random effects with REML.
 * **Publication bias and small-study effects**: Egger's regression test, Begg's rank test, trim-and-fill, and PET-PEESE (Stanley & Doucouliagos 2014), next to the funnel plot.
+
+The search has two optional, more exhaustive parts. **Exhaustive search** (checkbox in the web app, or `DEEP_PUBMED_SEARCH=1`) adds a Cochrane-style PubMed search ([`app/utils/deep_pubmed_search.py`](app/utils/deep_pubmed_search.py)): the LLM writes one sensitive query (population AND intervention AND the Cochrane RCT filter, with MeSH terms and synonyms), all its records (up to 20,000) are screened by title and abstract, and at most 100 full texts are read. **Embase** ([`app/utils/embase_search.py`](app/utils/embase_search.py)) runs the same kind of query in embase.com syntax through the Elsevier Embase API when an Embase API key is given (box in the web app, or `EMBASE_API_KEY`); the key is used only for that run and is not stored. Embase needs a subscription and was not used in the benchmark.
 
 ---
 

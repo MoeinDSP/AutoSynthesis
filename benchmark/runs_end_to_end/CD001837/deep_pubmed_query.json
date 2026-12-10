@@ -1,0 +1,25 @@
+{
+  "query": "((\"Smoking\"[Mesh] OR \"Tobacco Use Disorder\"[Mesh] OR \"Smokers\"[Mesh] OR \"Smoking Cessation\"[Mesh] OR smok*[tiab] OR cigarette*[tiab] OR tobacco*[tiab] OR \"nicotine depend*\"[tiab] OR \"nicotine addict*\"[tiab] OR \"nicotine use*\"[tiab]) AND (\"Hospitalization\"[Mesh] OR \"Inpatients\"[Mesh] OR \"Patient Admission\"[Mesh] OR \"Patient Discharge\"[Mesh] OR \"Hospitals\"[Mesh] OR hospital*[tiab] OR inpatient*[tiab] OR \"in-patient*\"[tiab] OR \"in patient*\"[tiab] OR admitt*[tiab] OR admission*[tiab] OR discharge*[tiab] OR ward*[tiab] OR \"acute care\"[tiab] OR \"coronary care\"[tiab] OR \"coronary care unit*\"[tiab] OR \"cardiac care unit*\"[tiab] OR \"intensive care unit*\"[tiab] OR ICU[tiab])) AND (\"Bupropion\"[Mesh] OR bupropion*[tiab] OR buproprion*[tiab] OR amfebutamone*[tiab] OR Wellbutrin*[tiab] OR Zyban*[tiab] OR Aplenzin*[tiab] OR Forfivo*[tiab] OR Budeprion*[tiab] OR Elontril*[tiab] OR Voxra*[tiab] OR Zyntabac*[tiab]) AND ((randomized controlled trial[pt] OR controlled clinical trial[pt] OR randomized[tiab] OR placebo[tiab] OR drug therapy[sh] OR randomly[tiab] OR trial[tiab] OR groups[tiab]) NOT (animals[mh] NOT humans[mh]))",
+  "count": 219,
+  "not_found": [],
+  "blocks": {
+    "population": "((\"Smoking\"[Mesh] OR \"Tobacco Use Disorder\"[Mesh] OR \"Smokers\"[Mesh] OR \"Smoking Cessation\"[Mesh] OR smok*[tiab] OR cigarette*[tiab] OR tobacco*[tiab] OR \"nicotine depend*\"[tiab] OR \"nicotine addict*\"[tiab] OR \"nicotine use*\"[tiab]) AND (\"Hospitalization\"[Mesh] OR \"Inpatients\"[Mesh] OR \"Patient Admission\"[Mesh] OR \"Patient Discharge\"[Mesh] OR \"Hospitals\"[Mesh] OR hospital*[tiab] OR inpatient*[tiab] OR \"in-patient*\"[tiab] OR \"in patient*\"[tiab] OR admitt*[tiab] OR admission*[tiab] OR discharge*[tiab] OR ward*[tiab] OR \"acute care\"[tiab] OR \"coronary care\"[tiab] OR \"coronary care unit*\"[tiab] OR \"cardiac care unit*\"[tiab] OR \"intensive care unit*\"[tiab] OR ICU[tiab]))",
+    "intervention": "(\"Bupropion\"[Mesh] OR bupropion*[tiab] OR buproprion*[tiab] OR amfebutamone*[tiab] OR Wellbutrin*[tiab] OR Zyban*[tiab] OR Aplenzin*[tiab] OR Forfivo*[tiab] OR Budeprion*[tiab] OR Elontril*[tiab] OR Voxra*[tiab] OR Zyntabac*[tiab])",
+    "design": "(randomized controlled trial[pt] OR controlled clinical trial[pt] OR randomized[tiab] OR placebo[tiab] OR drug therapy[sh] OR randomly[tiab] OR trial[tiab] OR groups[tiab]) NOT (animals[mh] NOT humans[mh])"
+  },
+  "notes": "Removed the bupropion development-code phrases and the Quomem and Prexaton brand terms because PubMed reported that they were not found. No outcome, comparator, adult-age, date, or language restrictions were applied. The specified Cochrane sensitivity-maximizing RCT filter is used exactly.",
+  "first_attempt": {
+    "query": "((\"Smoking\"[Mesh] OR \"Tobacco Use Disorder\"[Mesh] OR \"Smokers\"[Mesh] OR \"Smoking Cessation\"[Mesh] OR smok*[tiab] OR cigarette*[tiab] OR tobacco*[tiab] OR \"nicotine depend*\"[tiab] OR \"nicotine addict*\"[tiab] OR \"nicotine use*\"[tiab]) AND (\"Hospitalization\"[Mesh] OR \"Inpatients\"[Mesh] OR \"Patient Admission\"[Mesh] OR \"Patient Discharge\"[Mesh] OR \"Hospitals\"[Mesh] OR hospital*[tiab] OR inpatient*[tiab] OR \"in-patient*\"[tiab] OR \"in patient*\"[tiab] OR admitt*[tiab] OR admission*[tiab] OR discharge*[tiab] OR ward*[tiab] OR \"acute care\"[tiab] OR \"coronary care\"[tiab] OR \"coronary care unit*\"[tiab] OR \"cardiac care unit*\"[tiab] OR \"intensive care unit*\"[tiab] OR ICU[tiab])) AND (\"Bupropion\"[Mesh] OR bupropion*[tiab] OR buproprion*[tiab] OR amfebutamone*[tiab] OR Wellbutrin*[tiab] OR Zyban*[tiab] OR Aplenzin*[tiab] OR Forfivo*[tiab] OR Budeprion*[tiab] OR Elontril*[tiab] OR Voxra*[tiab] OR Quomem*[tiab] OR Zyntabac*[tiab] OR Prexaton*[tiab] OR \"BW 323U66\"[tiab] OR \"BW-323U66\"[tiab] OR \"BW 323 U66\"[tiab]) AND ((randomized controlled trial[pt] OR controlled clinical trial[pt] OR randomized[tiab] OR placebo[tiab] OR drug therapy[sh] OR randomly[tiab] OR trial[tiab] OR groups[tiab]) NOT (animals[mh] NOT humans[mh]))",
+    "count": 219,
+    "not_found": [
+      "\"BW 323U66\"[tiab]",
+      "\"BW-323U66\"[tiab]",
+      "\"BW 323 U66\"[tiab]",
+      "Quomem*",
+      "Prexaton*"
+    ]
+  },
+  "revised": true,
+  "n_fetched": 219,
+  "model": "openai/gpt-5.6-sol"
+}

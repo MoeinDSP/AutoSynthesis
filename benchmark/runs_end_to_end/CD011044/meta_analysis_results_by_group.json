@@ -1,0 +1,47 @@
+[
+  {
+    "outcome_group_key": "overall survival",
+    "outcome_family": "overall survival",
+    "comparison_family": null,
+    "follow_up_timepoint": null,
+    "label": "overall survival",
+    "k": 3,
+    "n_total": 818,
+    "study_ids": [
+      "study_1",
+      "study_2",
+      "study_3"
+    ],
+    "insufficient_data": false,
+    "single_effect_g": null,
+    "result": {
+      "pooled_g": -0.09261742456870843,
+      "pooled_effect": -0.09261742456870843,
+      "pooled_se": 0.07055958235367822,
+      "ci_lower": -0.2309116647461057,
+      "ci_upper": 0.04567681560868882,
+      "z_value": -1.3126129928670185,
+      "p_value": 0.18931338921381877,
+      "tau_squared": 0.0,
+      "tau": 0.0,
+      "i_squared": 0.0,
+      "h_squared": 1.0,
+      "q_statistic": 0.33,
+      "q_df": 2,
+      "q_p_value": 0.8481,
+      "k": 3,
+      "n_total": 818,
+      "method": "REML",
+      "effect_measure": "RR",
+      "computation_scale": "HEDGES_G",
+      "effect_measure_source": "unresolved_fallback",
+      "effect_measure_conflict": "user requested RR, but the paper(s) explicitly report HR -- user request kept as authoritative; only 1/3 row(s) had raw inputs for RR (missing: ['study_2', 'study_3']) -- falling back to Hedges' g pooling for the whole group",
+      "favors_treatment": false
+    },
+    "effect_measure": "RR",
+    "computation_scale": "HEDGES_G",
+    "effect_measure_source": "unresolved_fallback",
+    "effect_measure_conflict": "user requested RR, but the paper(s) explicitly report HR -- user request kept as authoritative; only 1/3 row(s) had raw inputs for RR (missing: ['study_2', 'study_3']) -- falling back to Hedges' g pooling for the whole group",
+    "split_reason": null
+  }
+]

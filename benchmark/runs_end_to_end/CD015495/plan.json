@@ -1,0 +1,38 @@
+{
+  "research_question": "Among people with cancer aged 65 years and older, what is the effect of immune checkpoint inhibitors added to platinum-based chemotherapy, compared with the same or comparable platinum-based chemotherapy alone (with or without placebo), on overall survival at any reported analysis time point? The primary evidence unit is the trial-reported overall-survival hazard ratio for the full age subgroup aged \u226565 years, without imposing a narrower upper age boundary.",
+  "treatment_label": "Immune checkpoint inhibitor plus platinum-based chemotherapy",
+  "control_label": "Platinum-based chemotherapy alone, with or without placebo",
+  "outcome_description": "Overall survival in the full subgroup of participants aged 65 years and older, at any reported survival-analysis time point. Extract each trial's own subgroup hazard ratio and uncertainty directly as log(HR) with SE, or convert a reported HR and 95% CI to log(HR) and SE. Prefer the most mature/latest overall-survival analysis when multiple publications or data cuts report the same trial and same eligible age subgroup, while retaining data-cut timing for sensitivity assessment and avoiding duplicate counting. Pool on the log-hazard-ratio scale and exponentiate for presentation; HR < 1 favors ICI plus chemotherapy.",
+  "positive_direction": "A positive standardized effect direction means better overall survival with ICI plus platinum-based chemotherapy than with chemotherapy alone (equivalently, for the directly pooled hazard ratio, an HR below 1 favors the ICI combination).",
+  "higher_score_is_worse": false,
+  "search_queries": [
+    "immune checkpoint inhibitor platinum chemotherapy randomized trial overall survival age 65",
+    "PD-1 PD-L1 inhibitor platinum chemotherapy controlled trial elderly survival",
+    "checkpoint blockade chemo placebo trial older adults hazard ratio"
+  ],
+  "inclusion_criteria": [
+    "Randomised controlled trials, including individually randomised, cluster-randomised, or cross-over trials where applicable, and quasi-randomised trials comparing an immune checkpoint inhibitor plus platinum-based chemotherapy with platinum-based chemotherapy alone, with or without placebo.",
+    "Participants have cancer, and the trial reports an overall-survival effect estimate for the full subgroup aged 65 years and older without defining a narrower upper-bounded band such as 65\u201374 years; mixed-age trials are eligible when this subgroup estimate is available.",
+    "The report provides a trial-derived overall-survival hazard ratio for the eligible \u226565-year subgroup, with sufficient uncertainty information to obtain log(HR) and its SE, such as a 95% CI. Any cancer type, ICI class, platinum regimen, line of therapy, publication status, language, and survival-analysis time point are eligible."
+  ],
+  "exclusion_criteria": [
+    "Not an original empirical study; systematic reviews, meta-analyses, editorials, opinion pieces, theoretical papers, protocols without results, and narrative reviews are excluded.",
+    "No comparison between immune checkpoint inhibitor plus platinum-based chemotherapy and chemotherapy alone, with or without placebo.",
+    "No quantitative outcome data capable of producing the requested effect size; specifically, no eligible trial-reported overall-survival HR with a 95% CI, log(HR) plus SE, or equivalent uncertainty for the \u226565-year subgroup. Means with SDs, t/F values, proportions, or odds ratios alone are insufficient for this time-to-event target unless they accompany the required hazard-ratio information.",
+    "Completely unrelated to immune checkpoint inhibition, platinum-based chemotherapy, overall survival, or the population aged \u226565 years; estimates only for narrower upper-bounded age categories such as 65\u201374 years are also excluded from this analysis because they belong to the review's separate related analysis."
+  ],
+  "moderators_to_extract": [
+    "Cancer type and stage",
+    "ICI target and agent (PD-1, PD-L1, or CTLA-4)",
+    "Platinum agent and chemotherapy regimen",
+    "Line of therapy and prior treatment status",
+    "Overall-survival data-cut timing or median follow-up duration",
+    "Age-subgroup definition and subgroup sample size"
+  ],
+  "search_start_year": 2010,
+  "effect_size_note": "Use the hazard ratio directly from each trial's own overall-survival analysis for the complete \u226565-year subgroup. Extract log(HR) and SE when reported; otherwise calculate log(HR)=ln(HR) and SE=[ln(upper 95% CI)\u2212ln(lower 95% CI)]/(2\u00d71.96). Do not reconstruct HRs from Kaplan\u2013Meier curves or substitute risks, odds, medians, or mean survival. Use inverse-variance pooling of log(HR), with results exponentiated to HRs. Identify companion publications and trial registrations to prevent duplicate trial/data-cut inclusion. Assess heterogeneity with tau\u00b2 and I\u00b2, use a random-effects primary model with a fixed-effect sensitivity analysis, examine influence/leave-one-out analyses when feasible, and assess small-study effects only when enough independent trials are available. Follow PRISMA 2020 with database and registry searches, duplicate screening and extraction, a documented flow diagram and exclusion log, trial-level risk-of-bias assessment using RoB 2, and certainty assessment using GRADE.",
+  "target_effect_measure": "HR",
+  "methodology_effect_measure_hint": null,
+  "split_by_timepoint": false,
+  "single_outcome_target": "overall survival"
+}

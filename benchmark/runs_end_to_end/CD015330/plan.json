@@ -1,0 +1,38 @@
+{
+  "research_question": "Among adolescents aged approximately 12\u201318 years, what is the short-term effect of combined dietary and physical activity programmes delivered in school, community, or family settings, compared with no intervention, usual curriculum, or usual care, on BMI in kg/m\u00b2 at the first assessment after the intervention ends and no more than 12 months post-intervention?",
+  "treatment_label": "Combined dietary and physical activity intervention (school-based, community-based, or family-based programme containing both components)",
+  "control_label": "Concurrent control condition (no intervention, usual curriculum, or usual care)",
+  "outcome_description": "Body mass index measured in kg/m\u00b2 at the first assessment after the intervention ended, provided that assessment occurred no more than 12 months after intervention completion. Extract a directly reported adjusted or unadjusted between-group difference preferentially; otherwise derive the intervention-minus-control difference from arm-level endpoint means or change scores. Exclude BMI z-scores, BMI percentiles, waist circumference, body fat, dietary intake, physical activity, and all other outcomes.",
+  "positive_direction": "For benefit-oriented standardized coding, a positive effect would mean lower BMI with the combined intervention than with control. For the user-requested raw MD reported as intervention minus control, however, benefit is represented by MD < 0, while MD > 0 means higher BMI with intervention and favours control.",
+  "higher_score_is_worse": true,
+  "search_queries": [
+    "adolescent combined diet physical activity intervention controlled BMI trial",
+    "school community family nutrition exercise programme adolescent BMI comparison",
+    "adolescent obesity prevention diet physical activity controlled quantitative BMI outcome"
+  ],
+  "inclusion_criteria": [
+    "Original controlled studies evaluating a programme with both dietary and physical activity components against a concurrent no-intervention, usual-curriculum, or usual-care control; eligible designs are randomised controlled studies (including individual, cluster, and cross-over designs where usable) and non-randomised controlled studies with a concurrent control group.",
+    "Participants are predominantly adolescents, approximately 12\u201318 years old; studies with overlapping age ranges or relevant school grades are eligible when most participants are adolescents (for example, ages 10\u201318 or grades 7\u201312).",
+    "The study reports quantitative BMI in kg/m\u00b2 for the first post-intervention assessment occurring up to 12 months after programme completion, with sufficient information to report or derive an intervention-minus-control mean difference and its standard error."
+  ],
+  "exclusion_criteria": [
+    "Not an original empirical study: systematic reviews, meta-analyses, editorials, opinion pieces, protocols without results, and theoretical papers are excluded.",
+    "No comparison between an eligible combined intervention and a concurrent control condition, including uncontrolled before-after studies; diet-only and physical-activity-only interventions are also excluded.",
+    "No quantitative BMI-in-kg/m\u00b2 outcome data capable of producing an effect size and uncertainty estimate (for example, a direct difference with SE/CI/p-value, arm means with SDs and sample sizes, t/F statistics, proportions, or odds ratios as applicable); studies reporting only model-predicted or adjusted arm means are excluded if their difference can be calculated but no SE can be derived.",
+    "Completely unrelated to combined dietary and physical activity interventions for adolescent BMI, or reporting only ineligible outcomes such as BMI z-scores, BMI percentiles, waist circumference, body fat, dietary intake, or physical activity."
+  ],
+  "moderators_to_extract": [
+    "study design and allocation method (individual RCT, cluster RCT, or non-randomised concurrent-control study)",
+    "delivery setting (school, community, family, or mixed)",
+    "participant age range and mean age",
+    "intervention duration and time from intervention completion to BMI assessment",
+    "baseline weight-status eligibility (universal population versus overweight/obesity-targeted)",
+    "BMI estimate type and adjustment (direct adjusted difference, direct unadjusted difference, endpoint means, or change scores)"
+  ],
+  "search_start_year": 1970,
+  "effect_size_note": "Pool mean differences in BMI (kg/m\u00b2) using a random-effects model, with every raw estimate oriented as intervention minus control; therefore MD < 0 favours intervention and MD > 0 favours control. Use the first assessment after intervention completion, no later than 12 months post-intervention, and do not create separate follow-up strata. Prefer a directly reported adjusted or unadjusted between-group difference. Use its reported SE, or derive SE from a two-sided 95% CI as (upper limit \u2212 lower limit)/3.92; where feasible, derive SE from the reported p-value and relevant sample size/degrees of freedom, documenting the test distribution and calculation. If no direct difference is available, calculate MD from endpoint means, SDs, and analysed n per arm, or from mean changes and change-score SDs. If BMI-specific analysed n is missing, substitute randomised or enrolled n per arm and flag this substitution; group sizes must never be left blank. If only adjusted/model-predicted arm means are given, subtract control from intervention and include only if an SE for that contrast can be obtained. For multi-arm studies, combine all eligible diet-plus-activity arms using standard Cochrane formulas where possible, or use the prespecified/main eligible intervention arm, ensuring that the shared control is used only once. For cluster designs, use cluster-adjusted estimates where reported; otherwise adjust the effective sample size using a reported or defensibly imputed intracluster correlation coefficient and assess the imputation in sensitivity analysis. Estimate between-study variance and report the pooled MD with 95% CI, tau\u00b2, and I\u00b2; conduct sensitivity analyses by study design, adjustment status, substituted sample size, ICC imputation, and risk of bias. Assess risk of bias with RoB 2 for randomised studies (including the cluster extension where relevant) and ROBINS-I for non-randomised studies. Follow PRISMA 2020 for duplicate screening, full-text exclusion reasons, study flow, data extraction, synthesis reporting, and certainty assessment; assess publication bias by funnel plot and an appropriate small-study-effects test only when there are enough studies (typically at least 10), and rate certainty using GRADE.",
+  "target_effect_measure": "MD",
+  "methodology_effect_measure_hint": null,
+  "split_by_timepoint": false,
+  "single_outcome_target": "BMI in kg/m\u00b2"
+}

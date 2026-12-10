@@ -22,6 +22,7 @@ def _initial_graph_state(
     output_dir: str,
     paper_files: Optional[List[str]] = None,
     pooling_model: Optional[str] = None,
+    exhaustive_search: bool = False,
 ) -> dict:
     if paper_files:
         mode = "manual"
@@ -33,6 +34,7 @@ def _initial_graph_state(
         "paper_files":   paper_files or [],
         "output_dir":    output_dir,
         "pooling_model": pooling_model,   # dashboard drop-down; None = prompt/default (see plan_node)
+        "exhaustive_search": bool(exhaustive_search),   # dashboard opt-in deep PubMed search
         "plan":          None,
         "papers_eligible": [],
         "study_maps":    {},
@@ -129,6 +131,7 @@ class MetaAnalysisOrchestrator:
         user_prompt: str,
         paper_files: Optional[List[str]] = None,
         pooling_model: Optional[str] = None,
+        exhaustive_search: bool = False,
     ) -> PipelineState:
         """Run the full pipeline via LangGraph StateGraph."""
         from pipeline_graph import build_graph, GraphState
@@ -146,7 +149,7 @@ class MetaAnalysisOrchestrator:
 
         graph = build_graph()
         initial: GraphState = _initial_graph_state(
-            user_prompt, self.output_dir, paper_files, pooling_model
+            user_prompt, self.output_dir, paper_files, pooling_model, exhaustive_search
         )
 
         result = graph.invoke(initial)
@@ -164,6 +167,7 @@ class MetaAnalysisOrchestrator:
         user_prompt: str,
         paper_files: Optional[List[str]] = None,
         pooling_model: Optional[str] = None,
+        exhaustive_search: bool = False,
     ) -> dict:
         """Run search mode through eligibility and write paper_tracking.csv."""
         from pipeline_graph import build_graph, GraphState
@@ -178,7 +182,7 @@ class MetaAnalysisOrchestrator:
 
         graph = build_graph(stop_after_eligibility=True)
         initial: GraphState = _initial_graph_state(
-            user_prompt, self.output_dir, paper_files, pooling_model
+            user_prompt, self.output_dir, paper_files, pooling_model, exhaustive_search
         )
         result = graph.invoke(initial)
         if result.get("errors"):
@@ -192,6 +196,7 @@ class MetaAnalysisOrchestrator:
         user_prompt: str,
         paper_files: Optional[List[str]] = None,
         pooling_model: Optional[str] = None,
+        exhaustive_search: bool = False,
     ) -> dict:
         """Run search mode through the search agent and pause there, so the
         user can decline found papers and add further PDFs before full-text
@@ -205,7 +210,7 @@ class MetaAnalysisOrchestrator:
 
         graph = build_graph(stop_after_search=True)
         initial: GraphState = _initial_graph_state(
-            user_prompt, self.output_dir, paper_files, pooling_model
+            user_prompt, self.output_dir, paper_files, pooling_model, exhaustive_search
         )
         result = graph.invoke(initial)
         if result.get("errors"):
@@ -248,6 +253,7 @@ class MetaAnalysisOrchestrator:
         user_prompt: str,
         paper_files: Optional[List[str]] = None,
         pooling_model: Optional[str] = None,
+        exhaustive_search: bool = False,
     ) -> dict:
         """Run search mode through full-text fetch and pause there.
 
@@ -267,7 +273,7 @@ class MetaAnalysisOrchestrator:
 
         graph = build_graph(stop_after_fulltext=True)
         initial: GraphState = _initial_graph_state(
-            user_prompt, self.output_dir, paper_files, pooling_model
+            user_prompt, self.output_dir, paper_files, pooling_model, exhaustive_search
         )
         result = graph.invoke(initial)
         if result.get("errors"):

@@ -1,0 +1,38 @@
+{
+  "research_question": "Among children with steroid-sensitive nephrotic syndrome, what is the effect of rituximab compared with tacrolimus on the risk of relapse by 12 months?",
+  "treatment_label": "Rituximab",
+  "control_label": "Tacrolimus",
+  "outcome_description": "Relapse of steroid-sensitive nephrotic syndrome by 12 months, analyzed as a dichotomous outcome using each trial's reported number of children with at least one relapse and the total randomized in each arm. Pool Risk Ratios on an intention-to-treat denominator where data permit; RR < 1 favors rituximab.",
+  "positive_direction": "For standardized directional coding, a positive effect means fewer relapses by 12 months with rituximab than with tacrolimus (i.e., benefit favors rituximab); for the requested Risk Ratio itself, values below 1 indicate this benefit.",
+  "higher_score_is_worse": true,
+  "search_queries": [
+    "rituximab tacrolimus childhood steroid-sensitive nephrotic syndrome trial relapse",
+    "rituximab versus tacrolimus pediatric nephrotic syndrome randomized controlled relapse",
+    "anti-CD20 tacrolimus children steroid dependent frequently relapsing nephrotic syndrome trial"
+  ],
+  "inclusion_criteria": [
+    "Randomized controlled trials (including individually randomized, cluster-randomized, or cross-over trials with usable period-specific data) and quasi-randomized trials directly comparing rituximab with tacrolimus.",
+    "Children or predominantly pediatric populations with steroid-sensitive nephrotic syndrome, including frequently relapsing or steroid-dependent disease.",
+    "Reports quantitative relapse data by 12 months, or data obtainable from authors or trial materials, including relapse events and total randomized per treatment arm."
+  ],
+  "exclusion_criteria": [
+    "Not an original empirical study; systematic reviews, meta-analyses, editorials, opinion pieces, protocols without results, and theoretical papers are excluded.",
+    "No direct comparison between rituximab and a tacrolimus control condition.",
+    "No quantitative outcome data that can produce an effect size; studies lacking usable event counts and randomized totals, proportions, odds ratios, or other convertible statistics are excluded.",
+    "Completely unrelated to rituximab, tacrolimus, pediatric steroid-sensitive nephrotic syndrome, or relapse."
+  ],
+  "moderators_to_extract": [
+    "Steroid-sensitive nephrotic syndrome subtype (frequently relapsing versus steroid-dependent)",
+    "Rituximab dose, number of infusions, and retreatment strategy",
+    "Tacrolimus dose, target trough concentration, and treatment duration",
+    "Participant age and baseline disease duration",
+    "Concomitant corticosteroid or other immunosuppressive regimen",
+    "Risk-of-bias domains and randomization method"
+  ],
+  "search_start_year": 1997,
+  "effect_size_note": "Pool trial-level Risk Ratios with 95% confidence intervals from relapse events by 12 months and total randomized per arm. Use randomized denominators consistent with intention-to-treat; document missing outcome data and assumptions. For zero-event cells, use the prespecified RR-compatible continuity-correction approach; double-zero studies do not contribute to the conventional pooled RR but should be retained and described. Assess heterogeneity and perform sensitivity analyses by risk of bias and analytic assumptions when enough trials are available.",
+  "target_effect_measure": "RR",
+  "methodology_effect_measure_hint": null,
+  "split_by_timepoint": false,
+  "single_outcome_target": "relapse by 12 months"
+}

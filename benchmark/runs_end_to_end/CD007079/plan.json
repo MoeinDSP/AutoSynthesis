@@ -1,0 +1,38 @@
+{
+  "research_question": "Among pregnant participants, what is the effect of high-dose calcium supplementation, compared with placebo or no treatment, on preterm birth before 37 completed weeks of gestation in the dose-stratified high-dose subgroup, using trial-level preterm-birth events and total randomized per arm?",
+  "treatment_label": "High-dose calcium supplementation during pregnancy (the review-defined high-dose category, commonly at least 1 g/day of elemental calcium)",
+  "control_label": "Placebo or no calcium treatment",
+  "outcome_description": "Dichotomous incidence of preterm birth before 37 completed weeks of gestation, restricted to the dose-stratified high-dose calcium analysis. For each eligible trial, extract the number of participants with preterm birth and the total randomized in each arm; pool Risk Ratios on an intention-to-treat denominator where reported. Trials with zero preterm-birth events in both arms are not estimable and will be excluded from the pooled estimate. Do not combine this with the non-dose-stratified outcome or with analyses stratified by when calcium supplementation was started.",
+  "positive_direction": "For standardized direction coding, a positive effect means that high-dose calcium supplementation is beneficial by reducing preterm birth before 37 weeks relative to placebo or no treatment; for the requested Risk Ratio, RR below 1 favors high-dose calcium.",
+  "higher_score_is_worse": true,
+  "search_queries": [
+    "high-dose calcium supplementation pregnancy preterm birth randomized trial",
+    "calcium pregnancy preterm delivery placebo controlled trial",
+    "antenatal calcium supplementation birth before 37 weeks trial"
+  ],
+  "inclusion_criteria": [
+    "Randomized controlled trials (individually randomized, cluster-randomized, or cross-over where applicable) and quasi-randomized trials comparing assignable high-dose calcium supplementation in pregnancy with placebo or no treatment.",
+    "Pregnant participants receiving calcium in the review's prespecified dose-stratified high-dose category, with a concurrent placebo or no-treatment control group.",
+    "Reports preterm birth before 37 completed weeks for the high-dose subgroup and provides, or permits derivation of, preterm-birth event counts and total randomized per arm."
+  ],
+  "exclusion_criteria": [
+    "Not an original empirical study; systematic reviews, meta-analyses, editorials, opinion pieces, protocols without results, and theoretical papers are excluded.",
+    "No comparison between high-dose calcium supplementation and a placebo or no-treatment control condition.",
+    "No quantitative outcome data capable of producing the requested effect size, specifically preterm-birth events and randomized totals per arm (including double-zero trials, which are retained descriptively but treated as not estimable and excluded from pooling).",
+    "Completely unrelated to antenatal high-dose calcium supplementation and preterm birth before 37 weeks, or reports only the non-dose-stratified or timing-stratified version of the outcome without separable high-dose data."
+  ],
+  "moderators_to_extract": [
+    "Elemental calcium dose (mg/day) within the high-dose category",
+    "Baseline dietary calcium intake or population calcium-intake category",
+    "Gestational age at supplementation initiation",
+    "Type of control (placebo versus no treatment)",
+    "Randomization unit and study design (individual, cluster, or quasi-randomized)",
+    "Participant preterm-birth risk profile or relevant co-interventions"
+  ],
+  "search_start_year": 1960,
+  "effect_size_note": "Pool trial-specific Risk Ratios using reported preterm-birth events and total randomized per arm. Apply the trial's randomized denominator where available. Double-zero trials are not estimable and must be excluded from pooling. Keep this dose-stratified high-dose outcome analytically separate from both the non-dose-stratified outcome and the timing-stratified ('started to take calcium') analysis.",
+  "target_effect_measure": "RR",
+  "methodology_effect_measure_hint": null,
+  "split_by_timepoint": false,
+  "single_outcome_target": "preterm birth before 37 weeks"
+}

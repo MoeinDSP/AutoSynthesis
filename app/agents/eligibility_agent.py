@@ -12,6 +12,8 @@ from pipeline_graph import _all_tool_args, GraphState
 
 logger = logging.getLogger(__name__)
 
+_MAX_FULL_TEXT_CHARS = 100_000
+
 @tool
 def eligibility_decision(
     paper_id: str,
@@ -72,8 +74,10 @@ def eligibility_node(state: GraphState) -> dict:
     decisions: Dict[str, Dict] = {}
     for paper in papers:
         logger.info(f"[Eligibility] Assessing: {paper.id} — {paper.title[:60]}")
+        # Same cap as the extractor (statistical_result_extractor_agent._MAX_CHARS): a parsed
+        # book or report can run to millions of characters, far beyond the model's context.
         full_text_section = (
-            f"\n\nFull text excerpt:\n{paper.full_text}"
+            f"\n\nFull text excerpt:\n{paper.full_text[:_MAX_FULL_TEXT_CHARS]}"
             if paper.full_text
             else "\n\n[Full text not available — assess from abstract only. When in doubt, INCLUDE.]"
         )
@@ -86,7 +90,11 @@ def eligibility_node(state: GraphState) -> dict:
             "Assess this paper against all inclusion criteria and call `eligibility_decision` "
             "with your decision and a short reason."
         )
-        result = agent.invoke({"messages": [("user", user_msg)]})
+        try:
+            result = agent.invoke({"messages": [("user", user_msg)]})
+        except Exception as exc:  # provider/context error: keep the paper (fail open) instead of failing the run
+            logger.warning(f"[Eligibility] {paper.id}: assessment failed ({exc}); kept for extraction.")
+            continue
         for d in _all_tool_args(result["messages"], "eligibility_decision"):
             d_paper_id = d.get("paper_id")
             if d_paper_id is None or d.get("decision") is None:

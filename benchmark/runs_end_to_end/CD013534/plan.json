@@ -1,0 +1,38 @@
+{
+  "research_question": "Among infants aged 12 months or younger at initiation, what is the effect of prophylactic skin care interventions, including emollients, moisturizers, oils, or structured skin-care regimens, compared with standard skin care or no skin-care intervention, on the risk of developing eczema between 1 and 3 years of age?",
+  "treatment_label": "Skin care intervention applied during infancy (e.g., emollient, moisturizer, oil, or structured skin-care regimen)",
+  "control_label": "Standard skin care or no skin-care intervention",
+  "outcome_description": "Incident eczema (including atopic eczema/atopic dermatitis as defined by study authors or validated diagnostic criteria) assessed when children are 1 to 3 years old; extract the number developing eczema and the number assessed in each group and pool the intervention-versus-control risk ratio. Where a study reports multiple eligible assessments without independent participant groups, use a prespecified single assessment\u2014prefer the assessment closest to 2 years, or otherwise the longest follow-up within the 1-to-3-year window\u2014to avoid double counting.",
+  "positive_direction": "A positive standardized effect direction means that skin care during infancy favors prevention, corresponding to a lower risk of developing eczema in the intervention group than in the control group; for the requested risk ratio, RR < 1 favors the skin care intervention.",
+  "higher_score_is_worse": true,
+  "search_queries": [
+    "infant emollient eczema prevention randomized trial",
+    "neonatal skin care atopic dermatitis controlled trial",
+    "baby moisturizer eczema incidence comparison"
+  ],
+  "inclusion_criteria": [
+    "Infants aged 12 months or younger when the intervention begins, receiving a prophylactic topical skin-care intervention such as an emollient, moisturizer, oil, bathing regimen, or multicomponent skin-care program, compared with standard skin care or no skin-care intervention.",
+    "Randomized controlled trials (individually randomized, cluster-randomized, or cross-over where eligible parallel-period data are available) and quasi-randomized trials.",
+    "Reports a quantitative measure of incident eczema, atopic eczema, or atopic dermatitis assessed at any age from 1 through 3 years, with data sufficient or potentially obtainable for an intervention-versus-control effect estimate."
+  ],
+  "exclusion_criteria": [
+    "Not an original empirical study; systematic reviews, meta-analyses, editorials, opinion pieces, protocols without results, and theoretical papers are excluded.",
+    "No comparison between a skin-care treatment condition and standard skin care or a no-intervention control condition.",
+    "No quantitative outcome data that can produce an effect size; usable event counts/proportions, means with standard deviations, t/F values, odds ratios, risk ratios, or equivalent data are required.",
+    "Completely unrelated to prophylactic infant skin care or development of eczema during early childhood."
+  ],
+  "moderators_to_extract": [
+    "Type and composition of skin-care intervention (emollient/moisturizer, oil, bathing regimen, or multicomponent care)",
+    "Infant eczema-risk status (general population versus high familial/genetic risk)",
+    "Age at intervention initiation and intervention duration",
+    "Adherence or frequency of application",
+    "Eczema diagnostic method (validated criteria, clinician diagnosis, or parent report)",
+    "Follow-up age within the 1-to-3-year window"
+  ],
+  "search_start_year": 1990,
+  "effect_size_note": "Pool dichotomous eczema incidence as risk ratios with 95% confidence intervals, oriented so RR below 1 indicates reduced eczema risk with the intervention. Use intention-to-treat data where available; account for cluster randomization using appropriately adjusted estimates or effective sample sizes, and use one eligible follow-up per participant sample to prevent double counting.",
+  "target_effect_measure": "RR",
+  "methodology_effect_measure_hint": null,
+  "split_by_timepoint": false,
+  "single_outcome_target": "incident eczema"
+}

@@ -981,7 +981,10 @@ def search_central(query: str, max_results: int = 50, start_year: int = 2020) ->
 def search_embase(query: str, max_results: int = 50, start_year: int = 2020) -> List[Dict]:
     """Placeholder -- Embase's API is a separate, paid entitlement from
     Elsevier's free academic tier (confirmed), distinct from the Scopus
-    access ELSEVIER_API_KEY already grants."""
+    access ELSEVIER_API_KEY already grants. The per-query keyword search
+    stays off; with an Embase API key, the search agent instead runs one
+    Cochrane-style Embase query and takes all its records
+    (utils/embase_search.py)."""
     logger.warning(
         "[Embase] Not implemented -- Embase API requires a separate paid Elsevier "
         "entitlement, not covered by ELSEVIER_API_KEY. Use utils/manual_import.py "
@@ -1251,8 +1254,8 @@ SOURCE_REGISTRY: Dict[str, SourceSpec] = {
                                       "Free public API v2, no key. Trial-registry source, not a paper database -- see search_clinicaltrials_gov()'s docstring."),
     "central":          SourceSpec("central", search_central, "unavailable", ["COCHRANE_API_KEY (role unconfirmed for CENTRAL specifically)"],
                                     "No confirmed CENTRAL/Cochrane API access or documentation. Use manual import."),
-    "embase":           SourceSpec("embase", search_embase, "unavailable", ["EMBASE_API_KEY (does not exist yet)"],
-                                    "Confirmed: Embase API is a separate paid Elsevier entitlement, not covered by ELSEVIER_API_KEY. Use manual import."),
+    "embase":           SourceSpec("embase", search_embase, "unavailable", ["EMBASE_API_KEY"],
+                                    "Embase API is a separate paid Elsevier entitlement, not covered by ELSEVIER_API_KEY. With a key (dashboard box or EMBASE_API_KEY) the search agent runs one Cochrane-style Embase query (utils/embase_search.py); otherwise use manual import."),
     "cinahl":           SourceSpec("cinahl", search_cinahl, "unavailable", ["EBSCO_API_KEY (does not exist yet)"],
                                     "No confirmed EBSCO/CINAHL API access. Use manual import."),
     "ictrp":            SourceSpec("ictrp", None, "unavailable", [],

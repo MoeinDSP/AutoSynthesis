@@ -1,0 +1,38 @@
+{
+  "research_question": "Among adults with major depressive disorder, depressive symptoms, or depression occurring in a medical or neurological condition, what is the end-of-treatment effect of oral omega-3 polyunsaturated fatty acid supplementation (EPA, DHA, or EPA+DHA) versus placebo on quality of life?",
+  "treatment_label": "Oral omega-3 (n-3) PUFA supplementation containing EPA, DHA, or EPA+DHA",
+  "control_label": "Placebo",
+  "outcome_description": "Quality of life at the end of treatment, using one measure per trial and preferentially the total or overall quality-of-life score. Extract the end-of-treatment mean, SD, and n for each arm. Orient all instruments so higher raw scores indicate better quality of life, reversing signs where higher scores originally indicate worse quality of life. Convert SEs to SDs where necessary. Do not pool depression severity, treatment response, attrition/dropouts, or adverse events.",
+  "positive_direction": "Under the user-specified effect coding, a positive Hedges' g means quality of life is better with placebo (and therefore worse with omega-3); a negative Hedges' g means better quality of life with omega-3 and favours omega-3.",
+  "higher_score_is_worse": false,
+  "search_queries": [
+    "omega-3 EPA DHA depression placebo randomized quality of life trial",
+    "n-3 PUFA depressive symptoms placebo controlled quality of life outcome",
+    "fish oil supplementation depression randomized placebo quality of life"
+  ],
+  "inclusion_criteria": [
+    "Randomised, placebo-controlled trials, including individually randomised, cluster-randomised, cross-over, and quasi-randomised placebo-controlled trials, that compare oral EPA, DHA, or an EPA+DHA supplement with placebo; for cross-over trials, include data only where an appropriate paired analysis or usable first-period data are available.",
+    "Adults aged 18 years or older with major depressive disorder, clinically relevant depressive symptoms, or depression in the context of a medical or neurological condition.",
+    "Reports an end-of-treatment quantitative quality-of-life measure for omega-3 and placebo groups, with sufficient information to calculate a standardised mean difference or information obtainable from the authors."
+  ],
+  "exclusion_criteria": [
+    "Not an original empirical study: systematic reviews, meta-analyses, editorials, opinion pieces, protocols without results, and theoretical papers are excluded.",
+    "No comparison between an eligible omega-3 treatment condition and a placebo control condition.",
+    "No quantitative quality-of-life outcome data capable of producing an effect size; usable means and SDs, convertible SEs, t/F statistics, or other sufficient summary data are required.",
+    "Completely unrelated to omega-3 supplementation, adult depression, or quality of life; also exclude studies reporting only depression severity, response, dropouts, or adverse events without a quality-of-life outcome."
+  ],
+  "moderators_to_extract": [
+    "Omega-3 formulation and EPA:DHA composition (EPA only, DHA only, or combination)",
+    "Daily EPA and DHA dose",
+    "Treatment duration",
+    "Depression population (major depressive disorder, depressive symptoms, medical-condition-related depression, or neurological-condition-related depression)",
+    "Quality-of-life instrument and domain/total-score status",
+    "Risk-of-bias features and randomisation design"
+  ],
+  "search_start_year": 1990,
+  "effect_size_note": "Pool standardised mean differences using Hedges' g under a random-effects model. Calculate the effect as omega-3 minus placebo after orienting every quality-of-life scale so higher scores mean better quality of life, then multiply by -1 so that g < 0 indicates better quality of life with omega-3 and g > 0 favours placebo, exactly as requested. Use one quality-of-life measure per trial, preferring the total or overall score. Extract end-of-treatment mean, SD, and n per arm; convert SE to SD using SD = SE \u00d7 sqrt(n). If a trial has multiple eligible omega-3 arms or distinct eligible patient groups sharing one placebo group, enter each comparison as a separate row and divide the shared placebo n equally across comparisons while retaining its mean and SD. Use a random-effects model, report 95% confidence intervals, tau-squared, I-squared, and prediction intervals where estimable, and assess small-study effects when there are enough studies. Follow PRISMA 2020 for searching, screening, duplicate removal, exclusion documentation, data extraction, risk-of-bias assessment, synthesis, and flow reporting.",
+  "target_effect_measure": "SMD",
+  "methodology_effect_measure_hint": null,
+  "split_by_timepoint": false,
+  "single_outcome_target": "quality of life"
+}

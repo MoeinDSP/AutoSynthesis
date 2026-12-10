@@ -1,0 +1,47 @@
+[
+  {
+    "outcome_group_key": "quality of life",
+    "outcome_family": "quality of life",
+    "comparison_family": null,
+    "follow_up_timepoint": "long-term post-intervention (9-12 months)",
+    "label": "quality of life",
+    "k": 3,
+    "n_total": 196,
+    "study_ids": [
+      "study_1",
+      "study_4",
+      "study_5"
+    ],
+    "insufficient_data": false,
+    "single_effect_g": null,
+    "result": {
+      "pooled_g": 0.30773205051988134,
+      "pooled_effect": 0.30773205051988134,
+      "pooled_se": 0.14390407997972454,
+      "ci_lower": 0.025685236531249822,
+      "ci_upper": 0.5897788645085129,
+      "z_value": 2.138452575932798,
+      "p_value": 0.03248002922535882,
+      "tau_squared": 0.0,
+      "tau": 0.0,
+      "i_squared": 0.0,
+      "h_squared": 1.0,
+      "q_statistic": 0.744,
+      "q_df": 2,
+      "q_p_value": 0.6893,
+      "k": 3,
+      "n_total": 196,
+      "method": "REML",
+      "effect_measure": "SMD",
+      "computation_scale": "SMD",
+      "effect_measure_source": "explicit_user_request",
+      "effect_measure_conflict": "user requested SMD, but the paper(s) explicitly report MD -- user request kept as authoritative",
+      "favors_treatment": true
+    },
+    "effect_measure": "SMD",
+    "computation_scale": "SMD",
+    "effect_measure_source": "explicit_user_request",
+    "effect_measure_conflict": "user requested SMD, but the paper(s) explicitly report MD -- user request kept as authoritative",
+    "split_reason": null
+  }
+]

@@ -1,0 +1,80 @@
+{
+ "all_evidence": {
+  "reviews_standardized": 76,
+  "with_pooled_estimate": 58,
+  "no_pooled_estimate": 18,
+  "within_0.20": 34,
+  "within_0.20_pct": 44.7,
+  "within_0.20_ci": [
+   34.1,
+   55.9
+  ],
+  "within_0.05": 15,
+  "within_0.05_pct": 19.7,
+  "within_0.05_ci": [
+   12.3,
+   30.0
+  ],
+  "beyond_0.20": 24,
+  "pearson_r": 0.83,
+  "unit_free_reproduced_of_100": 35
+ },
+ "cochrane_search_date": {
+  "reviews_standardized": 76,
+  "with_pooled_estimate": 53,
+  "no_pooled_estimate": 23,
+  "within_0.20": 30,
+  "within_0.20_pct": 39.5,
+  "within_0.20_ci": [
+   29.2,
+   50.7
+  ],
+  "within_0.05": 16,
+  "within_0.05_pct": 21.1,
+  "within_0.05_ci": [
+   13.4,
+   31.5
+  ],
+  "beyond_0.20": 23,
+  "pearson_r": 0.83,
+  "unit_free_reproduced_of_100": 28
+ },
+ "search": {
+  "records": 465229,
+  "records_median_per_review": 1261.5,
+  "records_range": [
+   48,
+   20020
+  ],
+  "cochrane_review_itself_removed": 112,
+  "reviews_where_review_itself_found": 97,
+  "cochrane_studies": 863,
+  "found": 779,
+  "recall_pct": 90.3,
+  "recall_ci": [
+   88.1,
+   92.1
+  ]
+ },
+ "study_flow": {
+  "funnel": {
+   "Included by Cochrane": 863,
+   "Found by search": 779,
+   "Passed title/abstract": 710,
+   "Full text obtained": 392,
+   "Eligible": 359,
+   "Statistics extracted": 278,
+   "Effect size computed (pooled)": 169
+  },
+  "lost_per_stage": {
+   "Not found": 84,
+   "Screening": 69,
+   "Full-Text Fetch": 318,
+   "Eligibility": 33,
+   "Extraction": 81,
+   "Effect Size Computation": 109
+  },
+  "full_text_not_available": 258,
+  "full_text_not_attempted_limit_100": 60
+ }
+}

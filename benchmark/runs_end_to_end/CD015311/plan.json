@@ -1,0 +1,38 @@
+{
+  "research_question": "Among children aged 6\u201359 months receiving treatment for wasting (acute malnutrition, including severe acute malnutrition and moderate acute malnutrition), what is the effect of treatment delivered by lay health workers (community health workers, volunteers, or other non-professional providers), compared with treatment delivered by health professionals in health facilities, on recovery or cure at the end of treatment?",
+  "treatment_label": "Wasting treatment delivered by lay health workers (community health workers, volunteers, or other non-professional providers)",
+  "control_label": "Wasting treatment delivered by health professionals in health facilities",
+  "outcome_description": "Recovery from wasting at the end of treatment, measured as the proportion of children recovered or cured (number cured divided by number treated) using each trial's own definition, such as reaching a weight-for-height or mid-upper-arm-circumference threshold or discharge as cured. Prefer intention-to-treat denominators where available. If several recovery measures are reported, use the whole-programme cure rate rather than a subgroup measure; if only an RR is available, use that estimate. Do not pool improvement from severe wasting, defaulting, death, relapse, weight gain, length of stay, coverage, or any other outcome.",
+  "positive_direction": "A positive treatment effect\u2014equivalently, an RR greater than 1\u2014means that recovery from wasting is more likely when treatment is delivered by lay health workers than when it is delivered by health professionals in health facilities.",
+  "higher_score_is_worse": false,
+  "search_queries": [
+    "child acute malnutrition community health worker treatment recovery trial",
+    "wasting treatment lay health worker facility professional controlled comparison",
+    "severe moderate acute malnutrition community volunteer cure quantitative study"
+  ],
+  "inclusion_criteria": [
+    "Children aged 6\u201359 months treated for wasting or acute malnutrition, including severe acute malnutrition and moderate acute malnutrition.",
+    "Randomised trials, cluster-randomised trials, controlled before-after studies, and non-randomised comparative studies that directly compare a treatment arm delivered by lay health workers with a control arm delivered by health professionals in health facilities; assign arms according to the actual treatment provider, not column position.",
+    "Reports recovery or cure at the end of treatment using the study's own definition and provides, or permits derivation of, a quantitative comparison between eligible arms."
+  ],
+  "exclusion_criteria": [
+    "Not an original empirical study: systematic reviews, meta-analyses, editorials, opinion pieces, theoretical papers, protocols without results, and other non-empirical reports are excluded.",
+    "No eligible comparison between lay-health-worker-delivered treatment and health-professional-delivered facility treatment; this includes studies in which both arms are delivered by lay workers, prevention-only studies, adult-only studies, and multi-arm comparisons lacking both eligible provider arms.",
+    "No quantitative recovery data capable of producing an effect size, such as events and denominators, proportions, an RR with sufficient uncertainty information, or other statistics from which an RR and standard error can be derived; reports limited to defaulting, death, relapse, weight gain, length of stay, coverage, or non-programme subgroup improvement are excluded.",
+    "Completely unrelated to treatment of wasting or acute malnutrition in children aged 6\u201359 months."
+  ],
+  "moderators_to_extract": [
+    "Study design (individual randomised, cluster-randomised, controlled before-after, or other non-randomised comparative)",
+    "Malnutrition category treated (severe, moderate, or mixed acute malnutrition)",
+    "Type and training/supervision of lay health worker",
+    "Recovery or cure definition and anthropometric criterion used",
+    "Treatment setting, country, and humanitarian versus stable context",
+    "Risk-of-bias domains and use of intention-to-treat denominators"
+  ],
+  "search_start_year": 1990,
+  "effect_size_note": "Pool recovery as a random-effects model on the log risk-ratio scale, with RR = recovery risk in the lay-health-worker arm divided by recovery risk in the health-professional arm; exponentiate the pooled estimate and confidence interval for reporting. Compute each RR from children cured and children treated, using intention-to-treat denominators where available. Orient all estimates as lay health workers versus health professionals and invert reverse-coded published RRs. In multi-arm studies, retain only the eligible lay-health-worker arm and eligible health-professional arm. For clustered allocation or delivery, use a reported cluster-adjusted RR and confidence interval without further adjustment. Otherwise, adjust the variance of the log RR by multiplying it by the design effect DE = 1 + (average cluster size - 1) \u00d7 ICC. Use the trial-reported ICC; if absent, assume ICC = 0.02 and conduct a sensitivity analysis using ICC = 0.05, clearly reporting both assumptions. Pool only whole-programme recovery/cure at the end of treatment and do not combine it with defaulting, mortality, relapse, coverage, weight gain, length of stay, or improvement from severe wasting. Assess heterogeneity with tau-squared and I-squared, inspect influence/outliers, and conduct sensitivity analyses by design and risk of bias where data permit. Follow PRISMA 2020 with duplicate screening and extraction, a documented flow diagram and exclusion reasons, study-level risk-of-bias assessment appropriate to randomised versus non-randomised designs, and certainty assessment for the recovery outcome.",
+  "target_effect_measure": "RR",
+  "methodology_effect_measure_hint": null,
+  "split_by_timepoint": false,
+  "single_outcome_target": "recovery from wasting"
+}

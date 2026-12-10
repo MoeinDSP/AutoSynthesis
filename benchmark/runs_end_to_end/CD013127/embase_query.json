@@ -1,0 +1,19 @@
+{
+ "query": "('mental health first aid'/exp OR ('first aid'/exp AND ('mental health'/exp OR 'mental disease'/exp) AND ('health education'/exp OR 'education'/de)) OR \"mental health first aid\":ti,ab,kw OR \"mental-health first aid\":ti,ab,kw OR \"mental health first-aid\":ti,ab,kw OR \"mental-health first-aid\":ti,ab,kw OR ((mental NEXT/1 health) NEAR/3 (first NEXT/1 aid*)):ti,ab,kw OR ((first NEXT/1 aid*) NEAR/5 (mental* OR psychiatr*)):ti,ab,kw OR mhfa*:ti,ab,kw OR ymhfa*:ti,ab,kw OR tmhfa*:ti,ab,kw OR emhfa*:ti,ab,kw OR mhfaider*:ti,ab,kw) AND (('crossover procedure'/de OR 'double blind procedure'/de OR 'randomized controlled trial'/de OR 'single blind procedure'/de OR random*:ti,ab,kw OR factorial*:ti,ab,kw OR crossover*:ti,ab,kw OR (cross NEXT/1 over*):ti,ab,kw OR placebo*:ti,ab,kw OR (doubl* NEAR/1 blind*):ti,ab,kw OR (singl* NEAR/1 blind*):ti,ab,kw OR assign*:ti,ab,kw OR allocat*:ti,ab,kw OR volunteer*:ti,ab,kw) NOT (('animal'/exp OR 'nonhuman'/exp) NOT 'human'/exp))",
+ "count": null,
+ "blocks": {
+  "population": "",
+  "intervention": "('mental health first aid'/exp OR ('first aid'/exp AND ('mental health'/exp OR 'mental disease'/exp) AND ('health education'/exp OR 'education'/de)) OR \"mental health first aid\":ti,ab,kw OR \"mental-health first aid\":ti,ab,kw OR \"mental health first-aid\":ti,ab,kw OR \"mental-health first-aid\":ti,ab,kw OR ((mental NEXT/1 health) NEAR/3 (first NEXT/1 aid*)):ti,ab,kw OR ((first NEXT/1 aid*) NEAR/5 (mental* OR psychiatr*)):ti,ab,kw OR mhfa*:ti,ab,kw OR ymhfa*:ti,ab,kw OR tmhfa*:ti,ab,kw OR emhfa*:ti,ab,kw OR mhfaider*:ti,ab,kw)",
+  "design": "('crossover procedure'/de OR 'double blind procedure'/de OR 'randomized controlled trial'/de OR 'single blind procedure'/de OR random*:ti,ab,kw OR factorial*:ti,ab,kw OR crossover*:ti,ab,kw OR (cross NEXT/1 over*):ti,ab,kw OR placebo*:ti,ab,kw OR (doubl* NEAR/1 blind*):ti,ab,kw OR (singl* NEAR/1 blind*):ti,ab,kw OR assign*:ti,ab,kw OR allocat*:ti,ab,kw OR volunteer*:ti,ab,kw) NOT (('animal'/exp OR 'nonhuman'/exp) NOT 'human'/exp)"
+ },
+ "notes": "No population block was added because MHFA trainees constitute a broad population. No outcome, follow-up, depression-vignette, or comparator terms were added, to preserve sensitivity. No date or language limits were applied.",
+ "first_attempt": {
+  "query": "('mental health first aid'/exp OR ('first aid'/exp AND ('mental health'/exp OR 'mental disease'/exp) AND ('health education'/exp OR 'education'/de)) OR \"mental health first aid\":ti,ab,kw OR \"mental-health first aid\":ti,ab,kw OR \"mental health first-aid\":ti,ab,kw OR \"mental-health first-aid\":ti,ab,kw OR ((mental NEXT/1 health) NEAR/3 (first NEXT/1 aid*)):ti,ab,kw OR ((first NEXT/1 aid*) NEAR/5 (mental* OR psychiatr*)):ti,ab,kw OR mhfa*:ti,ab,kw OR ymhfa*:ti,ab,kw OR tmhfa*:ti,ab,kw OR emhfa*:ti,ab,kw OR mhfaider*:ti,ab,kw) AND (('crossover procedure'/de OR 'double blind procedure'/de OR 'randomized controlled trial'/de OR 'single blind procedure'/de OR random*:ti,ab,kw OR factorial*:ti,ab,kw OR crossover*:ti,ab,kw OR (cross NEXT/1 over*):ti,ab,kw OR placebo*:ti,ab,kw OR (doubl* NEAR/1 blind*):ti,ab,kw OR (singl* NEAR/1 blind*):ti,ab,kw OR assign*:ti,ab,kw OR allocat*:ti,ab,kw OR volunteer*:ti,ab,kw) NOT (('animal'/exp OR 'nonhuman'/exp) NOT 'human'/exp))",
+  "count": null
+ },
+ "revised": false,
+ "review": "CD013127",
+ "model": "openai/gpt-5.6-sol",
+ "balanced": true,
+ "research_question": "Among trainees in randomised controlled trials, what is the effect of Mental Health First Aid (MHFA) training, compared with a waiting-list, no-training, or unrelated-activity control, on correct recognition of depression in a case vignette at the first follow-up occurring six months or longer after training?"
+}

@@ -1,0 +1,72 @@
+[
+  {
+    "outcome_group_key": "suicidal ideation::measure=MD",
+    "outcome_family": "suicidal ideation",
+    "comparison_family": null,
+    "follow_up_timepoint": null,
+    "label": "suicidal ideation",
+    "k": 8,
+    "n_total": 859,
+    "study_ids": [
+      "study_9",
+      "study_1",
+      "study_4",
+      "study_5",
+      "study_6",
+      "study_7",
+      "study_11",
+      "study_12"
+    ],
+    "insufficient_data": false,
+    "single_effect_g": null,
+    "result": {
+      "pooled_g": -0.8704533589922505,
+      "pooled_effect": -0.8704533589922505,
+      "pooled_se": 0.4812734932651241,
+      "ci_lower": -1.8137320725056738,
+      "ci_upper": 0.07282535452117289,
+      "z_value": -1.8086459594664086,
+      "p_value": 0.07050602352096264,
+      "tau_squared": 1.777832,
+      "tau": 1.3334,
+      "i_squared": 97.29,
+      "h_squared": 36.855,
+      "q_statistic": 105.01,
+      "q_df": 7,
+      "q_p_value": 0.0,
+      "k": 8,
+      "n_total": 859,
+      "method": "REML",
+      "effect_measure": "HEDGES_G",
+      "computation_scale": "HEDGES_G",
+      "effect_measure_source": "explicit_user_request",
+      "effect_measure_conflict": "paper(s) explicitly report mean difference, but rows in this group do not share a common outcome_units value -- MD is scale-dependent (unlike RR/OR/HR), so this signal is not trusted alone; falling through to standardized-effect pooling",
+      "favors_treatment": true
+    },
+    "effect_measure": "HEDGES_G",
+    "computation_scale": "HEDGES_G",
+    "effect_measure_source": "explicit_user_request",
+    "effect_measure_conflict": "paper(s) explicitly report mean difference, but rows in this group do not share a common outcome_units value -- MD is scale-dependent (unlike RR/OR/HR), so this signal is not trusted alone; falling through to standardized-effect pooling",
+    "split_reason": "rows in this outcome group report incompatible effect measures (MD, SMD); auto-split and pooled separately rather than mixed on a common fallback scale"
+  },
+  {
+    "outcome_group_key": "suicidal ideation::measure=SMD",
+    "outcome_family": "suicidal ideation",
+    "comparison_family": null,
+    "follow_up_timepoint": null,
+    "label": "suicidal ideation",
+    "k": 1,
+    "n_total": 62,
+    "study_ids": [
+      "study_10"
+    ],
+    "insufficient_data": true,
+    "single_effect_g": -0.188573,
+    "result": null,
+    "effect_measure": "HEDGES_G",
+    "computation_scale": "HEDGES_G",
+    "effect_measure_source": "explicit_user_request",
+    "effect_measure_conflict": "user requested HEDGES_G, but the paper(s) explicitly report SMD -- user request kept as authoritative",
+    "split_reason": "rows in this outcome group report incompatible effect measures (MD, SMD); auto-split and pooled separately rather than mixed on a common fallback scale"
+  }
+]

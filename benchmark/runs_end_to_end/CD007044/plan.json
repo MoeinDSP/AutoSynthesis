@@ -1,0 +1,38 @@
+{
+  "research_question": "Among adults with renal (kidney) stones, what is the effect of extracorporeal shock wave lithotripsy (ESWL/SWL), compared with retrograde intrarenal surgery (RIRS; flexible ureteroscopy with laser lithotripsy), on treatment success at approximately three months?",
+  "treatment_label": "Extracorporeal shock wave lithotripsy (ESWL/SWL)",
+  "control_label": "Retrograde intrarenal surgery (RIRS; flexible ureteroscopy with laser lithotripsy)",
+  "outcome_description": "Binary treatment success: number of participants successfully treated out of the number randomised in each ESWL and RIRS arm, assessed at three months or the closest reported follow-up. Success is stone-free status or freedom from clinically significant residual fragments according to each trial's own imaging-based definition (CT, ultrasound, or X-ray); record the exact definition, imaging method, and assessment time. If only percentages are reported, convert them to event counts using the number analysed in the arm; if failures/residual stones are reported, calculate successes as total minus failures. Use the number randomised as the intention-to-treat denominator and treat participants with missing outcome data as not successfully treated when needed to retain that denominator. Assign arms from treatment descriptions rather than column order. For multi-arm trials, extract only ESWL and RIRS arms and ignore PCNL. If repeated ESWL or RIRS sessions are permitted, use success after the full planned treatment course. Conference-abstract data are eligible and must be identified as abstract-derived. Do not extract or pool operating time, hospital stay, complications, retreatment, pain, stone-size reduction, or quality of life.",
+  "positive_direction": "For the pooled risk ratio defined as ESWL success risk divided by RIRS success risk, RR greater than 1 indicates a higher treatment-success rate with ESWL (favours ESWL), RR less than 1 indicates a lower success rate with ESWL (favours RIRS), and RR equal to 1 indicates no difference.",
+  "higher_score_is_worse": false,
+  "search_queries": [
+    "extracorporeal shock wave lithotripsy retrograde intrarenal surgery randomized trial kidney stones",
+    "ESWL RIRS flexible ureteroscopy controlled trial renal calculi stone free",
+    "shock wave lithotripsy laser lithotripsy randomised comparison renal stones treatment success"
+  ],
+  "inclusion_criteria": [
+    "Randomised controlled trials in adults with renal (kidney) stones, including individually randomised and eligible multi-arm trials; only the randomised ESWL and RIRS groups will contribute data.",
+    "Direct comparison of ESWL/SWL with RIRS (flexible ureteroscopy with laser lithotripsy), including protocols allowing multiple sessions as part of the planned treatment course.",
+    "Reports quantitative treatment-success information at approximately three months or another available follow-up from which success events and randomised totals can be obtained or derived; full reports and conference abstracts are eligible."
+  ],
+  "exclusion_criteria": [
+    "Not an original empirical study: systematic reviews, meta-analyses, editorials, opinion pieces, theoretical papers, protocols without results, and other non-empirical publications are excluded.",
+    "No comparison between the treatment and control conditions: studies lacking a randomised ESWL-versus-RIRS comparison, including trials comparing ESWL with PCNL only, are excluded.",
+    "No quantitative outcome data capable of producing an effect size: no usable event counts, proportions, means with SDs, t/F-values, or odds ratios from which treatment success can be derived.",
+    "Completely unrelated to the research topic or ineligible population/site, including studies confined to children or ureteral rather than renal stones."
+  ],
+  "moderators_to_extract": [
+    "Stone size and renal location (for example lower-pole versus non-lower-pole stones)",
+    "Trial definition of treatment success or allowable residual-fragment threshold",
+    "Imaging modality used to assess success",
+    "Actual outcome-assessment time and distance from three months",
+    "Treatment protocol, including number of permitted ESWL/RIRS sessions and relevant device or laser details",
+    "Publication format (full report versus conference abstract)"
+  ],
+  "search_start_year": 1990,
+  "effect_size_note": "Pool treatment success as a risk ratio (RR = ESWL event risk divided by RIRS event risk) using a random-effects model. Use intention-to-treat denominators (number randomised), assigning arms by treatment description rather than column position. Prefer the three-month result; if unavailable, use the closest reported assessment and document its timing. Convert percentages or failure counts as specified, record each trial's success definition and imaging method, use outcomes after the full planned treatment course, and extract only ESWL and RIRS arms from eligible multi-arm trials. Assess heterogeneity and conduct sensitivity analyses for outcome timing, success definition/imaging, missing-data assumptions, and abstract-only reports where data permit.",
+  "target_effect_measure": "RR",
+  "methodology_effect_measure_hint": null,
+  "split_by_timepoint": false,
+  "single_outcome_target": "treatment success"
+}

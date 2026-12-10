@@ -1,0 +1,52 @@
+[
+  {
+    "outcome_group_key": "incontinence-related quality of life",
+    "outcome_family": "incontinence-related quality of life",
+    "comparison_family": null,
+    "follow_up_timepoint": "immediate post-intervention",
+    "label": "incontinence-related quality of life",
+    "k": 8,
+    "n_total": 380,
+    "study_ids": [
+      "study_2",
+      "study_4",
+      "study_5",
+      "study_6",
+      "study_7",
+      "study_8",
+      "study_10",
+      "study_12"
+    ],
+    "insufficient_data": false,
+    "single_effect_g": null,
+    "result": {
+      "pooled_g": 0.07009972942586229,
+      "pooled_effect": 0.07009972942586229,
+      "pooled_se": 0.633066748347878,
+      "ci_lower": -1.1706882971458603,
+      "ci_upper": 1.310887755997585,
+      "z_value": 0.11073039234615055,
+      "p_value": 0.911830144566631,
+      "tau_squared": 3.086991,
+      "tau": 1.757,
+      "i_squared": 96.8,
+      "h_squared": 31.212,
+      "q_statistic": 120.048,
+      "q_df": 7,
+      "q_p_value": 0.0,
+      "k": 8,
+      "n_total": 380,
+      "method": "REML",
+      "effect_measure": "HEDGES_G",
+      "computation_scale": "HEDGES_G",
+      "effect_measure_source": "explicit_user_request",
+      "effect_measure_conflict": "paper(s) explicitly report mean difference, but rows in this group do not share a common outcome_units value -- MD is scale-dependent (unlike RR/OR/HR), so this signal is not trusted alone; falling through to standardized-effect pooling",
+      "favors_treatment": true
+    },
+    "effect_measure": "HEDGES_G",
+    "computation_scale": "HEDGES_G",
+    "effect_measure_source": "explicit_user_request",
+    "effect_measure_conflict": "paper(s) explicitly report mean difference, but rows in this group do not share a common outcome_units value -- MD is scale-dependent (unlike RR/OR/HR), so this signal is not trusted alone; falling through to standardized-effect pooling",
+    "split_reason": null
+  }
+]

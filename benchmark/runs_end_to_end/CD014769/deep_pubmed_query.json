@@ -1,0 +1,28 @@
+{
+  "query": "(\"Rosuvastatin Calcium\"[Mesh] OR \"Atorvastatin\"[Mesh] OR \"Pravastatin\"[Mesh] OR rosuvastatin*[tiab] OR rosuvastatine*[tiab] OR \"rosuvastatin calcium\"[tiab] OR Crestor[tiab] OR Ezallor[tiab] OR ZD4522[tiab] OR atorvastatin*[tiab] OR atorvastatine*[tiab] OR \"atorvastatin calcium\"[tiab] OR Lipitor[tiab] OR Sortis[tiab] OR Tahor[tiab] OR CI981[tiab] OR \"CI 981\"[tiab] OR \"CI-981\"[tiab] OR pravastatin*[tiab] OR pravastatine*[tiab] OR \"pravastatin sodium\"[tiab] OR Pravachol[tiab] OR Lipostat[tiab] OR Mevalotin[tiab] OR Eptastatin[tiab] OR CS514[tiab] OR \"CS 514\"[tiab] OR \"CS-514\"[tiab] OR \"SQ 31000\"[tiab] OR \"SQ-31000\"[tiab]) AND ((randomized controlled trial[pt] OR controlled clinical trial[pt] OR randomized[tiab] OR placebo[tiab] OR drug therapy[sh] OR randomly[tiab] OR trial[tiab] OR groups[tiab]) NOT (animals[mh] NOT humans[mh]))",
+  "count": 10893,
+  "not_found": [],
+  "blocks": {
+    "population": "",
+    "intervention": "(\"Rosuvastatin Calcium\"[Mesh] OR \"Atorvastatin\"[Mesh] OR \"Pravastatin\"[Mesh] OR rosuvastatin*[tiab] OR rosuvastatine*[tiab] OR \"rosuvastatin calcium\"[tiab] OR Crestor[tiab] OR Ezallor[tiab] OR ZD4522[tiab] OR atorvastatin*[tiab] OR atorvastatine*[tiab] OR \"atorvastatin calcium\"[tiab] OR Lipitor[tiab] OR Sortis[tiab] OR Tahor[tiab] OR CI981[tiab] OR \"CI 981\"[tiab] OR \"CI-981\"[tiab] OR pravastatin*[tiab] OR pravastatine*[tiab] OR \"pravastatin sodium\"[tiab] OR Pravachol[tiab] OR Lipostat[tiab] OR Mevalotin[tiab] OR Eptastatin[tiab] OR CS514[tiab] OR \"CS 514\"[tiab] OR \"CS-514\"[tiab] OR \"SQ 31000\"[tiab] OR \"SQ-31000\"[tiab])",
+    "design": "(randomized controlled trial[pt] OR controlled clinical trial[pt] OR randomized[tiab] OR placebo[tiab] OR drug therapy[sh] OR randomly[tiab] OR trial[tiab] OR groups[tiab]) NOT (animals[mh] NOT humans[mh])"
+  },
+  "notes": "The invalid atorvastatin MeSH heading was replaced with \"Atorvastatin\"[Mesh], and reported unrecognized free-text terms were removed or replaced with recognized forms. The broad population block remains omitted because primary VTE prevention can occur across diverse clinical populations. DVT terms were not added because DVT is the review outcome, and outcome-based searching could miss eligible trials in which DVT is reported only in the full text or adverse-event data. No date or language limits were applied.",
+  "first_attempt": {
+    "query": "(\"Rosuvastatin Calcium\"[Mesh] OR \"Atorvastatin Calcium\"[Mesh] OR \"Pravastatin\"[Mesh] OR rosuvastatin*[tiab] OR Crestor[tiab] OR Ezallor[tiab] OR ZD4522[tiab] OR \"ZD 4522\"[tiab] OR \"ZD-4522\"[tiab] OR atorvastatin*[tiab] OR Lipitor[tiab] OR Atorvaliq[tiab] OR Sortis[tiab] OR Tahor[tiab] OR Torvast[tiab] OR CI981[tiab] OR \"CI 981\"[tiab] OR \"CI-981\"[tiab] OR pravastatin*[tiab] OR Pravachol[tiab] OR Lipostat[tiab] OR Mevalotin[tiab] OR Eptastatin[tiab] OR Selektine[tiab] OR Pravasin[tiab] OR CS514[tiab] OR \"CS 514\"[tiab] OR \"CS-514\"[tiab] OR SQ31000[tiab] OR \"SQ 31000\"[tiab] OR \"SQ-31000\"[tiab]) AND ((randomized controlled trial[pt] OR controlled clinical trial[pt] OR randomized[tiab] OR placebo[tiab] OR drug therapy[sh] OR randomly[tiab] OR trial[tiab] OR groups[tiab]) NOT (animals[mh] NOT humans[mh]))",
+    "count": 10403,
+    "not_found": [
+      "\"Atorvastatin Calcium\"[Mesh]",
+      "\"ZD 4522\"[tiab]",
+      "\"ZD-4522\"[tiab]",
+      "Atorvaliq",
+      "Torvast",
+      "Selektine",
+      "Pravasin",
+      "SQ31000"
+    ]
+  },
+  "revised": true,
+  "n_fetched": 10893,
+  "model": "openai/gpt-5.6-sol"
+}

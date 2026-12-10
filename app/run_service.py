@@ -659,11 +659,16 @@ def _after_fulltext_stage(orch, graph_state: dict, pipeline: dict, log_queue, ru
 
 
 def execute_run(prompt: str, output_dir: str, session_id: str, paper_files: list = None,
-                 run_id: str = None, pooling_model: str = None) -> None:
+                 run_id: str = None, pooling_model: str = None, exhaustive_search: bool = False,
+                 embase_api_key: str = "") -> None:
     handler = None
     pipeline = _get_pipeline(session_id)
     log_queue = _get_log_queue(session_id)
     _start_cancellable(pipeline)
+    # Embase key from the dashboard box: held in memory for this run's search only (never in the graph state,
+    # which is saved to the run database at the review gates).
+    from utils.embase_search import set_run_key, clear_run_key
+    set_run_key(output_dir, embase_api_key)
     try:
         from orchestrator import MetaAnalysisOrchestrator
         from core_utils import setup_logging
@@ -696,7 +701,8 @@ def execute_run(prompt: str, output_dir: str, session_id: str, paper_files: list
                 if _config.PAPER_SELECTION_GATE:
                     # Pause right after the search agent: the user can decline
                     # found papers and add further PDFs before full-text fetch.
-                    graph_state = orch.run_until_search_review(prompt, paper_files=None, pooling_model=pooling_model)
+                    graph_state = orch.run_until_search_review(prompt, paper_files=None, pooling_model=pooling_model,
+                                        exhaustive_search=exhaustive_search)
                     pipeline["pending_graph_state"] = graph_state
                     pipeline["awaiting_paper_selection"] = True
                     pipeline["done"] = False
@@ -712,11 +718,13 @@ def execute_run(prompt: str, output_dir: str, session_id: str, paper_files: list
                     }))
                     return
 
-                graph_state = orch.run_until_fulltext_review(prompt, paper_files=None, pooling_model=pooling_model)
+                graph_state = orch.run_until_fulltext_review(prompt, paper_files=None, pooling_model=pooling_model,
+                                        exhaustive_search=exhaustive_search)
                 _after_fulltext_stage(orch, graph_state, pipeline, log_queue, run_id)
                 return
 
-            state = orch.run(prompt, paper_files=paper_files or None, pooling_model=pooling_model)
+            state = orch.run(prompt, paper_files=paper_files or None, pooling_model=pooling_model,
+                                        exhaustive_search=exhaustive_search)
 
             results = _results_from_pipeline_state(state, output_dir)
 
@@ -751,6 +759,7 @@ def execute_run(prompt: str, output_dir: str, session_id: str, paper_files: list
             "time":  time.strftime("%H:%M:%S"),
         }))
     finally:
+        clear_run_key(output_dir)
         pipeline["running"] = False
         log_queue.put(json.dumps({"level": "DONE", "msg": "__done__", "time": ""}))
         if handler is not None:

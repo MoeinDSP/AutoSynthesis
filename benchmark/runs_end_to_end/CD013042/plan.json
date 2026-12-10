@@ -1,0 +1,38 @@
+{
+  "research_question": "In adults with lateral elbow pain (tennis elbow/lateral epicondylalgia), what is the effect at the first assessment at the end of treatment of manual therapy (manipulation, mobilisation, or soft-tissue techniques), prescribed exercise, or their combination, compared with minimal or no intervention (wait-and-see, advice only, placebo/sham, or usual GP care), on mean pain intensity measured on a 0-to-10 scale?",
+  "treatment_label": "Manual therapy, prescribed exercise, or combined manual therapy plus exercise",
+  "control_label": "Minimal or no intervention (wait-and-see, advice only, placebo or sham, or usual GP care)",
+  "outcome_description": "Mean pain intensity at the first end-of-intervention assessment (typically 6\u20138 weeks), using the trial's primary pain measure where available (e.g., pain at rest, during activity, or on maximum grip). Extract mean, SD, and analysed n per arm and pool treatment-minus-control mean differences on a 0\u201310 pain scale with a random-effects model. Convert 0\u2013100 mm VAS means and SDs to 0\u201310 by dividing by 10. Prefer end-of-intervention means and SDs. If only change-from-baseline means and change-score SDs are available, use change scores for both arms and identify this choice; never mix endpoint and change scores within a trial. If only an adjusted between-group difference and 95% or 99% CI are reported, use the adjusted estimate and derive SE as CI width/3.92 or CI width/5.15, respectively. Convert SE/SEM to SD using SD=SE\u00d7sqrt(n), checking table footnotes to determine whether \u00b1 denotes SD or SE. If pain-outcome n is absent, use randomized arm sizes or flow-diagram arm sizes and record the substitution. Exclude figure-only numerical data. Orient all estimates as treatment minus control and invert estimates reported as control minus treatment, so MD<0 indicates less pain with active treatment. For multi-arm trials, either include each eligible active arm against the shared control after splitting control n equally or combine eligible active arms and use the control once; document the method and apply it consistently. Do not extract or pool later follow-ups, disability, grip strength, quality of life, treatment success, withdrawals, or adverse events.",
+  "positive_direction": "For any sign-harmonized standardized effect such as Hedges g, a positive value means lower pain intensity with manual therapy, exercise, or their combination and therefore favors active treatment; for the explicitly requested raw treatment-minus-control MD, the equivalent favorable direction is MD<0.",
+  "higher_score_is_worse": true,
+  "search_queries": [
+    "lateral elbow pain manual therapy exercise randomized controlled trial pain",
+    "tennis elbow mobilisation manipulation exercise trial pain outcome",
+    "lateral epicondylalgia soft tissue therapy prescribed exercise controlled trial"
+  ],
+  "inclusion_criteria": [
+    "Randomised controlled trials (including individually randomised, cluster-randomised, and randomised cross-over trials with usable pre-crossover data) enrolling adults with lateral elbow pain, tennis elbow, or lateral epicondylalgia.",
+    "Trials evaluating manual therapy (manipulation, mobilisation, or soft-tissue techniques), prescribed exercise, or both, against an eligible minimal/no-intervention comparator: wait-and-see, advice only, stretching/advice-only minimal care, placebo or sham, or usual GP care.",
+    "Trials reporting quantitative mean pain-intensity data at the first assessment at the end of the intervention period, or an adjusted between-group pain difference with sufficient uncertainty data to calculate the requested effect estimate."
+  ],
+  "exclusion_criteria": [
+    "Not an original empirical study: systematic reviews, meta-analyses, editorials, opinion pieces, theoretical papers, protocols without results, and other non-empirical reports are excluded.",
+    "No eligible comparison between an active treatment and a minimal/no-intervention control; specifically exclude controls receiving an active manual-therapy or exercise programme, injection, or drug.",
+    "No quantitative pain-outcome data capable of producing an effect size (e.g., usable means and SDs, convertible SE/SEM, t/F statistics, proportions, odds ratios, or an adjusted difference with CI); also exclude trials for which the required values appear only in a figure.",
+    "Completely unrelated to adult lateral elbow pain or to manual therapy, prescribed exercise, or their combination; also exclude non-randomised studies and studies reporting only later follow-up rather than the first end-of-treatment assessment."
+  ],
+  "moderators_to_extract": [
+    "Active-treatment category (manual therapy, prescribed exercise, or combined treatment)",
+    "Manual-therapy technique and exercise type/dose",
+    "Comparator category (wait-and-see, advice/stretching only, sham/placebo, or usual GP care)",
+    "End-of-intervention timing and treatment duration",
+    "Pain context/measure selected (rest, activity, maximum-grip pain, or trial primary measure)",
+    "Effect-data format (endpoint values, change scores, or adjusted between-group difference)"
+  ],
+  "search_start_year": 1950,
+  "effect_size_note": "Use a random-effects model to pool mean differences on the 0\u201310 pain scale. Calculate MD as active treatment minus control; MD<0 favors active treatment. Convert 0\u2013100 mm VAS means and SDs by dividing by 10. Use the first end-of-treatment assessment only, typically 6\u20138 weeks, and never later follow-up. Prefer endpoint means/SDs; if unavailable, use change scores in both arms and label them; if only an adjusted difference with CI is available, use it and derive SE from CI width (95%/3.92; 99%/5.15). Do not mix endpoint and change scores within a trial. Convert SEM/SE to SD as SE\u00d7sqrt(n). Substitute randomized or flow-diagram arm n when pain-specific analysed n is missing and report this. Omit figure-only data. Invert control-minus-treatment estimates. For eligible multi-arm trials, prevent double counting by either splitting shared-control n equally across eligible comparisons or combining eligible active arms; state the choice and use it consistently. Assess heterogeneity with tau-squared and I-squared, inspect influence/outliers, and conduct treatment-category subgroup analyses when data permit.",
+  "target_effect_measure": "MD",
+  "methodology_effect_measure_hint": null,
+  "split_by_timepoint": false,
+  "single_outcome_target": "pain intensity"
+}

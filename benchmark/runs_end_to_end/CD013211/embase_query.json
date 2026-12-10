@@ -1,0 +1,19 @@
+{
+ "query": "('atorvastatin'/exp OR atorvastatin:ti,ab,kw OR \"atorvastatin calcium\":ti,ab,kw OR \"atorvastatin calcium trihydrate\":ti,ab,kw OR \"CI 981\":ti,ab,kw OR \"CI-981\":ti,ab,kw OR lipitor:ti,ab,kw OR sortis:ti,ab,kw OR tahor:ti,ab,kw OR torvast:ti,ab,kw OR atorva:ti,ab,kw OR atorlip:ti,ab,kw OR atoris:ti,ab,kw OR zarator:ti,ab,kw OR totalip:ti,ab,kw OR tulip:ti,ab,kw OR lipibec:ti,ab,kw) AND (('crossover procedure'/de OR 'double blind procedure'/de OR 'randomized controlled trial'/de OR 'single blind procedure'/de OR random*:ti,ab,kw OR factorial*:ti,ab,kw OR crossover*:ti,ab,kw OR (cross NEXT/1 over*):ti,ab,kw OR placebo*:ti,ab,kw OR (doubl* NEAR/1 blind*):ti,ab,kw OR (singl* NEAR/1 blind*):ti,ab,kw OR assign*:ti,ab,kw OR allocat*:ti,ab,kw OR volunteer*:ti,ab,kw) NOT (('animal'/exp OR 'nonhuman'/exp) NOT 'human'/exp))",
+ "count": null,
+ "blocks": {
+  "population": "",
+  "intervention": "('atorvastatin'/exp OR atorvastatin:ti,ab,kw OR \"atorvastatin calcium\":ti,ab,kw OR \"atorvastatin calcium trihydrate\":ti,ab,kw OR \"CI 981\":ti,ab,kw OR \"CI-981\":ti,ab,kw OR lipitor:ti,ab,kw OR sortis:ti,ab,kw OR tahor:ti,ab,kw OR torvast:ti,ab,kw OR atorva:ti,ab,kw OR atorlip:ti,ab,kw OR atoris:ti,ab,kw OR zarator:ti,ab,kw OR totalip:ti,ab,kw OR tulip:ti,ab,kw OR lipibec:ti,ab,kw)",
+  "design": "(('crossover procedure'/de OR 'double blind procedure'/de OR 'randomized controlled trial'/de OR 'single blind procedure'/de OR random*:ti,ab,kw OR factorial*:ti,ab,kw OR crossover*:ti,ab,kw OR (cross NEXT/1 over*):ti,ab,kw OR placebo*:ti,ab,kw OR (doubl* NEAR/1 blind*):ti,ab,kw OR (singl* NEAR/1 blind*):ti,ab,kw OR assign*:ti,ab,kw OR allocat*:ti,ab,kw OR volunteer*:ti,ab,kw) NOT (('animal'/exp OR 'nonhuman'/exp) NOT 'human'/exp))"
+ },
+ "notes": "The broad adult population block was omitted to avoid unnecessary loss of sensitivity. Placebo/no treatment and withdrawal due to adverse effects were not searched because comparator and outcome restrictions can exclude eligible trials. No date or language limits were applied.",
+ "first_attempt": {
+  "query": "('atorvastatin'/exp OR atorvastatin:ti,ab,kw OR \"atorvastatin calcium\":ti,ab,kw OR \"atorvastatin calcium trihydrate\":ti,ab,kw OR \"CI 981\":ti,ab,kw OR \"CI-981\":ti,ab,kw OR lipitor:ti,ab,kw OR sortis:ti,ab,kw OR tahor:ti,ab,kw OR torvast:ti,ab,kw OR atorva:ti,ab,kw OR atorlip:ti,ab,kw OR atoris:ti,ab,kw OR zarator:ti,ab,kw OR totalip:ti,ab,kw OR tulip:ti,ab,kw OR lipibec:ti,ab,kw) AND (('crossover procedure'/de OR 'double blind procedure'/de OR 'randomized controlled trial'/de OR 'single blind procedure'/de OR random*:ti,ab,kw OR factorial*:ti,ab,kw OR crossover*:ti,ab,kw OR (cross NEXT/1 over*):ti,ab,kw OR placebo*:ti,ab,kw OR (doubl* NEAR/1 blind*):ti,ab,kw OR (singl* NEAR/1 blind*):ti,ab,kw OR assign*:ti,ab,kw OR allocat*:ti,ab,kw OR volunteer*:ti,ab,kw) NOT (('animal'/exp OR 'nonhuman'/exp) NOT 'human'/exp))",
+  "count": null
+ },
+ "revised": false,
+ "review": "CD013211",
+ "model": "openai/gpt-5.6-sol",
+ "balanced": true,
+ "research_question": "In adults, what is the effect of atorvastatin, compared with placebo or no treatment, on withdrawal from the study or treatment due to adverse effects?"
+}

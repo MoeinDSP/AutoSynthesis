@@ -1,0 +1,38 @@
+{
+  "research_question": "In adults with heart disease, what is the effect of home-based cardiac rehabilitation, including digital- or telehealth-supported programmes, compared with supervised centre-based cardiac rehabilitation on triglyceride concentration at the latest eligible follow-up from 3 through 12 months?",
+  "treatment_label": "Home-based cardiac rehabilitation, including digital/telehealth-supported home programmes",
+  "control_label": "Supervised centre-based cardiac rehabilitation",
+  "outcome_description": "Triglyceride concentration at the latest reported eligible follow-up between 3 and 12 months (inclusive), expressed in mmol/L. Extract arm-level mean, SD, and N for either absolute follow-up values or change-from-baseline values, according to what the study reports; change-score studies remain eligible. Convert triglycerides reported in mg/dL to mmol/L using mg/dL \u00d7 0.01129. If only median and IQR are reported, estimate the mean and SD using Wan et al. (2014). For multi-arm trials, extract every eligible home-based intervention versus the shared centre-based control comparison separately and account for the shared control in analysis (for example, by appropriately splitting its effective N or using a dependency-aware model). Pool mean differences, oriented so positive effects favor home-based rehabilitation.",
+  "positive_direction": "A positive pooled effect means lower triglyceride levels with home-based cardiac rehabilitation than with supervised centre-based cardiac rehabilitation.",
+  "higher_score_is_worse": true,
+  "search_queries": [
+    "home-based cardiac rehabilitation centre-based randomized trial triglycerides",
+    "telehealth cardiac rehabilitation supervised centre comparison triglycerides trial",
+    "digital home cardiac rehabilitation centre-based controlled triglyceride outcome"
+  ],
+  "inclusion_criteria": [
+    "Randomised controlled trials only, including individually randomised, cluster-randomised, and randomised cross-over trials where eligible between-group data can be extracted.",
+    "Adults with heart disease who receive an eligible home-based cardiac rehabilitation programme (including digital/telehealth support) compared directly with supervised centre-based cardiac rehabilitation.",
+    "Quantitative triglyceride data at a follow-up from 3 to 12 months inclusive, using the latest eligible time point; absolute follow-up or change-from-baseline arm-level results are eligible, including median/IQR results convertible using Wan et al. (2014)."
+  ],
+  "exclusion_criteria": [
+    "Not an original empirical randomised trial report with results: systematic reviews, meta-analyses, protocols, editorials, opinion pieces, theoretical papers, and non-randomised studies are excluded.",
+    "No direct comparison between an eligible home-based cardiac rehabilitation arm and a supervised centre-based cardiac rehabilitation control arm; usual-care, waitlist, no-treatment, and other non-centre comparators are excluded.",
+    "No quantitative triglyceride outcome data capable of producing a mean difference (for example, arm-level means, SDs, and Ns or convertible statistics); reports limited to non-triglyceride outcomes are excluded.",
+    "Completely unrelated to adults with heart disease or to home-based versus centre-based cardiac rehabilitation."
+  ],
+  "moderators_to_extract": [
+    "Home-based programme delivery mode (primarily non-digital, telehealth, web/app, or hybrid)",
+    "Cardiac diagnosis or indication (for example, coronary artery disease, myocardial infarction, revascularisation, or heart failure)",
+    "Follow-up time in months within the 3\u201312-month window",
+    "Outcome format (absolute follow-up value versus change from baseline)",
+    "Programme duration and prescribed exercise dose/intensity",
+    "Risk-of-bias level and randomisation unit (individual versus cluster)"
+  ],
+  "search_start_year": 1970,
+  "effect_size_note": "Use inverse-variance pooling of mean differences in mmol/L. Select only the latest eligible follow-up from 3 through 12 months for each comparison. Convert triglycerides from mg/dL to mmol/L with the universal factor 0.01129; apply the same factor to means and SDs. Combine final-value and change-score MDs when measured on the same mmol/L scale, while recording outcome format for sensitivity/moderator analysis. Estimate mean and SD from median/IQR using Wan et al. (2014). For trials with multiple eligible home-based arms sharing one centre-based control, retain each requested comparison but prevent double counting through control-group splitting or a dependency-aware multilevel/robust model. Assess risk of bias with RoB 2, use a random-effects model with 95% CIs, quantify heterogeneity (tau-squared and I-squared), perform influence/sensitivity analyses where feasible, assess small-study effects when at least 10 studies are available, and document screening and exclusions in a PRISMA 2020 flow diagram.",
+  "target_effect_measure": "MD",
+  "methodology_effect_measure_hint": null,
+  "split_by_timepoint": false,
+  "single_outcome_target": "triglycerides"
+}

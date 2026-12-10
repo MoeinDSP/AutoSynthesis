@@ -1,0 +1,38 @@
+{
+  "research_question": "Among people with Alzheimer's disease, what is the effect at 6 months of regular-release galantamine 16\u201324 mg/day (administered as 8\u201312 mg twice daily), compared with placebo, on change from baseline in cognitive function measured by the ADAS-cog?",
+  "treatment_label": "Regular-release galantamine 16\u201324 mg/day (8\u201312 mg twice daily)",
+  "control_label": "Placebo",
+  "outcome_description": "Mean change from baseline to 6 months in Alzheimer's Disease Assessment Scale\u2013Cognitive Subscale (ADAS-cog) score. Extract only the regular-release 16\u201324 mg/day arm. For multi-dose trials, including Tariot 2000 and Brodaty 2005, compare only this eligible dose arm with the shared placebo group and do not extract or combine the 8 mg/day, prolonged-release 16\u201324 mg/day, or 32 mg/day arms.",
+  "positive_direction": "A positive effect means that regular-release galantamine 16\u201324 mg/day produces greater cognitive benefit\u2014greater improvement or less deterioration in ADAS-cog score from baseline to 6 months\u2014than placebo.",
+  "higher_score_is_worse": true,
+  "search_queries": [
+    "galantamine Alzheimer ADAS-cog placebo randomized trial",
+    "regular release galantamine 16 24 mg cognitive change controlled trial",
+    "galantamine twice daily Alzheimer six month placebo comparison"
+  ],
+  "inclusion_criteria": [
+    "Randomised controlled trials, including individually randomised, cluster-randomised, cross-over, and quasi-randomised trials, comparing an eligible galantamine regimen with placebo in people with Alzheimer's disease.",
+    "Trials containing a regular-release galantamine 16\u201324 mg/day arm, administered as 8\u201312 mg twice daily, and a concurrent placebo group; eligible arms may be included from multi-arm trials even when other dose or formulation arms are ineligible.",
+    "Studies reporting quantitative ADAS-cog change-from-baseline data at approximately 6 months, or sufficient statistics from which the mean difference and its sampling variance can be obtained or derived."
+  ],
+  "exclusion_criteria": [
+    "Not an original empirical study; systematic reviews, meta-analyses, editorials, opinion pieces, theoretical papers, protocols, and narrative reports are excluded.",
+    "No comparison between the specified regular-release galantamine 16\u201324 mg/day treatment arm and a placebo control condition; this excludes reports limited to 8 mg/day, prolonged-release 16\u201324 mg/day, 32 mg/day, or other ineligible regimens.",
+    "No quantitative outcome data capable of producing an effect size; eligible information includes means with SDs or equivalent derivable data such as SEs, confidence intervals, t/F statistics, proportions, or odds ratios, with change-score data required for the target MD analysis.",
+    "Completely unrelated to regular-release galantamine treatment, Alzheimer's disease, or the specified ADAS-cog cognitive outcome at the target follow-up."
+  ],
+  "moderators_to_extract": [
+    "Galantamine dose within the eligible range (16 mg/day versus 24 mg/day, or flexible 16\u201324 mg/day)",
+    "Baseline Alzheimer's disease severity and baseline mean ADAS-cog score",
+    "Participant age and sex distribution",
+    "Trial sample size",
+    "Randomisation type and risk-of-bias domains",
+    "Approach to missing data and analysis population (e.g., intention-to-treat with imputation versus observed cases)"
+  ],
+  "search_start_year": 1990,
+  "effect_size_note": "Pool the between-group mean difference in ADAS-cog change from baseline at approximately 6 months, with all effects reoriented so positive values favor galantamine despite higher raw ADAS-cog scores indicating worse cognition. Harmonize change-score conventions before pooling. Use change-score SDs when reported and derive them only by accepted methods when sufficient information is available. In multi-arm studies such as Tariot 2000 and Brodaty 2005, extract the shared placebo group only for the single eligible regular-release 16\u201324 mg/day comparison; do not include other dose arms, thereby avoiding duplication of the placebo group in this dose-specific analysis.",
+  "target_effect_measure": "MD",
+  "methodology_effect_measure_hint": null,
+  "split_by_timepoint": false,
+  "single_outcome_target": "ADAS-cog cognitive function"
+}

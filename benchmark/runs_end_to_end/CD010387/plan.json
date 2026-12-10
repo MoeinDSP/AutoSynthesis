@@ -1,0 +1,38 @@
+{
+  "research_question": "In people with patellofemoral pain syndrome, what is the short-term effect (up to 3 months) of exercise therapy compared with no treatment, placebo, waiting list, health educational material, or the same co-intervention without exercise, on functional ability measured using knee-function questionnaires?",
+  "treatment_label": "Exercise therapy, alone or added to a co-intervention",
+  "control_label": "No treatment, placebo, waiting list, health educational material, or the same co-intervention alone",
+  "outcome_description": "Short-term functional ability assessed up to 3 months using a validated knee-function questionnaire (e.g., Anterior Knee Pain Scale/Kujala, Functional Index Questionnaire, WOMAC, or Lysholm). When multiple eligible function questionnaires are reported at the same time point, preferentially extract the AKPS/Kujala; otherwise use a prespecified hierarchy of validated knee-function measures. Reorient scales as needed so higher harmonized scores consistently represent better functional ability. For studies with multiple eligible assessments within 3 months, use the assessment closest to 3 months unless a common prespecified short-term time point is available across studies.",
+  "positive_direction": "A positive Hedges' g indicates better short-term functional ability with exercise therapy than with the control condition.",
+  "higher_score_is_worse": false,
+  "search_queries": [
+    "patellofemoral pain exercise therapy randomized trial function",
+    "patellofemoral pain syndrome exercise controlled trial knee function questionnaire",
+    "anterior knee pain exercise rehabilitation trial functional outcome"
+  ],
+  "inclusion_criteria": [
+    "Participants have patellofemoral pain syndrome/patellofemoral pain (including synonymous clinical labels for non-traumatic anterior or retropatellar knee pain), with separable data for this population when mixed samples are enrolled.",
+    "Randomised controlled trials (individually randomised, cluster-randomised, or cross-over) and quasi-randomised trials comparing exercise therapy with no treatment, placebo, waiting list, health educational material, or comparing exercise plus a co-intervention with that same co-intervention alone.",
+    "Reports a quantitative knee-function questionnaire outcome measured at an eligible short-term follow-up of no more than 3 months, using instruments such as AKPS/Kujala, FIQ, WOMAC, Lysholm, or another validated knee-function questionnaire."
+  ],
+  "exclusion_criteria": [
+    "Not an original empirical study; systematic reviews, meta-analyses, editorials, opinion pieces, theoretical papers, protocols without results, and narrative reviews are excluded.",
+    "No comparison between an eligible exercise-therapy condition and an eligible control condition, including failure to isolate the effect of exercise when co-interventions differ between groups.",
+    "No quantitative outcome data capable of producing an effect size; extractable means and SDs, change scores with dispersion, t/F statistics, proportions, odds ratios, or equivalent convertible data are required.",
+    "Completely unrelated to patellofemoral pain syndrome, exercise therapy, or short-term knee-related functional ability."
+  ],
+  "moderators_to_extract": [
+    "Exercise programme type and primary target (e.g., quadriceps, hip, combined hip-and-knee, closed-chain/open-chain)",
+    "Exercise dose and delivery (programme duration, frequency, supervision, and home-based versus clinic-based)",
+    "Comparator type (no treatment, placebo, waiting list, educational material, or matched co-intervention)",
+    "Outcome instrument used (AKPS/Kujala, FIQ, WOMAC, Lysholm, or other)",
+    "Timing of the extracted short-term assessment within the 0-to-3-month window",
+    "Participant characteristics, including mean age, sex distribution, symptom duration, and baseline functional severity"
+  ],
+  "search_start_year": 1970,
+  "effect_size_note": "Pool standardised mean differences using Hedges' g with small-sample correction. Harmonize direction so positive effects favor exercise therapy. Prefer AKPS/Kujala when more than one eligible knee-function questionnaire is reported at the same time point. Use the short-term assessment closest to 3 months when multiple assessments up to 3 months are available, while avoiding double-counting participants. For cross-over trials, use paired analyses when available and preferably first-period data if carryover is plausible. For multi-arm trials, combine eligible intervention or control arms where clinically appropriate or otherwise split the shared comparator to avoid double-counting. Account for clustering in cluster trials using an reported or externally justified intracluster correlation coefficient. Use a random-effects model, report 95% confidence and prediction intervals, quantify heterogeneity with tau-squared and I-squared, and perform sensitivity analyses for risk of bias, imputed dispersion values, outcome-instrument choice, and alternative eligible short-term time points.",
+  "target_effect_measure": "SMD",
+  "methodology_effect_measure_hint": null,
+  "split_by_timepoint": false,
+  "single_outcome_target": "functional ability"
+}

@@ -1,0 +1,91 @@
+[
+  {
+    "outcome_group_key": "recovery from wasting::measure=RD",
+    "outcome_family": "recovery from wasting",
+    "comparison_family": null,
+    "follow_up_timepoint": null,
+    "label": "recovery from wasting",
+    "k": 7,
+    "n_total": 5039,
+    "study_ids": [
+      "study_1",
+      "study_2",
+      "study_3",
+      "study_7",
+      "study_8",
+      "study_10",
+      "study_11"
+    ],
+    "insufficient_data": false,
+    "single_effect_g": null,
+    "result": {
+      "pooled_g": 1.0416447155006014,
+      "pooled_effect": 1.0416447155006014,
+      "pooled_se": 0.07319566107216628,
+      "ci_lower": 0.9024338044388688,
+      "ci_upper": 1.2023305288358455,
+      "z_value": 0.5574226748025971,
+      "p_value": 0.5772386768114823,
+      "tau_squared": 0.029911,
+      "tau": 0.1729,
+      "i_squared": 96.24,
+      "h_squared": 26.584,
+      "q_statistic": 110.984,
+      "q_df": 6,
+      "q_p_value": 0.0,
+      "k": 7,
+      "n_total": 5039,
+      "method": "REML",
+      "effect_measure": "RR",
+      "computation_scale": "RR",
+      "effect_measure_source": "explicit_user_request",
+      "effect_measure_conflict": "user requested RR, but the paper(s) explicitly report RD -- user request kept as authoritative",
+      "favors_treatment": null
+    },
+    "effect_measure": "RR",
+    "computation_scale": "RR",
+    "effect_measure_source": "explicit_user_request",
+    "effect_measure_conflict": "user requested RR, but the paper(s) explicitly report RD -- user request kept as authoritative",
+    "split_reason": "rows in this outcome group report incompatible effect measures (HR, RD, RR); auto-split and pooled separately rather than mixed on a common fallback scale"
+  },
+  {
+    "outcome_group_key": "recovery from wasting::measure=HR",
+    "outcome_family": "recovery from wasting",
+    "comparison_family": null,
+    "follow_up_timepoint": null,
+    "label": "recovery from wasting",
+    "k": 1,
+    "n_total": 1963,
+    "study_ids": [
+      "study_6"
+    ],
+    "insufficient_data": true,
+    "single_effect_g": 0.122978,
+    "result": null,
+    "effect_measure": "RR",
+    "computation_scale": "RR",
+    "effect_measure_source": "explicit_user_request",
+    "effect_measure_conflict": "user requested RR, but the paper(s) explicitly report HR -- user request kept as authoritative",
+    "split_reason": "rows in this outcome group report incompatible effect measures (HR, RD, RR); auto-split and pooled separately rather than mixed on a common fallback scale"
+  },
+  {
+    "outcome_group_key": "recovery from wasting::measure=RR",
+    "outcome_family": "recovery from wasting",
+    "comparison_family": null,
+    "follow_up_timepoint": null,
+    "label": "recovery from wasting",
+    "k": 1,
+    "n_total": 358,
+    "study_ids": [
+      "study_5"
+    ],
+    "insufficient_data": true,
+    "single_effect_g": 0.086378,
+    "result": null,
+    "effect_measure": "RR",
+    "computation_scale": "RR",
+    "effect_measure_source": "explicit_user_request",
+    "effect_measure_conflict": null,
+    "split_reason": "rows in this outcome group report incompatible effect measures (HR, RD, RR); auto-split and pooled separately rather than mixed on a common fallback scale"
+  }
+]

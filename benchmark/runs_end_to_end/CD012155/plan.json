@@ -1,0 +1,38 @@
+{
+  "research_question": "Among pregnant women, new mothers, or other primary caregivers, what is the effect of oral-hygiene, diet, or feeding-practice advice, compared with standard care or no advice, on whether their children develop caries in any primary tooth at the longest reported follow-up?",
+  "treatment_label": "Oral-hygiene, diet, or feeding-practice advice delivered to pregnant women, new mothers, or other primary caregivers (including motivational interviewing, family-centred health promotion, brushing/diet counselling, or photograph-based feedback)",
+  "control_label": "Standard care or no oral-hygiene, diet, or feeding-practice advice",
+  "outcome_description": "Binary child-level presence of dental caries in any primary tooth at the longest follow-up reported: number of children with caries divided by number of children assessed in each arm. Use each trial's own caries definition and record it (e.g., any primary-tooth decay, dmft/dmfs >0, cavitated lesion, dentinal decay, or white-spot lesion), preferring the broadest available definition that counts any carious lesion in any primary tooth. Do not use definitions restricted to a subset such as the upper/front four teeth. Extract children with caries, not affected teeth or surfaces; exclude this outcome when only mean dmft/dmfs is reported. Convert percentages to event counts using the number assessed, with transparent rounding; use the number randomised only if no assessed denominator is available and flag this. Use the longest follow-up. Combine eligible advice-only intervention arms and count a shared control once; exclude arms adding fluoride or another active dental treatment. Pool advice versus control as a random-effects risk ratio (RR), with RR <1 indicating fewer children with caries under advice. For cluster-randomised trials, use a reported cluster-adjusted RR; if only an adjusted OR is reported, retain it as reported and do not mislabel it as an RR (present separately or convert to RR only if the required control risk is available and the conversion is explicitly documented). Do not pool caries severity scores, restricted front-tooth outcomes, bacterial counts, behavior, knowledge, or adverse events.",
+  "positive_direction": "A beneficial effect favors caregiver advice by indicating fewer children with caries; on the requested ratio scale this corresponds to RR below 1 (and, if transformed to a benefit-oriented standardized scale, a positive value would favor advice).",
+  "higher_score_is_worse": true,
+  "search_queries": [
+    "caregiver oral health advice child dental caries randomized trial",
+    "pregnancy maternal diet brushing counselling early childhood caries controlled trial",
+    "motivational interviewing feeding practice advice primary teeth caries cluster randomized"
+  ],
+  "inclusion_criteria": [
+    "Randomised controlled trials, including individually randomised and cluster-randomised parallel-group trials, comparing eligible caregiver advice with standard care or no advice.",
+    "Advice is delivered to pregnant women, new mothers, or other primary caregivers and addresses child oral hygiene, diet, or feeding practices, whether alone or through approaches such as motivational interviewing, family-centred promotion, counselling, or photograph-based feedback.",
+    "Reports or permits derivation of child-level counts/proportions for presence of caries in any primary tooth at a follow-up assessment."
+  ],
+  "exclusion_criteria": [
+    "Not an original empirical study: systematic reviews, meta-analyses, editorials, opinion pieces, theoretical papers, protocols without results, and other non-empirical reports are excluded.",
+    "No comparison between an eligible advice intervention and a standard-care or no-advice control condition, including uncontrolled trials; non-randomised studies are also excluded.",
+    "No quantitative outcome data capable of producing an effect size (e.g., arm-level events and totals, convertible proportions, or an adjusted ratio estimate); studies reporting only mean dmft/dmfs, numbers of affected teeth/surfaces, or other non-child-level outcomes are excluded from this outcome.",
+    "Completely unrelated to caregiver oral-hygiene, diet, or feeding advice and child primary-tooth caries; also exclude fluoride-varnish-only or xylitol-only trials, advice arms combined with fluoride or another active treatment when an advice-only contrast cannot be isolated, and outcomes restricted to the front four teeth."
+  ],
+  "moderators_to_extract": [
+    "Randomisation unit and analysis method (individual vs cluster; cluster adjustment used)",
+    "Caregiver/child stage when advice began (pregnancy, infancy, or later early childhood)",
+    "Advice modality and content (motivational interviewing, counselling, family-centred, photograph feedback; oral hygiene, diet, feeding, or combined)",
+    "Intervention intensity and delivery dose (number and duration of contacts; in-person, remote, or mixed)",
+    "Child age and elapsed follow-up duration at the longest assessment",
+    "Caries case definition and diagnostic threshold used, including whether non-cavitated/white-spot lesions were counted"
+  ],
+  "search_start_year": 1960,
+  "effect_size_note": "Primary synthesis: random-effects model pooling risk ratios calculated as [children with caries / children assessed] in the advice group divided by the same risk in control, using the longest reported follow-up. RR <1 favors advice. Record the trial-specific caries definition and denominator source. Convert reported percentages to counts using assessed arm denominators and document rounding. Combine eligible advice-only arms using summed events and totals and use a shared control only once; do not combine arms that add fluoride or another active treatment. For zero-event cells, apply an appropriate prespecified continuity correction; trials with zero events in both arms do not inform a conventional RR and should be reported but omitted from that pooled estimate unless a model that accommodates them is prespecified. Prefer cluster-adjusted RRs for cluster trials. A cluster-adjusted OR should be retained on its own scale and synthesized separately or converted transparently when valid, rather than treated numerically as an RR. Report heterogeneity (tau-squared and I-squared), pooled 95% CI, prediction interval when estimable, influence/sensitivity analyses, and risk-of-bias assessment consistent with PRISMA 2020.",
+  "target_effect_measure": "RR",
+  "methodology_effect_measure_hint": null,
+  "split_by_timepoint": false,
+  "single_outcome_target": "presence of dental caries in any primary tooth"
+}

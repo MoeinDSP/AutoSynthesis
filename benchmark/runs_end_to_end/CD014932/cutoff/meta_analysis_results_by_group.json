@@ -1,0 +1,51 @@
+[
+  {
+    "outcome_group_key": "default",
+    "outcome_family": null,
+    "comparison_family": null,
+    "follow_up_timepoint": null,
+    "label": "All outcomes (undifferentiated)",
+    "k": 7,
+    "n_total": 1540,
+    "study_ids": [
+      "study_1",
+      "study_3",
+      "study_4",
+      "study_6",
+      "study_7",
+      "study_8",
+      "study_10"
+    ],
+    "insufficient_data": false,
+    "single_effect_g": null,
+    "result": {
+      "pooled_g": -2.5653705165432,
+      "pooled_effect": -2.5653705165432,
+      "pooled_se": 1.9964310285642406,
+      "ci_lower": -6.478303430147367,
+      "ci_upper": 1.3475623970609671,
+      "z_value": -1.2849782836665886,
+      "p_value": 0.19879987284002426,
+      "tau_squared": 11.213793,
+      "tau": 3.3487,
+      "i_squared": 94.85,
+      "h_squared": 19.4,
+      "q_statistic": 24.837,
+      "q_df": 2,
+      "q_p_value": 0.0,
+      "k": 3,
+      "n_total": 844,
+      "method": "REML",
+      "effect_measure": "MD",
+      "computation_scale": "MD",
+      "effect_measure_source": "explicit_user_request",
+      "effect_measure_conflict": "instrument range stated for only 4/7 row(s) -- no 0-100 rescaling applied (MD pooled in the papers' raw units); 4 row(s) excluded from native MD pooling for lacking raw inputs: ['study_4', 'study_6', 'study_7', 'study_8']",
+      "favors_treatment": true
+    },
+    "effect_measure": "MD",
+    "computation_scale": "MD",
+    "effect_measure_source": "explicit_user_request",
+    "effect_measure_conflict": "instrument range stated for only 4/7 row(s) -- no 0-100 rescaling applied (MD pooled in the papers' raw units); 4 row(s) excluded from native MD pooling for lacking raw inputs: ['study_4', 'study_6', 'study_7', 'study_8']",
+    "split_reason": null
+  }
+]

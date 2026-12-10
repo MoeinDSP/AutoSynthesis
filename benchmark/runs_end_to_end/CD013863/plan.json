@@ -1,0 +1,38 @@
+{
+  "research_question": "Among adults with chronic non-headache pain, what is the effect at the first post-treatment assessment of remotely delivered cognitive behavioural therapy (internet-, telephone-, app-, or video-delivered CBT, including acceptance and commitment therapy or exposure-based variants with a cognitive-behavioural basis), compared with treatment as usual, usual care, waiting list, or usual care plus waiting list, on functional disability or physical functioning?",
+  "treatment_label": "Remotely delivered cognitive behavioural therapy (including internet-, telephone-, app-, or video-delivered CBT and ACT/exposure-based variants with a cognitive-behavioural basis)",
+  "control_label": "Treatment as usual, usual care, waiting-list control, or usual care plus waiting list",
+  "outcome_description": "Functional disability or physical functioning measured at the first assessment after treatment ended (typically 3\u201324 weeks after randomisation), using post-treatment mean, SD, and number analysed or randomised per arm as reported. Select one measure per trial, preferring a disability-specific instrument (e.g., Roland-Morris Disability Questionnaire, Pain Disability Index, Oswestry Disability Index, WHO-DAS) over a general quality-of-life physical-function subscale; use a general physical-function subscale (e.g., SF-36/SF-12 physical function) only when no disability-specific measure is available. Harmonise direction so lower values always indicate less disability by multiplying means from higher-is-better physical-function scales by \u22121 before effect-size computation. Convert SE/SEM to SD as SD = SE \u00d7 sqrt(n), checking table footnotes to distinguish SD from SE. For multiple eligible remote-CBT arms, combine means and SDs and sum participant numbers, then compare the combined CBT group with the shared control once. Pool Hedges' g standardised mean differences with a random-effects model. Do not include longer-term follow-up or any outcome other than functional disability/physical functioning.",
+  "positive_direction": "Under the requested treatment-minus-control convention, a positive Hedges' g means greater functional disability (or poorer physical functioning after direction harmonisation) with remote CBT and therefore favours control; a negative Hedges' g means less disability with remote CBT and favours CBT.",
+  "higher_score_is_worse": true,
+  "search_queries": [
+    "remote cognitive behavioural therapy chronic pain randomized trial disability",
+    "internet telephone app video CBT chronic pain controlled trial physical functioning",
+    "acceptance commitment exposure therapy remote chronic pain randomized functional disability"
+  ],
+  "inclusion_criteria": [
+    "Randomised controlled trials, including individually randomised, cluster-randomised, or randomised cross-over trials where eligible post-treatment between-group data are available; non-randomised and quasi-randomised studies are not eligible.",
+    "Adults with chronic non-headache pain, including low back pain, fibromyalgia, osteoarthritis, or mixed chronic-pain populations, receiving remotely delivered CBT or a cognitive-behaviourally based ACT or exposure intervention by internet, telephone, app, or video.",
+    "Comparison with treatment as usual/usual care, waiting list, or usual care plus waiting list, with quantitative post-treatment functional-disability or physical-function data sufficient to derive an effect size."
+  ],
+  "exclusion_criteria": [
+    "Not an original empirical study: systematic reviews, meta-analyses, editorials, opinion pieces, protocols without results, and theoretical papers are excluded.",
+    "No eligible comparison between remote CBT and a control condition; this includes single-arm studies and trials using an active therapy, another psychological treatment, or an attention control rather than treatment as usual/usual care or waiting list.",
+    "No quantitative outcome data capable of producing an effect size (e.g., means and SDs or convertible SEs, t/F statistics, proportions, or odds ratios), or no extractable post-treatment functional-disability/physical-function result.",
+    "Completely unrelated to the research topic or outside the specified scope, including face-to-face-only therapy, child/adolescent-only samples, headache or migraine populations, or studies reporting only pain intensity, pain improvement, quality of life, mood, anxiety, adverse events, or longer-term follow-up outcomes."
+  ],
+  "moderators_to_extract": [
+    "Remote delivery modality (internet, telephone, app, video, or mixed)",
+    "Level of therapist support/contact (self-guided, guided, or therapist-delivered)",
+    "Chronic pain condition (low back pain, fibromyalgia, osteoarthritis, or mixed/other non-headache pain)",
+    "Control type (usual care/treatment as usual, waiting list, or usual care plus waiting list)",
+    "Treatment duration and timing of the first post-treatment assessment",
+    "Disability measure type (disability-specific scale versus general physical-function subscale)"
+  ],
+  "search_start_year": 1990,
+  "effect_size_note": "Compute post-treatment Hedges' g as the standardised mean difference using CBT minus control after orienting every measure so higher values mean more disability. Reverse higher-is-better physical-function means by multiplying by \u22121; SDs remain unchanged. Thus g < 0 favours remote CBT, as explicitly requested. Use a random-effects model. For multi-arm trials with multiple eligible remote-CBT arms, combine arm means and SDs using standard Cochrane formulas, sum sample sizes, and enter the shared control only once. Assign arms from treatment descriptions rather than table column order. Use the reported number analysed or randomised corresponding to the extracted summary data.",
+  "target_effect_measure": "HEDGES_G",
+  "methodology_effect_measure_hint": null,
+  "split_by_timepoint": false,
+  "single_outcome_target": "functional disability"
+}

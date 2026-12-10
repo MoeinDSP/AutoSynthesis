@@ -1,0 +1,21 @@
+{
+  "query": "(\"Fenoldopam\"[Mesh] OR fenoldopam*[tiab] OR \"fenoldopam mesylate\"[tiab] OR Corlopam[tiab] OR \"SKF 82526\"[tiab] OR \"SKF-82526\"[tiab] OR \"SK&F 82526\"[tiab]) AND ((randomized controlled trial[pt] OR controlled clinical trial[pt] OR randomized[tiab] OR placebo[tiab] OR drug therapy[sh] OR randomly[tiab] OR trial[tiab] OR groups[tiab]) NOT (animals[mh] NOT humans[mh]))",
+  "count": 261,
+  "not_found": [],
+  "blocks": {
+    "population": "",
+    "intervention": "(\"Fenoldopam\"[Mesh] OR fenoldopam*[tiab] OR \"fenoldopam mesylate\"[tiab] OR Corlopam[tiab] OR \"SKF 82526\"[tiab] OR \"SKF-82526\"[tiab] OR \"SK&F 82526\"[tiab])",
+    "design": "(randomized controlled trial[pt] OR controlled clinical trial[pt] OR randomized[tiab] OR placebo[tiab] OR drug therapy[sh] OR randomly[tiab] OR trial[tiab] OR groups[tiab]) NOT (animals[mh] NOT humans[mh])"
+  },
+  "notes": "Removed the unrecognized phrase \"fenoldopam mesilate\"[tiab]. The population block remains omitted because all clinical populations are eligible. AKI is an outcome and therefore was not included as a search block. No date or language limits were applied.",
+  "first_attempt": {
+    "query": "(\"Fenoldopam\"[Mesh] OR fenoldopam*[tiab] OR \"fenoldopam mesylate\"[tiab] OR \"fenoldopam mesilate\"[tiab] OR Corlopam[tiab] OR \"SKF 82526\"[tiab] OR \"SKF-82526\"[tiab] OR \"SK&F 82526\"[tiab]) AND ((randomized controlled trial[pt] OR controlled clinical trial[pt] OR randomized[tiab] OR placebo[tiab] OR drug therapy[sh] OR randomly[tiab] OR trial[tiab] OR groups[tiab]) NOT (animals[mh] NOT humans[mh]))",
+    "count": 261,
+    "not_found": [
+      "\"fenoldopam mesilate\"[tiab]"
+    ]
+  },
+  "revised": true,
+  "n_fetched": 261,
+  "model": "openai/gpt-5.6-sol"
+}

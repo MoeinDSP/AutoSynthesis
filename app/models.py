@@ -88,6 +88,9 @@ class MetaAnalysisPlan(BaseModel):
     # never from GroundTruth). Production runs never set this field.
 
     pooling_model: Optional[str] = None
+    # Set from the dashboard's opt-in checkbox (never by the LLM): run the deep, Cochrane-style
+    # PubMed search for this run and cap full-text retrieval at config.EXHAUSTIVE_FULL_TEXT_BUDGET.
+    exhaustive_search: bool = False
     # Meta-analytic model used to pool every outcome group: one of
     # statistics/metafor_engine.POOLING_MODELS -- "FE" (fixed effect), the
     # random-effects estimators "REML"/"DL"/"ML"/"HE"/"HS"/"SJ"/"PM"/"EB", or
@@ -425,7 +428,7 @@ class MetaAnalysisResult(BaseModel):
     effect_measure_source: Literal[
         "explicit_user_request", "explicit_paper_reported",
         "methodology_and_deterministic_agree", "methodology_prior", "deterministic_evidence",
-        "unresolved_fallback",
+        "max_coverage", "unresolved_fallback",
     ] = "unresolved_fallback"
     effect_measure_conflict: Optional[str] = None
 
@@ -470,7 +473,7 @@ class MetaAnalysisGroupResult(BaseModel):
     effect_measure_source: Literal[
         "explicit_user_request", "explicit_paper_reported",
         "methodology_and_deterministic_agree", "methodology_prior", "deterministic_evidence",
-        "unresolved_fallback",
+        "max_coverage", "unresolved_fallback",
     ] = "unresolved_fallback"
     effect_measure_conflict: Optional[str] = None  # human-readable note when two signals disagreed --
                                                      # populated, never silently dropped, per explicit

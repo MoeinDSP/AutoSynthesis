@@ -1,0 +1,38 @@
+{
+  "research_question": "Among acutely ill medical patients receiving venous thromboembolism prophylaxis, what is the effect of extended-duration anticoagulation versus standard-duration anticoagulation on major bleeding reported within 45 days, using only the review's primary analysis?",
+  "treatment_label": "Extended-duration anticoagulation for venous thromboembolism prophylaxis",
+  "control_label": "Standard-duration anticoagulation for venous thromboembolism prophylaxis",
+  "outcome_description": "Major bleeding (event/no event) measured at 45 days or fewer after randomization, restricted to the primary analysis. Extract each trial's reported number of major bleeding events and total randomized in each arm. Exclude symptomatic VTE, all-cause mortality, outcomes measured after 45 days, the COVID-19-only sensitivity analysis, same-extended-agent sensitivity analysis, and subgroup analyses by sex, age, cancer history, D-dimer status, or infection status.",
+  "positive_direction": "For sign-harmonized effects, a positive value means fewer major bleeding events and therefore favors extended-duration anticoagulation; for the requested native risk ratio, RR < 1 favors extended-duration anticoagulation and RR > 1 indicates more bleeding (harm) with extended-duration anticoagulation.",
+  "higher_score_is_worse": true,
+  "search_queries": [
+    "extended duration anticoagulation medical patients major bleeding randomized trial",
+    "prolonged thromboprophylaxis acutely ill medical patients bleeding controlled trial",
+    "extended venous thromboembolism prophylaxis medical inpatients major bleeding trial"
+  ],
+  "inclusion_criteria": [
+    "Randomized controlled trials (individually randomized, cluster-randomized, or cross-over where relevant) and quasi-randomized trials comparing extended-duration with standard-duration anticoagulation; non-randomized and observational designs are not eligible.",
+    "Acutely ill medical patients receiving pharmacologic venous thromboembolism prophylaxis, with an extended-duration anticoagulation arm and a standard-duration anticoagulation control arm.",
+    "Reports quantitative arm-level data for major bleeding at 45 days or fewer from the primary analysis, including the number of events and total randomized per arm or equivalent data from which these can be obtained."
+  ],
+  "exclusion_criteria": [
+    "Not an original empirical study: systematic reviews, meta-analyses, editorials, opinion pieces, theoretical papers, protocols without results, and other non-empirical reports are excluded.",
+    "No comparison between extended-duration anticoagulation and a standard-duration control condition; this also excludes the COVID-19-only sensitivity analysis, same-extended-agent sensitivity analysis, and subgroup analyses by sex, age, cancer history, D-dimer status, or infection status.",
+    "No quantitative outcome data capable of producing an effect size (e.g., arm-level events and randomized totals, means and SDs, t/F values, proportions, or odds ratios); reports containing only double-zero major-bleeding data may be retained descriptively but are not estimable and are excluded from RR pooling without continuity correction.",
+    "Completely unrelated to the research topic, or reports only non-target outcomes such as symptomatic VTE, all-cause mortality, or major bleeding measured exclusively more than 45 days after randomization."
+  ],
+  "moderators_to_extract": [
+    "Randomization design",
+    "Anticoagulant agent and regimen",
+    "Extended- and standard-duration treatment lengths",
+    "Exact major-bleeding ascertainment time within the 45-day window",
+    "Major-bleeding definition or adjudication method",
+    "Clinical characteristics of the acutely ill medical population"
+  ],
+  "search_start_year": 1990,
+  "effect_size_note": "Pool dichotomous major-bleeding data as risk ratios using each trial's reported number of events and total randomized per arm, with extended-duration anticoagulation in the numerator condition. RR < 1 favors extended duration; RR > 1 indicates increased major-bleeding harm. Trials with zero major bleeding events in both arms are not estimable for RR and must be excluded from the pooled estimate without applying a continuity correction, while being documented descriptively. Use only the primary-analysis dataset and one eligible short-term result (45 days or fewer) per trial.",
+  "target_effect_measure": "RR",
+  "methodology_effect_measure_hint": null,
+  "split_by_timepoint": false,
+  "single_outcome_target": "major bleeding"
+}

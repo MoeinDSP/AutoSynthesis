@@ -1,0 +1,38 @@
+{
+  "research_question": "Among hospitalised adults who smoke (admitted for any reason, including cardiovascular admissions), what is the effect of bupropion versus placebo or no bupropion/usual care on smoking abstinence at the longest reported follow-up of at least six months?",
+  "treatment_label": "Bupropion, with any co-intervention such as counselling provided equally to both arms",
+  "control_label": "Placebo or no bupropion/usual care, with any co-intervention such as counselling matched to the bupropion arm",
+  "outcome_description": "Smoking abstinence at the longest reported follow-up of at least six months, expressed as the number abstinent out of all participants randomised in each arm. Select the strictest abstinence definition reported: sustained or continuous abstinence preferred over point-prevalence abstinence, and biochemical validation preferred where available; record the definition and validation method used. Exclude follow-ups of three months or earlier and do not analyse smoking reduction. Apply an intention-to-treat assumption by retaining everyone randomised in the denominator and treating participants lost to follow-up as smoking. Convert reported percentages to event counts using arm-level randomised totals; where tables report analysed samples only, use randomised totals from participant-flow diagrams when available and document the source. In multi-arm studies, retain only the bupropion and eligible placebo/no-bupropion arms, assigning arms by treatment rather than column position. Pool risk ratios with a random-effects model.",
+  "positive_direction": "An effect above the null (RR > 1; equivalently, a positively signed treatment effect) means that smoking abstinence is more frequent with bupropion than with control and therefore favours bupropion.",
+  "higher_score_is_worse": false,
+  "search_queries": [
+    "bupropion hospitalised smokers randomized placebo smoking abstinence trial",
+    "bupropion inpatient hospital smoking cessation controlled trial",
+    "bupropion cardiovascular admission smoking quit randomized trial"
+  ],
+  "inclusion_criteria": [
+    "Randomised controlled trials, including individually randomised, cluster-randomised, or randomised cross-over trials where eligible parallel-period data are available, conducted among adults who smoke and are hospitalised for any reason, including cardiovascular admissions.",
+    "Trials comparing bupropion with placebo or no bupropion/usual care; shared counselling or another non-pharmacological co-intervention is permitted when delivered comparably in both included arms so that the arms differ by bupropion.",
+    "Trials reporting quantitative smoking-abstinence data at one or more follow-ups of at least six months, permitting extraction or derivation of abstinent-event counts and randomised arm totals at the longest eligible follow-up."
+  ],
+  "exclusion_criteria": [
+    "Not an original empirical study: systematic reviews, meta-analyses, editorials, opinion pieces, protocols without results, and theoretical papers are excluded.",
+    "No eligible comparison between a bupropion treatment arm and a placebo or no-bupropion/usual-care control arm; this includes controls receiving another smoking-cessation drug such as nicotine replacement therapy or varenicline and arms that cannot isolate the effect of bupropion.",
+    "No quantitative outcome data capable of producing an effect size\u2014such as arm-level proportions or counts, means with standard deviations, t/F statistics, or odds ratios\u2014and specifically no smoking-abstinence event data with usable randomised denominators at a follow-up of at least six months.",
+    "Completely unrelated to the research topic, including studies confined to outpatients, non-adult or non-smoking populations, non-randomised studies, trials of non-drug interventions without bupropion, and reports limited to short-term quitting, smoking reduction, adverse events, cardiovascular events, or withdrawal symptoms."
+  ],
+  "moderators_to_extract": [
+    "Reason for hospital admission, including cardiovascular versus other admission",
+    "Bupropion dose, formulation, treatment duration, and timing of initiation relative to hospitalisation or discharge",
+    "Control type: placebo versus no bupropion/usual care",
+    "Abstinence definition and validation: sustained/continuous versus point prevalence, and biochemically validated versus self-report",
+    "Length of the selected follow-up in months",
+    "Type and intensity of counselling or other matched co-interventions"
+  ],
+  "search_start_year": 1990,
+  "effect_size_note": "Pool arm-level risk ratios for being abstinent (bupropion divided by control) using a random-effects model. Use only the longest follow-up of at least six months from each trial. Use the strictest available abstinence definition, favouring sustained/continuous and biochemically validated abstinence. Analyse all randomised participants, counting loss to follow-up as smoking. For multi-arm trials, include only the eligible bupropion and placebo/no-bupropion arms; when counselling is used, compare arms differing only in bupropion. Do not pool any other outcome.",
+  "target_effect_measure": "RR",
+  "methodology_effect_measure_hint": null,
+  "split_by_timepoint": false,
+  "single_outcome_target": "smoking abstinence"
+}

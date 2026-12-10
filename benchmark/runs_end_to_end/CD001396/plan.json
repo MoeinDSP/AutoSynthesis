@@ -1,0 +1,38 @@
+{
+  "research_question": "Among women with prospectively diagnosed premenstrual syndrome (PMS) or premenstrual dysphoric disorder (PMDD), what is the effect of an SSRI (including sertraline, fluoxetine, paroxetine, escitalopram, citalopram, or a similar SSRI), administered continuously, during the luteal phase only, or from symptom onset, compared with placebo, on women's self-rated overall premenstrual symptoms at the end of treatment?",
+  "treatment_label": "Selective serotonin reuptake inhibitor (SSRI), administered continuously, in the luteal phase only, or from symptom onset",
+  "control_label": "Placebo",
+  "outcome_description": "Woman's own overall rating of premenstrual symptoms at end of treatment, using one eligible self-rated global or overall symptom measure per trial (preferably the trial's prespecified primary overall measure), such as a daily symptom-diary total (e.g., DRSP, DSRF, Penn Daily Symptom Report, or COPE total), visual analogue scale total, or Patient Global Evaluation. Extract the end-of-treatment mean, SD, and number analysed per arm from the final treatment cycle or the cycle designated primary. If end values are unavailable, use mean change from baseline and SD of change in both arms and flag the use of change scores; never combine an end value in one arm with a change score in the other. Convert SE/SEM to SD using SD = SE \u00d7 sqrt(n). Orient scales so higher raw scores denote more severe symptoms. Exclude clinician-rated outcomes, physical symptoms alone, adverse events, dropouts, and functional impairment. For multiple eligible symptom measures, select one according to a prespecified hierarchy: prespecified primary overall self-rating, validated daily diary total, other validated overall self-rating, then Patient Global Evaluation. For multi-arm trials, form a separate comparison for each eligible SSRI arm and divide the shared placebo sample size equally across comparisons while retaining its mean and SD. For cross-over trials, use first-period data where available; otherwise use reported means and SDs and flag that paired-period data could not be incorporated.",
+  "positive_direction": "A positive harmonised Hedges' g means fewer self-rated overall premenstrual symptoms with the SSRI than with placebo and therefore favours the SSRI.",
+  "higher_score_is_worse": true,
+  "search_queries": [
+    "premenstrual syndrome PMDD SSRI placebo randomized trial symptoms",
+    "premenstrual dysphoric disorder sertraline fluoxetine paroxetine placebo controlled",
+    "premenstrual symptoms escitalopram citalopram SSRI randomized placebo"
+  ],
+  "inclusion_criteria": [
+    "Randomised, placebo-controlled trials, including individually randomised parallel-group and randomised cross-over trials, in women with PMS or PMDD diagnosed using DSM or equivalent diagnostic criteria.",
+    "An eligible SSRI (e.g., sertraline, fluoxetine, paroxetine, escitalopram, citalopram, or another SSRI) administered continuously, during the luteal phase only, or from symptom onset, with an eligible placebo comparison arm.",
+    "Reports a woman's self-rated overall premenstrual symptom outcome with quantitative end-of-treatment or, if necessary, change-from-baseline data sufficient to calculate a standardised mean difference."
+  ],
+  "exclusion_criteria": [
+    "Not an original empirical study: systematic reviews, meta-analyses, editorials, opinion pieces, theoretical papers, protocols, and other non-empirical reports are excluded.",
+    "No comparison between an eligible SSRI treatment condition and a placebo control condition; this includes trials without placebo and trials whose main active treatment is a non-SSRI antidepressant, herbal product, calcium, or another non-SSRI therapy. In multi-comparator trials containing an SSRI and placebo, retain only those eligible arms.",
+    "No quantitative outcome data capable of producing an effect size, such as arm-level means and SDs (including SDs derivable from SE/SEM), suitable t/F statistics, proportions, or odds ratios; authors may be contacted for missing summary data.",
+    "Completely unrelated to SSRIs for diagnosed PMS/PMDD, or reports only ineligible outcomes such as clinician-rated scales, isolated physical symptoms, adverse events, dropouts, or functional impairment."
+  ],
+  "moderators_to_extract": [
+    "SSRI agent and dose",
+    "Dosing regimen (continuous, luteal-phase only, or symptom-onset)",
+    "Diagnosis (PMS, PMDD, or mixed) and diagnostic criteria",
+    "Study design (parallel-group or cross-over) and cross-over data source (first period versus reported combined periods)",
+    "Treatment duration and treatment cycle used for extraction",
+    "Outcome instrument and value type (end-of-treatment versus change from baseline)"
+  ],
+  "search_start_year": 1987,
+  "effect_size_note": "Pool using a random-effects model and Hedges' g standardised mean differences. The user's requested reporting convention is the conventional treatment-minus-placebo SMD after orienting all scales so higher scores mean more symptoms; under that convention, g < 0 indicates fewer symptoms with the SSRI and favours the SSRI. Any scale originally scored with higher values indicating improvement must be reverse-signed before analysis. The harmonised positive-direction field is specified for the analysis system's benefit-oriented sign convention; if estimates are displayed in the user's requested convention, multiply the harmonised estimates and confidence limits by -1 and label clearly so negative values favour SSRI. Use one eligible overall self-rated measure per trial. For shared-placebo multi-arm trials, split placebo n equally without changing the placebo mean or SD. Use first-period cross-over data when reported; otherwise analyse the reported means and SDs as available and disclose the limitation. Do not mix end scores and change scores within a comparison.",
+  "target_effect_measure": "HEDGES_G",
+  "methodology_effect_measure_hint": null,
+  "split_by_timepoint": false,
+  "single_outcome_target": "self-rated overall premenstrual symptoms"
+}

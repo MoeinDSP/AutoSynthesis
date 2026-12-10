@@ -1,0 +1,46 @@
+[
+  {
+    "outcome_group_key": "fear of falling",
+    "outcome_family": "fear of falling",
+    "comparison_family": null,
+    "follow_up_timepoint": "Long-term follow-up",
+    "label": "fear of falling",
+    "k": 2,
+    "n_total": 647,
+    "study_ids": [
+      "study_5",
+      "study_9"
+    ],
+    "insufficient_data": false,
+    "single_effect_g": null,
+    "result": {
+      "pooled_g": -0.210317828383612,
+      "pooled_effect": -0.210317828383612,
+      "pooled_se": 0.3019325046656025,
+      "ci_lower": -0.8020946632901647,
+      "ci_upper": 0.3814590065229406,
+      "z_value": -0.6965723303509307,
+      "p_value": 0.48607047701487727,
+      "tau_squared": 0.169284,
+      "tau": 0.4114,
+      "i_squared": 92.83,
+      "h_squared": 13.946,
+      "q_statistic": 13.946,
+      "q_df": 1,
+      "q_p_value": 0.0002,
+      "k": 2,
+      "n_total": 647,
+      "method": "REML",
+      "effect_measure": "SMD",
+      "computation_scale": "SMD",
+      "effect_measure_source": "explicit_user_request",
+      "effect_measure_conflict": "paper(s) explicitly report mean difference, but rows in this group do not share a common outcome_units value -- MD is scale-dependent (unlike RR/OR/HR), so this signal is not trusted alone; falling through to standardized-effect pooling",
+      "favors_treatment": true
+    },
+    "effect_measure": "SMD",
+    "computation_scale": "SMD",
+    "effect_measure_source": "explicit_user_request",
+    "effect_measure_conflict": "paper(s) explicitly report mean difference, but rows in this group do not share a common outcome_units value -- MD is scale-dependent (unlike RR/OR/HR), so this signal is not trusted alone; falling through to standardized-effect pooling",
+    "split_reason": null
+  }
+]

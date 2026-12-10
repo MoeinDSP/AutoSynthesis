@@ -1,0 +1,38 @@
+{
+  "research_question": "Among adults aged 50 years or older, what is the effect of live attenuated Oka/Merck herpes zoster vaccine (Zostavax), compared with placebo, on the risk of experiencing one or more adverse events of any type during the short-term post-vaccination safety follow-up?",
+  "treatment_label": "Live attenuated Oka/Merck herpes zoster vaccine (Zostavax)",
+  "control_label": "Placebo",
+  "outcome_description": "Dichotomous participant-level outcome: number of participants with one or more adverse events of any type (injection-site or systemic, vaccine-related or not) during the short-term post-vaccination safety follow-up defined by each paper (for example, days 0\u201328 or 0\u201342), divided by the number randomised or vaccinated in each arm. Use the time window covering all adverse events collected after vaccination when several windows are reported, not multi-year follow-up. Exclude vaccine-related adverse events alone, injection-site events alone, systemic events alone, serious adverse events, hospitalisations, deaths, herpes-zoster efficacy, post-herpetic neuralgia, immunogenicity, and all other outcomes. For a safety substudy, use its outcome counts and denominators rather than whole-trial counts where this outcome was not measured in all participants. Prefer the number randomised as denominator when reported, even if published percentages use a smaller complete-safety group; if only percentages are reported, derive counts using the arm denominator to which they refer. Include only eligible vaccine and placebo arms; combine multiple eligible vaccine batches or doses by summing events and participants.",
+  "positive_direction": "For the requested RR, RR > 1 means that more participants experienced one or more adverse events with live zoster vaccine than with placebo (greater harm from vaccine; favors placebo), whereas RR < 1 means fewer participants experienced an adverse event with vaccine. If an SMD/Hedges g representation is ever required for harmonisation, orient a positive value analogously as more adverse events with vaccine (worse outcome), not as benefit.",
+  "higher_score_is_worse": true,
+  "search_queries": [
+    "Zostavax live attenuated zoster vaccine placebo randomized adverse events trial",
+    "Oka Merck herpes zoster vaccine controlled trial any adverse event",
+    "live zoster vaccine placebo safety adverse events adults randomized"
+  ],
+  "inclusion_criteria": [
+    "Randomised, placebo-controlled trials (including individually randomised or cluster-randomised trials) comparing the live attenuated Oka/Merck herpes zoster vaccine (Zostavax) with placebo; participants must be assigned to eligible vaccine versus placebo arms.",
+    "Adults aged 50 years or older, or a separately extractable subgroup meeting that age criterion.",
+    "Reports quantitative short-term post-vaccination data for participants with one or more adverse events of any type, with usable event counts and arm denominators or sufficient statistics to derive them; eligible safety substudies of larger randomised trials are included."
+  ],
+  "exclusion_criteria": [
+    "Not an original empirical study: systematic reviews, meta-analyses, editorials, opinion pieces, theoretical papers, protocols without results, and other non-empirical reports are excluded.",
+    "No comparison between an eligible live zoster vaccine treatment arm and a placebo control condition, including single-arm studies and trials comparing two vaccines without placebo.",
+    "No quantitative outcome data capable of producing an effect size (such as event counts with denominators, proportions, odds ratios, or other sufficient statistics); reports limited to ineligible safety outcomes such as serious, injection-site-only, systemic-only, or vaccine-related-only events are excluded.",
+    "Completely unrelated to the research topic, or evaluates recombinant/non-live zoster vaccine, a different vaccine, an ineligible vaccination schedule without an eligible Zostavax arm, efficacy against herpes zoster or post-herpetic neuralgia, immunogenicity, hospitalisation, or death rather than any adverse event."
+  ],
+  "moderators_to_extract": [
+    "Participant age distribution (50\u201359, 60\u201369, \u226570 years, or study mean/median and range)",
+    "Safety follow-up duration and ascertainment window",
+    "Adverse-event ascertainment method (active diary/card, structured contact, passive reporting, or mixed)",
+    "Safety-substudy status versus full-trial safety cohort",
+    "Vaccine dose, formulation, potency, batch, and schedule",
+    "Trial size and risk-of-bias domains, including randomisation, allocation concealment, blinding, attrition, and selective reporting"
+  ],
+  "search_start_year": 1990,
+  "effect_size_note": "Pool risk ratios using a random-effects model. Define events as participants with at least one adverse event of any type and totals as participants randomised to each eligible arm when available; otherwise use the reported vaccinated denominator. If percentages alone are reported, convert them to counts using the arm size to which the percentages refer, documenting rounding. For safety substudies, use substudy counts and denominators only. Combine multiple eligible vaccine batches or doses into one vaccine group by summing participant-event counts and denominators; do not include arms receiving a different vaccine or schedule. Use each paper's short-term safety period and, where several windows are available, select the window covering all adverse events collected after vaccination rather than long-term follow-up. RR > 1 indicates greater adverse-event occurrence with vaccine. Assess heterogeneity (tau-squared and I-squared), report a 95% confidence interval and prediction interval where estimable, conduct sensitivity analyses by risk of bias and denominator choice where feasible, and evaluate small-study effects only if enough studies are available. Document study selection with a PRISMA 2020 flow diagram, duplicate screening/extraction, reasons for full-text exclusion, risk-of-bias assessment, and certainty of evidence.",
+  "target_effect_measure": "RR",
+  "methodology_effect_measure_hint": null,
+  "split_by_timepoint": false,
+  "single_outcome_target": "one or more adverse events of any type"
+}

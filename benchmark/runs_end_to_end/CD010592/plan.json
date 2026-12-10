@@ -1,0 +1,38 @@
+{
+  "research_question": "In adults and adolescents aged 12 years or older with non-allergic rhinitis, what is the effect of intranasal corticosteroids, at a selected dose of 200\u2013400 \u00b5g/day in multi-dose trials, compared with placebo on the risk of experiencing epistaxis at any point during treatment or follow-up?",
+  "treatment_label": "Intranasal corticosteroids (200\u2013400 \u00b5g/day where a dose must be selected from a multi-dose trial)",
+  "control_label": "Placebo intranasal treatment",
+  "outcome_description": "Epistaxis (nosebleed) as a dichotomous adverse event: number of participants experiencing at least one epistaxis event and total participants per arm, measured at any point during treatment or follow-up. Include epistaxis regardless of whether it was actively assessed, spontaneously reported, or recorded using a diary or questionnaire; exclude counts of episodes and all other adverse, symptom, quality-of-life, and airflow outcomes.",
+  "positive_direction": "A positive effect means intranasal corticosteroids favorably reduce the risk of epistaxis compared with placebo; for the requested risk-difference analysis, this corresponds to coding the effect so that positive values indicate fewer participants with epistaxis in the corticosteroid arm.",
+  "higher_score_is_worse": true,
+  "search_queries": [
+    "non-allergic rhinitis intranasal corticosteroid placebo randomized trial epistaxis",
+    "vasomotor rhinitis nasal steroid placebo controlled nosebleed adverse event",
+    "nonallergic rhinitis intranasal glucocorticoid placebo trial safety epistaxis"
+  ],
+  "inclusion_criteria": [
+    "Randomized controlled trials only, including individually randomized, cluster-randomized, or randomized cross-over trials where eligible arm-level dichotomous epistaxis data can be extracted without violating the randomized comparison.",
+    "Participants are adults or adolescents aged at least 12 years with non-allergic rhinitis; include broadly eligible non-allergic/vasomotor rhinitis populations and mixed-age samples when data for participants aged 12 years or older are available or the study population is clearly within the eligible age range.",
+    "Trials compare an intranasal corticosteroid with placebo and report, or permit derivation of, the number of participants experiencing epistaxis and the total number assessed in each arm at any time during treatment or follow-up; epistaxis may be actively elicited, spontaneously reported, or recorded in a diary/questionnaire."
+  ],
+  "exclusion_criteria": [
+    "Not an original completed empirical study: systematic reviews, meta-analyses, editorials, opinion pieces, theoretical papers, conference/commentary items without original results, and study protocols are excluded.",
+    "No randomized comparison between an eligible intranasal corticosteroid treatment and placebo control condition; all non-randomized and quasi-randomized studies are excluded.",
+    "No quantitative dichotomous epistaxis data capable of producing an effect size: the number of participants with epistaxis and arm totals, or data from which these can be derived (such as proportions), are required; studies reporting only other adverse events, episode counts without participant risks, nasal symptom scores, quality of life, or airflow outcomes are excluded.",
+    "Completely unrelated to the research topic, including ineligible conditions/populations, non-intranasal corticosteroid interventions, absence of an eligible 200\u2013400 \u00b5g/day corticosteroid arm when dose selection is required, or no epistaxis outcome."
+  ],
+  "moderators_to_extract": [
+    "Intranasal corticosteroid molecule/formulation",
+    "Selected daily corticosteroid dose within 200\u2013400 \u00b5g/day",
+    "Treatment duration and timing of adverse-event assessment/follow-up",
+    "Epistaxis ascertainment method (active assessment, spontaneous report, diary, or questionnaire)",
+    "Population age group (adolescents, adults, or mixed)",
+    "Trial design and unit of randomization (parallel, cross-over, or cluster)"
+  ],
+  "search_start_year": 1970,
+  "effect_size_note": "Pool participant-level risk differences for epistaxis, oriented as risk in placebo minus risk in intranasal corticosteroid so positive values favor corticosteroid treatment. Use each participant once for the relevant analysis and treat occurrence of one or more nosebleeds as the event. For multi-dose trials, select one eligible corticosteroid arm within 200\u2013400 \u00b5g/day according to a prespecified rule (prefer the arm closest to the midpoint, 300 \u00b5g/day; if tied, prefer the lower dose) rather than reusing the shared placebo; alternatively, combine eligible corticosteroid arms only when this preserves independent groups. Do not double-count a shared placebo group. Pool epistaxis as one outcome across the reported treatment/follow-up observation period rather than separating timepoints.",
+  "target_effect_measure": "RD",
+  "methodology_effect_measure_hint": null,
+  "split_by_timepoint": false,
+  "single_outcome_target": "epistaxis"
+}

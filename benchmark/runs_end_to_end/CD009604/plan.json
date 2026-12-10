@@ -1,0 +1,38 @@
+{
+  "research_question": "Among children and adults, what is the effect of consuming an iron-fortified condiment or seasoning, compared with the same condiment or seasoning without added iron, on serum or plasma ferritin concentration at the end of the intervention?",
+  "treatment_label": "Iron-fortified condiment or seasoning (iron alone, or iron plus other micronutrients that are added equally to both trial arms)",
+  "control_label": "The same condiment or seasoning without added iron",
+  "outcome_description": "Serum or plasma ferritin concentration at the end of the intervention, expressed in \u00b5g/L (equivalent to ng/mL). Extract the arithmetic mean, SD, and number of participants in each arm. Prefer end-of-intervention values; if only change from baseline is reported, use mean change and SD of change for both arms and flag the use of change scores, never mixing an end value in one arm with a change score in the other. When several follow-up times are reported, use the last. Do not pool haemoglobin, anaemia prevalence, iron deficiency, soluble transferrin receptor, body iron, growth, or adverse effects.",
+  "positive_direction": "A positive mean difference means that ferritin concentration is higher with the iron-fortified condiment than with the same unfortified condiment and therefore favours fortification.",
+  "higher_score_is_worse": false,
+  "search_queries": [
+    "iron fortified condiment seasoning ferritin randomized controlled trial",
+    "fortified soy sauce fish sauce curry powder salt ferritin trial",
+    "iron fortification condiment plasma serum ferritin cluster randomized"
+  ],
+  "inclusion_criteria": [
+    "Randomised controlled trials, including individually randomised and cluster-randomised controlled trials, of iron fortification of a condiment or seasoning; cross-over trials are eligible only if valid arm-level ferritin data for the randomized comparison can be extracted without carry-over contamination.",
+    "Children or adults consuming an iron-fortified condiment or seasoning compared directly with the same condiment or seasoning without added iron; co-fortification is eligible when any additional micronutrients are added equally to both arms.",
+    "Trials reporting quantitative serum or plasma ferritin data at the end of intervention, or change-from-baseline ferritin data when end values are unavailable, with sufficient information to derive an arm-level mean, SD, and sample size."
+  ],
+  "exclusion_criteria": [
+    "Not an original empirical study: systematic reviews, meta-analyses, editorials, opinion pieces, theoretical papers, protocols without results, and other non-empirical reports are excluded.",
+    "No comparison between an iron-fortified condiment or seasoning and the same condiment or seasoning without added iron; specifically exclude controls receiving iron supplements or a different fortified food.",
+    "No quantitative ferritin outcome data that can produce an effect size; means and SDs or convertible information such as SE/SEM, confidence intervals, or relevant t/F statistics are required (proportions or odds ratios alone are insufficient for this continuous outcome).",
+    "Completely unrelated to iron-fortified condiments or seasonings, or reports only non-target outcomes such as haemoglobin, anaemia, iron deficiency, soluble transferrin receptor, body iron, growth, or adverse effects without usable serum/plasma ferritin."
+  ],
+  "moderators_to_extract": [
+    "Participant age group (children versus adults)",
+    "Condiment or seasoning type (for example soy sauce, fish sauce, curry powder, or salt)",
+    "Iron compound, formulation, and daily iron dose",
+    "Intervention duration and selected final follow-up time",
+    "Randomisation unit/design (individual versus cluster) and clustering adjustment method",
+    "Co-fortification status and population baseline iron status"
+  ],
+  "search_start_year": 1960,
+  "effect_size_note": "Pool arm-level mean differences using a random-effects model, with MD = fortified minus unfortified, in \u00b5g/L. Use the last reported follow-up. Convert ng/mL directly to \u00b5g/L and convert pmol/L to \u00b5g/L by multiplying by 0.445; record every original unit and conversion. Convert SE/SEM to SD as SD = SE \u00d7 sqrt(n), checking table footnotes to determine whether values shown with \u00b1 are SD or SE. If ferritin is reported as a geometric mean with a confidence interval or on a log scale, use arithmetic mean and SD when supplied; otherwise record the geometric mean explicitly and flag it rather than silently treating it as arithmetic. For cluster-randomised trials, adjust both arm sample sizes by the design effect DE = 1 + (average cluster size - 1) \u00d7 ICC using the reported ICC. If no ICC is reported, document this and use the paper's own cluster-adjusted analysis when available; do not invent an ICC. In multi-arm trials, retain only the relevant fortified-condiment and matching unfortified-condiment arms; ignore arms involving other interventions such as iron tablets or nutrition education. If multiple eligible fortified arms share one unfortified control, combine the fortified arms using standard Cochrane formulas where clinically appropriate so the control is not double-counted; otherwise select or split comparisons according to a prespecified dependency rule. Assess risk of bias with RoB 2, including the cluster-trial extension where applicable; evaluate heterogeneity with tau-squared, I-squared, and the Q test; inspect influence/outliers and perform sensitivity analyses for change-score use, geometric-mean reporting, cluster adjustment, and high risk of bias. Assess small-study effects with funnel plots and an appropriate asymmetry test only when at least 10 independent comparisons are available. Rate certainty for the ferritin outcome using GRADE and report study selection using a PRISMA 2020 flow diagram.",
+  "target_effect_measure": "MD",
+  "methodology_effect_measure_hint": null,
+  "split_by_timepoint": false,
+  "single_outcome_target": "serum or plasma ferritin concentration"
+}

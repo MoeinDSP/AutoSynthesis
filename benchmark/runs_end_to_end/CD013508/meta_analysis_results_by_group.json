@@ -1,0 +1,72 @@
+[
+  {
+    "outcome_group_key": "depression symptoms::measure=SMD",
+    "outcome_family": "depression symptoms",
+    "comparison_family": null,
+    "follow_up_timepoint": "12 months",
+    "label": "depression symptoms",
+    "k": 8,
+    "n_total": 3045,
+    "study_ids": [
+      "study_15",
+      "study_3",
+      "study_5",
+      "study_7",
+      "study_13",
+      "study_14",
+      "study_19",
+      "study_23"
+    ],
+    "insufficient_data": false,
+    "single_effect_g": null,
+    "result": {
+      "pooled_g": -0.33820559692887003,
+      "pooled_effect": -0.33820559692887003,
+      "pooled_se": 0.10991706109239961,
+      "ci_lower": -0.5536390779564622,
+      "ci_upper": -0.12277211590127796,
+      "z_value": -3.0769163000506734,
+      "p_value": 0.00209154020954796,
+      "tau_squared": 0.078468,
+      "tau": 0.2801,
+      "i_squared": 86.28,
+      "h_squared": 7.288,
+      "q_statistic": 33.962,
+      "q_df": 7,
+      "q_p_value": 0.0,
+      "k": 8,
+      "n_total": 3045,
+      "method": "REML",
+      "effect_measure": "SMD",
+      "computation_scale": "SMD",
+      "effect_measure_source": "explicit_user_request",
+      "effect_measure_conflict": null,
+      "favors_treatment": true
+    },
+    "effect_measure": "SMD",
+    "computation_scale": "SMD",
+    "effect_measure_source": "explicit_user_request",
+    "effect_measure_conflict": null,
+    "split_reason": "rows in this outcome group report incompatible effect measures (MD, SMD); auto-split and pooled separately rather than mixed on a common fallback scale"
+  },
+  {
+    "outcome_group_key": "depression symptoms::measure=MD",
+    "outcome_family": "depression symptoms",
+    "comparison_family": null,
+    "follow_up_timepoint": "Later than 6 but before 12 months",
+    "label": "depression symptoms",
+    "k": 1,
+    "n_total": 17,
+    "study_ids": [
+      "study_17"
+    ],
+    "insufficient_data": true,
+    "single_effect_g": 0.987742,
+    "result": null,
+    "effect_measure": "SMD",
+    "computation_scale": "SMD",
+    "effect_measure_source": "explicit_user_request",
+    "effect_measure_conflict": "user requested SMD, but the paper(s) explicitly report MD -- user request kept as authoritative",
+    "split_reason": "rows in this outcome group report incompatible effect measures (MD, SMD); auto-split and pooled separately rather than mixed on a common fallback scale"
+  }
+]

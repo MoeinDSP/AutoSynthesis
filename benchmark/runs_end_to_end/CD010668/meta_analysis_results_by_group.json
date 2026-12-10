@@ -1,0 +1,48 @@
+[
+  {
+    "outcome_group_key": "\u22654-point reduction in selena-sledai at 52 weeks",
+    "outcome_family": "\u22654-point reduction in SELENA-SLEDAI at 52 weeks",
+    "comparison_family": null,
+    "follow_up_timepoint": null,
+    "label": "\u22654-point reduction in SELENA-SLEDAI at 52 weeks",
+    "k": 4,
+    "n_total": 1924,
+    "study_ids": [
+      "study_1",
+      "study_2",
+      "study_3",
+      "study_4"
+    ],
+    "insufficient_data": false,
+    "single_effect_g": null,
+    "result": {
+      "pooled_g": 1.281017413861738,
+      "pooled_effect": 1.281017413861738,
+      "pooled_se": 0.058141808153056265,
+      "ci_lower": 1.1430484436442194,
+      "ci_upper": 1.4356396036770147,
+      "z_value": 4.259492861478617,
+      "p_value": 2.048912420625963e-05,
+      "tau_squared": 0.0,
+      "tau": 0.0,
+      "i_squared": 0.0,
+      "h_squared": 1.0,
+      "q_statistic": 0.7,
+      "q_df": 2,
+      "q_p_value": 0.7046,
+      "k": 3,
+      "n_total": 1660,
+      "method": "REML",
+      "effect_measure": "RR",
+      "computation_scale": "RR",
+      "effect_measure_source": "explicit_user_request",
+      "effect_measure_conflict": "user requested RR, but the paper(s) explicitly report OR -- user request kept as authoritative; 1 row(s) excluded from native RR pooling for lacking raw inputs: ['study_3']",
+      "favors_treatment": null
+    },
+    "effect_measure": "RR",
+    "computation_scale": "RR",
+    "effect_measure_source": "explicit_user_request",
+    "effect_measure_conflict": "user requested RR, but the paper(s) explicitly report OR -- user request kept as authoritative; 1 row(s) excluded from native RR pooling for lacking raw inputs: ['study_3']",
+    "split_reason": null
+  }
+]

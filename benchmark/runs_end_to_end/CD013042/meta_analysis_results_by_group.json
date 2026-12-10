@@ -1,0 +1,49 @@
+[
+  {
+    "outcome_group_key": "pain intensity",
+    "outcome_family": "pain intensity",
+    "comparison_family": null,
+    "follow_up_timepoint": null,
+    "label": "pain intensity",
+    "k": 5,
+    "n_total": 403,
+    "study_ids": [
+      "study_1",
+      "study_2",
+      "study_5",
+      "study_6",
+      "study_7"
+    ],
+    "insufficient_data": false,
+    "single_effect_g": null,
+    "result": {
+      "pooled_g": -4.717771180096245,
+      "pooled_effect": -4.717771180096245,
+      "pooled_se": 3.7682726170877845,
+      "ci_lower": -12.103449793516795,
+      "ci_upper": 2.667907433324305,
+      "z_value": -1.251971834177501,
+      "p_value": 0.21058012735685866,
+      "tau_squared": 51.883671,
+      "tau": 7.203,
+      "i_squared": 79.82,
+      "h_squared": 4.954,
+      "q_statistic": 14.995,
+      "q_df": 4,
+      "q_p_value": 0.0047,
+      "k": 5,
+      "n_total": 403,
+      "method": "REML",
+      "effect_measure": "MD",
+      "computation_scale": "MD",
+      "effect_measure_source": "explicit_user_request",
+      "effect_measure_conflict": "paper(s) explicitly report mean difference, but rows in this group do not share a common outcome_units value -- MD is scale-dependent (unlike RR/OR/HR), so this signal is not trusted alone; falling through to standardized-effect pooling; instrument range stated for only 4/5 row(s) -- no 0-100 rescaling applied (MD pooled in the papers' raw units)",
+      "favors_treatment": true
+    },
+    "effect_measure": "MD",
+    "computation_scale": "MD",
+    "effect_measure_source": "explicit_user_request",
+    "effect_measure_conflict": "paper(s) explicitly report mean difference, but rows in this group do not share a common outcome_units value -- MD is scale-dependent (unlike RR/OR/HR), so this signal is not trusted alone; falling through to standardized-effect pooling; instrument range stated for only 4/5 row(s) -- no 0-100 rescaling applied (MD pooled in the papers' raw units)",
+    "split_reason": null
+  }
+]

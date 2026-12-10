@@ -1,0 +1,38 @@
+{
+  "research_question": "Among women undergoing hysterectomy for benign gynaecological disease, what is the effect of laparoscopic hysterectomy\u2014laparoscopically assisted vaginal hysterectomy, total laparoscopic hysterectomy, or laparoscopic hysterectomy of unspecified type\u2014compared with vaginal hysterectomy on the number of women receiving any blood transfusion during the operation, hospital stay, or reported follow-up?",
+  "treatment_label": "Laparoscopic hysterectomy (laparoscopically assisted vaginal hysterectomy, total laparoscopic hysterectomy, or laparoscopic hysterectomy of unspecified type)",
+  "control_label": "Vaginal hysterectomy",
+  "outcome_description": "Any blood transfusion: number of women who received at least one intra-operative or post-operative blood transfusion out of the number randomised to each arm, measured during the operation and hospital stay or through the end of reported follow-up. Use intention-to-treat denominators. Do not substitute blood-loss volume, haemoglobin change, haematoma, or other complications. Retain trials with zero transfusions in both arms as visible zero-event rows, recognizing that they contribute no weight to the odds-ratio estimate. Assign groups from procedure descriptions rather than table position. For eligible multi-arm trials with multiple laparoscopic approaches sharing one vaginal-hysterectomy arm, enter each laparoscopic approach as a separate comparison and divide the shared vaginal arm's events and total equally across comparisons; exclude abdominal and robotic arms.",
+  "positive_direction": "An OR greater than 1 (equivalently, a positive log OR) means that blood transfusion was more common with laparoscopic hysterectomy than with vaginal hysterectomy, indicating harm from the laparoscopic approach and favoring vaginal hysterectomy; an OR less than 1 favors laparoscopic hysterectomy.",
+  "higher_score_is_worse": true,
+  "search_queries": [
+    "laparoscopic hysterectomy vaginal hysterectomy randomized trial blood transfusion",
+    "laparoscopically assisted vaginal hysterectomy vaginal hysterectomy controlled trial transfusion",
+    "total laparoscopic hysterectomy vaginal hysterectomy randomised comparison transfusion"
+  ],
+  "inclusion_criteria": [
+    "Randomised controlled trials, including individually randomised, cluster-randomised, or eligible randomised multi-arm trials, that directly compare at least one eligible laparoscopic hysterectomy approach with vaginal hysterectomy; non-randomised and quasi-randomised studies are not eligible.",
+    "Women undergoing hysterectomy for benign gynaecological disease, with malignant-disease populations eligible only if separable benign-disease results are reported.",
+    "Reports quantitative arm-level data on the number of women receiving any intra-operative or post-operative blood transfusion and the number randomised, or provides sufficient information to derive those counts."
+  ],
+  "exclusion_criteria": [
+    "Not an original empirical study: systematic reviews, meta-analyses, editorials, opinion pieces, protocols without results, and theoretical papers are excluded.",
+    "No eligible direct comparison between laparoscopic hysterectomy and vaginal hysterectomy; comparisons only with abdominal or robotic hysterectomy are excluded, although ineligible arms in otherwise eligible multi-arm trials are ignored.",
+    "No quantitative transfusion outcome data capable of producing an effect size, such as arm-level event counts and denominators, proportions, or an odds ratio with sufficient supporting information; blood loss, haemoglobin decrease, and haematoma alone are insufficient.",
+    "Completely unrelated to the research topic, non-randomised, or restricted to malignant gynaecological disease without separately extractable benign-disease data."
+  ],
+  "moderators_to_extract": [
+    "Laparoscopic procedure subtype (laparoscopically assisted vaginal, total laparoscopic, or unspecified laparoscopic hysterectomy)",
+    "Timing/ascertainment window for transfusion (intra-operative, postoperative/in-hospital, or through later follow-up)",
+    "Trial structure (two-arm versus multi-arm with a split shared vaginal-hysterectomy comparator)",
+    "Clinical indication for hysterectomy and eligibility criteria",
+    "Geographic setting and publication year",
+    "Risk-of-bias domains, especially randomisation, allocation concealment, missing outcome data, and selective reporting"
+  ],
+  "search_start_year": 1988,
+  "effect_size_note": "Calculate odds ratios directly from transfusion event counts, with laparoscopic hysterectomy as treatment and vaginal hysterectomy as control. Use a fixed-effect Mantel-Haenszel model when available; otherwise use a random-effects model. Preserve double-zero trials as visible rows with their randomised arm sizes, but assign them no weight in the OR. Use intention-to-treat denominators. For multiple eligible laparoscopic arms sharing one vaginal-hysterectomy comparator, create one comparison per laparoscopic arm and split the vaginal arm's total and events equally to avoid double counting; document any fractional allocations. Do not pool operating time, hospital stay, non-transfusion complications, return to normal activities, conversion to laparotomy, pain, cost, blood-loss volume, haemoglobin drop, or haematoma.",
+  "target_effect_measure": "OR",
+  "methodology_effect_measure_hint": null,
+  "split_by_timepoint": false,
+  "single_outcome_target": "blood transfusion"
+}

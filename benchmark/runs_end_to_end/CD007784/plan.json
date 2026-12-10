@@ -1,0 +1,38 @@
+{
+  "research_question": "In adults with chronic kidney disease not requiring dialysis, what is the effect of statins (HMG-CoA reductase inhibitors) versus placebo or no statin treatment, with co-interventions given equally to both arms, on end-of-treatment urinary protein excretion?",
+  "treatment_label": "Statin therapy (e.g. pravastatin, atorvastatin, rosuvastatin, fluvastatin, lovastatin, cerivastatin or simvastatin) in adults with non-dialysis chronic kidney disease",
+  "control_label": "Placebo or no statin treatment, with all other treatments provided equally to both arms",
+  "outcome_description": "Proteinuria at the end of the randomised treatment period, measured as 24-hour urinary total protein excretion or, only when it is the study's sole measure of urinary protein loss, 24-hour urinary albumin excretion. Extract the final end-of-treatment mean, SD and analysed participant count in each eligible arm; do not use baseline or change-from-baseline values. If multiple follow-ups are reported, select the last on-treatment assessment before washout, crossover or withdrawal. Convert values to g/24 h, recording original units and conversions. Convert SE/SEM to SD as SD = SE \u00d7 sqrt(n), verifying whether \u00b1 values or figure error bars represent SD or SEM. Figure-derived arm means and error bars are eligible. Pool mean differences in g/24 h using a random-effects model.",
+  "positive_direction": "A positive harmonised effect (including a positive Hedges g, if reported for interpretive consistency) means lower end-of-treatment proteinuria with statin therapy and therefore favours statin; for the requested raw mean difference, MD below 0 directly favours statin.",
+  "higher_score_is_worse": true,
+  "search_queries": [
+    "statin chronic kidney disease proteinuria randomized trial",
+    "HMG-CoA reductase inhibitor urinary protein excretion placebo controlled",
+    "pravastatin atorvastatin rosuvastatin simvastatin CKD albuminuria trial"
+  ],
+  "inclusion_criteria": [
+    "Adults with chronic kidney disease who are not receiving dialysis and have not undergone kidney transplantation; in mixed-population or multi-arm studies, eligible CKD participants and statin-versus-placebo/no-statin arms must be separately extractable.",
+    "Randomised controlled trials (individually randomised, cluster-randomised or cross-over) and quasi-randomised trials comparing a statin with placebo or no statin, with other treatments administered equally to both groups; for cross-over trials, use eligible pre-crossover data only unless a valid paired analysis for the randomised treatment period is available.",
+    "Reports a quantitative end-of-treatment measure of 24-hour urinary total protein excretion, or 24-hour urinary albumin excretion when that is the study's only urinary protein-loss measure, with sufficient information to derive final arm means, SDs and participant counts in g/24 h, including values recoverable from figures or after SE/SEM-to-SD conversion."
+  ],
+  "exclusion_criteria": [
+    "Not an original empirical study: systematic reviews, meta-analyses, editorials, opinion pieces, theoretical papers and other non-empirical reports are excluded; companion, interim or duplicate reports of the same trial are not counted separately, with extraction taken once from the report containing the full randomised sample.",
+    "No eligible comparison between a statin treatment and a placebo or no-statin control condition; this includes statin-versus-statin comparisons, comparisons with a different active drug, unequal co-interventions, and studies from which eligible randomised CKD arms cannot be isolated.",
+    "No quantitative outcome data capable of producing the requested effect size: final end-of-treatment arm means, SDs (reported or derivable from SE/SEM or error bars) and sample sizes are unavailable; baseline-only or change-only results are insufficient. Studies reporting only kidney function, lipids, cardiovascular events, mortality, adverse events or urinary podocytes are excluded.",
+    "Completely unrelated to the research topic or conducted only in an ineligible population, including participants on dialysis, kidney-transplant recipients, or populations without separately extractable adults with non-dialysis chronic kidney disease."
+  ],
+  "moderators_to_extract": [
+    "Specific statin and daily dose/intensity",
+    "Treatment duration and timing of the selected end-of-treatment assessment",
+    "CKD cause and baseline CKD severity (e.g. eGFR/stage)",
+    "Baseline proteinuria level and whether total protein or albumin excretion was measured",
+    "Comparator type (placebo versus no statin) and use of equal background renin\u2013angiotensin system blockade",
+    "Study design and risk-of-bias features, including randomisation, blinding and attrition"
+  ],
+  "search_start_year": 1980,
+  "effect_size_note": "Primary effect measure: raw mean difference calculated as statin minus control in g/24 h from final end-of-treatment values and pooled with a random-effects model; MD < 0 indicates less proteinuria and favours statin. Convert mg/24 h or mg/day to g/24 h by dividing by 1000 and document every original unit and conversion. Convert arm-level SE/SEM to SD using SD = SE \u00d7 sqrt(n), after checking table footnotes, methods and figure legends. If data appear only in a figure, digitise the mean and error bar for each arm and convert SEM to SD where applicable. Use the last on-treatment timepoint before washout, crossover or withdrawal, never baseline or change scores. For multi-arm studies, include only eligible CKD statin and placebo/no-statin arms and avoid double-counting a shared control. Link multiple reports of one trial using authors, centre, intervention and recruitment period, and extract the trial only once from the report with the full randomised sample. Assess heterogeneity with tau-squared and I-squared, inspect influence/outliers, use an appropriate random-effects estimator with confidence intervals, and assess small-study effects when enough studies are available. Conduct PRISMA 2020 study selection, duplicate screening/extraction, trial-level risk-of-bias assessment, and certainty assessment.",
+  "target_effect_measure": "MD",
+  "methodology_effect_measure_hint": null,
+  "split_by_timepoint": false,
+  "single_outcome_target": "proteinuria"
+}

@@ -1,0 +1,38 @@
+{
+  "research_question": "Among women undergoing assisted reproduction with IVF or ICSI, what is the effect of testosterone pretreatment before ovarian stimulation, compared with placebo or no pretreatment, on live birth per woman randomised, using ongoing pregnancy only when live birth is not reported?",
+  "treatment_label": "Testosterone pretreatment before ovarian stimulation (e.g. transdermal testosterone gel or patch)",
+  "control_label": "Placebo or no pretreatment",
+  "outcome_description": "Dichotomous hierarchical outcome measured per woman randomised: number of women with at least one live birth; if live birth is not reported, use ongoing pregnancy as defined by the trial. Pool only this outcome and do not pool clinical pregnancy, miscarriage, multiple pregnancy, oocyte numbers, adverse effects, or any other outcome.",
+  "positive_direction": "An odds ratio greater than 1 (and, if expressed as a signed standardised effect, a positive effect) means testosterone pretreatment increases the odds of live birth, or ongoing pregnancy when live birth is unavailable, compared with placebo or no treatment.",
+  "higher_score_is_worse": false,
+  "search_queries": [
+    "testosterone pretreatment IVF ICSI randomized trial live birth",
+    "transdermal testosterone gel patch ovarian stimulation controlled trial pregnancy",
+    "androgen pretreatment assisted reproduction placebo trial ongoing pregnancy"
+  ],
+  "inclusion_criteria": [
+    "Women undergoing assisted reproduction using IVF or ICSI, with testosterone administered as pretreatment before ovarian stimulation.",
+    "Randomised controlled trials (individually or cluster randomised, including cross-over trials where eligible first-period data are available) and quasi-randomised trials comparing testosterone pretreatment with placebo or no pretreatment.",
+    "Reports live birth or, only when live birth is not reported, ongoing pregnancy as a dichotomous outcome per woman randomised, with quantitative data sufficient to calculate an odds ratio."
+  ],
+  "exclusion_criteria": [
+    "Not an original empirical study; exclude systematic reviews, meta-analyses, editorials, opinion pieces, protocols without results, and theoretical papers.",
+    "No eligible comparison between testosterone pretreatment and placebo or no treatment; specifically exclude DHEA trials and comparisons solely against another active intervention.",
+    "No quantitative outcome data capable of producing an effect size, such as event counts/proportions or a reported odds ratio; do not substitute clinical pregnancy, miscarriage, multiple pregnancy, oocyte numbers, adverse effects, or another outcome for live birth/ongoing pregnancy.",
+    "Completely unrelated to testosterone pretreatment before IVF/ICSI or to the target live-birth/ongoing-pregnancy outcome."
+  ],
+  "moderators_to_extract": [
+    "Testosterone route/formulation (gel, patch, or other)",
+    "Testosterone dose and duration of pretreatment",
+    "Participant prognosis and definition of poor ovarian response",
+    "Assisted-reproduction method (IVF, ICSI, or mixed)",
+    "Trial design and allocation method (randomised versus quasi-randomised)",
+    "Outcome used in the hierarchy (live birth versus ongoing pregnancy)"
+  ],
+  "search_start_year": 1990,
+  "effect_size_note": "Pool dichotomous data as odds ratios using women randomised as the denominator, following the intention-to-treat principle where possible. Use live birth preferentially and substitute ongoing pregnancy only when live birth is not reported, so that each study contributes only one effect estimate. For trials with several eligible testosterone-duration arms sharing one control group, treat each eligible arm as a separate comparison and split the control-group sample size and control events as equally as possible among comparisons (preserving integer totals) to avoid double counting; do not combine or pool any non-target outcomes.",
+  "target_effect_measure": "OR",
+  "methodology_effect_measure_hint": null,
+  "split_by_timepoint": false,
+  "single_outcome_target": "live birth or ongoing pregnancy when live birth is unavailable"
+}

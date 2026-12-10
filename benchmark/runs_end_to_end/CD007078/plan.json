@@ -1,0 +1,38 @@
+{
+  "research_question": "In adult smokers, what is the effect of an Internet-based smoking cessation intervention combined with behavioural support, compared with a non-Internet-based non-active control, on smoking cessation/abstinence at follow-up of at least 6 months?",
+  "treatment_label": "Internet-based smoking cessation intervention combined with behavioural support",
+  "control_label": "Non-Internet-based non-active control (e.g., no intervention, usual care, waiting list, or minimal non-Internet information without active cessation treatment)",
+  "outcome_description": "Dichotomous smoking cessation/abstinence assessed at \u22656 months. Include only one abstinence endpoint per study: use the most rigorous definition reported for the eligible comparison, prioritising biochemically validated over self-reported abstinence and continuous/prolonged abstinence over repeated point-prevalence or single point-prevalence abstinence where alternatives are available. If multiple eligible follow-up times remain for that definition, select the longest reported follow-up of \u22656 months. Prefer intention-to-treat data with participants lost to follow-up treated as smokers when reported or derivable. Do not extract or analyse cessation before 6 months, quit attempts, smoking reduction, nicotine dependence, intervention usage, self-efficacy, or any other outcome.",
+  "positive_direction": "A Risk Ratio greater than 1 means that the Internet-based intervention combined with behavioural support produces a higher probability of smoking cessation/abstinence than the non-Internet-based non-active control.",
+  "higher_score_is_worse": false,
+  "search_queries": [
+    "internet smoking cessation behavioral support randomized trial abstinence",
+    "web-based tobacco cessation counselling controlled trial six month abstinence",
+    "online smoking cessation behavioral intervention quantitative abstinence outcome"
+  ],
+  "inclusion_criteria": [
+    "Adults (18 years or older) who smoke combustible tobacco at baseline, including studies with broader samples only when eligible adult-smoker data are separately available.",
+    "Randomised controlled trials (individually randomised, cluster-randomised, or cross-over where eligible parallel-period data are available) and quasi-randomised trials comparing an Internet-based smoking cessation intervention combined with behavioural support against a non-Internet-based non-active control.",
+    "Reports a quantitative dichotomous measure of smoking cessation/abstinence at an eligible follow-up of at least 6 months for the relevant comparison."
+  ],
+  "exclusion_criteria": [
+    "Not an original empirical study; systematic reviews, meta-analyses, editorials, opinion pieces, theoretical papers, protocols without results, and other non-empirical reports are excluded.",
+    "No comparison between the eligible Internet-based treatment and a non-Internet-based non-active control condition.",
+    "No quantitative abstinence outcome data capable of producing an effect size; event counts/proportions, or an effect estimate such as a risk ratio or odds ratio with sufficient uncertainty data, are required.",
+    "Completely unrelated to Internet-based smoking cessation with behavioural support in adult smokers, or reports only ineligible outcomes such as follow-up under 6 months, quit attempts, smoking reduction, nicotine dependence, usage, or self-efficacy."
+  ],
+  "moderators_to_extract": [
+    "Abstinence definition and verification (continuous/prolonged/point prevalence; biochemical validation versus self-report)",
+    "Length of selected follow-up",
+    "Type and intensity of behavioural support (human counselling, tailored automated support, peer support, or combinations)",
+    "Internet delivery format and level of interactivity/tailoring",
+    "Control condition type (no intervention, usual care, waiting list, or minimal non-Internet information)",
+    "Population characteristics and recruitment setting (including mean age, sex distribution, baseline smoking level, and motivation to quit)"
+  ],
+  "search_start_year": 1990,
+  "effect_size_note": "Pool the single selected \u22656-month abstinence endpoint from each study as a Risk Ratio (RR), defined as the abstinence probability in the intervention group divided by that in the control group. Use a prespecified hierarchy to choose the most rigorous abstinence definition and the longest eligible follow-up if multiple times remain. Avoid double-counting participants; for multi-arm studies, combine eligible intervention arms when clinically appropriate or otherwise split the shared control according to standard methods. Use intention-to-treat denominators with missing participants counted as smokers where available or derivable. Conduct random-effects pooling, report 95% confidence intervals and heterogeneity, and examine robustness to fixed-effect analysis, abstinence verification, risk of bias, and missing-data assumptions.",
+  "target_effect_measure": "RR",
+  "methodology_effect_measure_hint": null,
+  "split_by_timepoint": false,
+  "single_outcome_target": "smoking cessation/abstinence at \u22656 months"
+}

@@ -1,0 +1,49 @@
+[
+  {
+    "outcome_group_key": "smoking cessation/abstinence at \u22656 months",
+    "outcome_family": "smoking cessation/abstinence at \u22656 months",
+    "comparison_family": null,
+    "follow_up_timepoint": "12 months / 52 weeks",
+    "label": "smoking cessation/abstinence at \u22656 months",
+    "k": 5,
+    "n_total": 3106,
+    "study_ids": [
+      "study_2",
+      "study_3",
+      "study_4",
+      "study_5",
+      "study_9"
+    ],
+    "insufficient_data": false,
+    "single_effect_g": null,
+    "result": {
+      "pooled_g": 1.7417894792852167,
+      "pooled_effect": 1.7417894792852167,
+      "pooled_se": 0.2559430427803182,
+      "ci_lower": 1.054718466772576,
+      "ci_upper": 2.876436400542171,
+      "z_value": 2.1681113699783925,
+      "p_value": 0.03015021396945168,
+      "tau_squared": 0.179281,
+      "tau": 0.4234,
+      "i_squared": 60.83,
+      "h_squared": 2.553,
+      "q_statistic": 10.965,
+      "q_df": 4,
+      "q_p_value": 0.027,
+      "k": 5,
+      "n_total": 3106,
+      "method": "REML",
+      "effect_measure": "RR",
+      "computation_scale": "RR",
+      "effect_measure_source": "explicit_user_request",
+      "effect_measure_conflict": "user requested RR, but the paper(s) explicitly report OR -- user request kept as authoritative",
+      "favors_treatment": null
+    },
+    "effect_measure": "RR",
+    "computation_scale": "RR",
+    "effect_measure_source": "explicit_user_request",
+    "effect_measure_conflict": "user requested RR, but the paper(s) explicitly report OR -- user request kept as authoritative",
+    "split_reason": null
+  }
+]

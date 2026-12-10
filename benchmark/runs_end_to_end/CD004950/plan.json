@@ -1,0 +1,38 @@
+{
+  "research_question": "Among term or preterm neonates up to 28 days of age undergoing a painful procedure (e.g., heel lance, venipuncture, intramuscular or intradermal injection), what is the effect of direct breastfeeding or breast milk given during the procedure, compared with no intervention/routine care/no analgesic or comfort measure, on total crying duration during and immediately after the procedure?",
+  "treatment_label": "Breastfeeding (direct breastfeeding or breast milk given during the painful procedure)",
+  "control_label": "No intervention (routine care, no analgesia, and no comfort measure)",
+  "outcome_description": "Total duration of crying in seconds during and immediately after the painful procedure, including outcomes termed crying time or duration of first cry as defined by the paper. Extract the mean, SD, and number of neonates in each eligible arm. Prefer total crying time over latency to first cry when several crying measures are reported. Do not use latency alone, pain scores, percentage of time crying, heart rate, oxygen saturation, or other outcomes. Convert minutes to seconds and record both the original unit and conversion. Convert SE/SEM to SD using SD = SE \u00d7 square root of n after checking table footnotes to determine whether \u00b1 denotes SD or SE. If only a median with range or interquartile range is available, estimate the mean and SD using a recognized standard method and document the method. For multi-arm trials, extract only the breastfeeding arm and the eligible no-intervention arm, using each arm once. Use one row per trial; if results are reported separately for multiple procedures, use the trial's primary procedure.",
+  "positive_direction": "For harmonized standardized effects, a positive value would indicate shorter crying duration and therefore favor breastfeeding; for the requested untransformed mean difference calculated as breastfeeding minus control, MD < 0 seconds indicates less crying and favors breastfeeding.",
+  "higher_score_is_worse": true,
+  "search_queries": [
+    "breastfeeding neonatal procedural pain crying duration randomized trial",
+    "breast milk painful procedure neonate crying time controlled trial",
+    "breastfeeding heel lance venipuncture newborn crying quasi-randomized trial"
+  ],
+  "inclusion_criteria": [
+    "Randomised controlled trials (including individually randomised, cluster-randomised, or cross-over trials where usable paired or period data are available) and quasi-randomised controlled trials.",
+    "Term or preterm neonates aged up to 28 days undergoing a painful procedure such as heel lance, venipuncture, intramuscular injection, intradermal injection, or a clinically similar procedure, with direct breastfeeding or breast milk administered during the procedure compared with routine care/no analgesic/no comfort measure.",
+    "Reports total crying duration during and immediately after the procedure, or sufficiently related crying-time data, with quantitative information that permits extraction or estimation of the mean, SD, and number of neonates for the breastfeeding and no-intervention arms."
+  ],
+  "exclusion_criteria": [
+    "Not an original empirical study: systematic reviews, meta-analyses, editorials, opinion pieces, protocols without results, and theoretical papers are excluded.",
+    "No eligible comparison between breastfeeding/breast milk and a no-intervention control; this includes studies with no no-intervention arm and studies using only active controls such as sucrose, glucose, water, positioning, non-nutritive sucking, or skin-to-skin contact without breastfeeding.",
+    "No quantitative crying-duration data capable of producing the requested effect size (e.g., means and SDs or convertible SEs, t/F statistics, or medians with ranges/interquartile ranges suitable for standard estimation); studies reporting only pain scores, percentages of time crying, heart rate, oxygen saturation, proportions, odds ratios, or other non-eligible outcomes are excluded.",
+    "Completely unrelated to the research topic, including studies not involving neonates up to 28 days of age, not evaluating breastfeeding/breast milk during a painful procedure, or not examining procedural crying."
+  ],
+  "moderators_to_extract": [
+    "Gestational status (term versus preterm) and gestational age",
+    "Type of painful procedure",
+    "Breastfeeding modality (direct breastfeeding versus expressed breast milk)",
+    "Timing and duration of breastfeeding/breast-milk administration relative to the procedure",
+    "Randomisation type (randomised versus quasi-randomised)",
+    "Age at procedure and baseline clinical context (healthy versus hospitalised/neonatal intensive care)"
+  ],
+  "search_start_year": 1980,
+  "effect_size_note": "Pool the raw mean difference in seconds, calculated as mean crying duration in the breastfeeding arm minus mean crying duration in the no-intervention arm, using a random-effects model; therefore MD < 0 favors breastfeeding. Use inverse-variance weighting and report the pooled MD with 95% CI, tau-squared, I-squared, and a prediction interval when feasible. Convert all eligible measurements to seconds before analysis. Convert SE/SEM to SD as SD = SE \u00d7 \u221an, verifying footnotes for the meaning of \u00b1. Estimate means and SDs from medians and ranges or interquartile ranges using a recognized method (e.g., Wan/Luo or another justified standard method), document assumptions, and assess estimated values in sensitivity analysis. For multi-arm studies, retain only one breastfeeding-versus-no-intervention comparison without duplicating participants. For cross-over trials, use paired estimates where available and account for within-participant correlation; otherwise seek data or perform justified sensitivity analyses. Use one effect estimate per trial and the primary procedure when several procedures are reported. Assess risk of bias with RoB 2 (including the cluster or cross-over variant where appropriate), examine small-study effects with a funnel plot and regression test only if enough studies are available, conduct prespecified subgroup/meta-regression analyses only when data are sufficient, perform leave-one-out and risk-of-bias sensitivity analyses, grade certainty using GRADE, and report selection and synthesis according to PRISMA 2020.",
+  "target_effect_measure": "MD",
+  "methodology_effect_measure_hint": null,
+  "split_by_timepoint": false,
+  "single_outcome_target": "duration of crying"
+}

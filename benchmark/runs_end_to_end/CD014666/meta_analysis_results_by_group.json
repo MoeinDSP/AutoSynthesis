@@ -1,0 +1,50 @@
+[
+  {
+    "outcome_group_key": "fear of falling",
+    "outcome_family": "fear of falling",
+    "comparison_family": null,
+    "follow_up_timepoint": "Immediate post-intervention",
+    "label": "fear of falling",
+    "k": 6,
+    "n_total": 1267,
+    "study_ids": [
+      "study_6",
+      "study_7",
+      "study_8",
+      "study_13",
+      "study_14",
+      "study_17"
+    ],
+    "insufficient_data": false,
+    "single_effect_g": null,
+    "result": {
+      "pooled_g": -0.29379824977995633,
+      "pooled_effect": -0.29379824977995633,
+      "pooled_se": 0.1069756753220066,
+      "ci_lower": -0.5034667206329395,
+      "ci_upper": -0.08412977892697318,
+      "z_value": -2.746402384426148,
+      "p_value": 0.00602528134749209,
+      "tau_squared": 0.043452,
+      "tau": 0.2085,
+      "i_squared": 68.08,
+      "h_squared": 3.133,
+      "q_statistic": 16.467,
+      "q_df": 5,
+      "q_p_value": 0.0056,
+      "k": 6,
+      "n_total": 1267,
+      "method": "REML",
+      "effect_measure": "SMD",
+      "computation_scale": "SMD",
+      "effect_measure_source": "explicit_user_request",
+      "effect_measure_conflict": "paper(s) explicitly report mean difference, but rows in this group do not share a common outcome_units value -- MD is scale-dependent (unlike RR/OR/HR), so this signal is not trusted alone; falling through to standardized-effect pooling",
+      "favors_treatment": true
+    },
+    "effect_measure": "SMD",
+    "computation_scale": "SMD",
+    "effect_measure_source": "explicit_user_request",
+    "effect_measure_conflict": "paper(s) explicitly report mean difference, but rows in this group do not share a common outcome_units value -- MD is scale-dependent (unlike RR/OR/HR), so this signal is not trusted alone; falling through to standardized-effect pooling",
+    "split_reason": null
+  }
+]

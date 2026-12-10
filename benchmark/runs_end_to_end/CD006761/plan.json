@@ -1,0 +1,38 @@
+{
+  "research_question": "Among adults with symptomatic haemorrhoids undergoing excisional haemorrhoidectomy, what is the effect of LigaSure vessel-sealing haemorrhoidectomy compared with conventional excisional haemorrhoidectomy (scissors, diathermy, Milligan\u2013Morgan, Ferguson, or another conventional excision technique) on operating time in minutes? Pool LigaSure-minus-conventional mean differences using a random-effects model.",
+  "treatment_label": "LigaSure haemorrhoidectomy (vessel-sealing device)",
+  "control_label": "Conventional excisional haemorrhoidectomy (scissors, diathermy, Milligan\u2013Morgan, Ferguson, or another conventional excision technique)",
+  "outcome_description": "Operating time: duration from skin incision or the start of haemorrhoidectomy to completion of the procedure, expressed in minutes and extracted as mean, SD, and number randomised or analysed per arm as reported. Exclude anaesthesia time, total theatre time, and time to haemostasis alone. Convert seconds or hours to minutes while recording the original unit and conversion. Convert SE/SEM to SD using SD = SE \u00d7 sqrt(n), checking table footnotes to determine whether \u00b1 denotes SD or SE. When only median and range or IQR are reported, estimate mean and SD using a standard published method appropriate to the reported summaries (e.g., Wan et al. 2014, with Luo et al. 2018 for mean estimation where applicable) and document the method; when only a range is available for variability, estimate SD from the range using a standard sample-size-dependent method and document it. Assign groups by procedure rather than column position. In multi-arm trials, retain only LigaSure and eligible conventional-excision arms; exclude stapled haemorrhoidopexy, laser, Doppler-guided, and other ineligible arms. If two eligible conventional arms exist, combine them using standard Cochrane formulas when clinically appropriate, or select the arm best matching the review question and justify the choice. Do not extract or pool blood loss, postoperative pain, wound healing, complications, hospital stay, recurrence, or return to work.",
+  "positive_direction": "For standardized directional coding, a positive Hedges g would indicate a shorter operating time with LigaSure and therefore favour LigaSure. For the explicitly requested untransformed mean difference, calculated as LigaSure minus conventional, MD < 0 minutes indicates a shorter operation and favours LigaSure.",
+  "higher_score_is_worse": true,
+  "search_queries": [
+    "LigaSure haemorrhoidectomy randomized trial operating time",
+    "vessel sealing hemorrhoidectomy conventional excision controlled comparison",
+    "LigaSure Milligan Morgan Ferguson diathermy scissors trial duration"
+  ],
+  "inclusion_criteria": [
+    "Randomised controlled trials in adults, including individually randomised, cluster-randomised, or randomised cross-over trials where eligible first-period data are available, that compare LigaSure haemorrhoidectomy with a conventional excisional haemorrhoidectomy technique.",
+    "Adults with symptomatic haemorrhoids undergoing haemorrhoidectomy, without restriction by haemorrhoid grade, inpatient or outpatient setting, or geographic region.",
+    "Reports operating duration for the haemorrhoidectomy itself, or sufficient quantitative information from which a treatment-versus-control mean difference and its variance can be derived or estimated."
+  ],
+  "exclusion_criteria": [
+    "Not an original empirical study: systematic reviews, meta-analyses, editorials, opinion pieces, theoretical papers, protocols without results, and narrative reviews are excluded.",
+    "No comparison between LigaSure haemorrhoidectomy and a conventional excisional-haemorrhoidectomy control condition; this includes trials with only stapled haemorrhoidopexy, laser, Doppler-guided, or other non-conventional comparators.",
+    "No quantitative operating-time outcome data capable of producing an effect size, such as means and SDs, convertible SEs, medians with ranges or IQRs permitting accepted estimation, t/F values, or other sufficient numerical statistics.",
+    "Completely unrelated to LigaSure versus conventional haemorrhoidectomy, or not a randomised controlled trial in adults; non-randomised comparisons are excluded."
+  ],
+  "moderators_to_extract": [
+    "Conventional technique used (diathermy, scissors, Milligan\u2013Morgan, Ferguson, or other excision)",
+    "Open versus closed conventional haemorrhoidectomy",
+    "Haemorrhoid grade or disease severity",
+    "Definition and timing boundaries used for operating time",
+    "LigaSure device generation or model",
+    "Risk-of-bias domains, especially randomisation, allocation concealment, and outcome measurement"
+  ],
+  "search_start_year": 1998,
+  "effect_size_note": "Primary effect measure: raw mean difference in minutes, calculated as mean operating time in the LigaSure arm minus mean operating time in the conventional arm, pooled with a random-effects model; MD < 0 favours LigaSure. Preserve this raw sign convention rather than reversing it. Use inverse-variance weighting and report the pooled MD with 95% CI, tau-squared, I-squared, and a prediction interval when estimable. Document all unit conversions and all estimated summary statistics, and assess robustness in sensitivity analyses excluding studies requiring median/range/IQR conversion or range-derived SDs.",
+  "target_effect_measure": "MD",
+  "methodology_effect_measure_hint": null,
+  "split_by_timepoint": false,
+  "single_outcome_target": "operating time"
+}

@@ -1,0 +1,38 @@
+{
+  "research_question": "In adults, what is the effect of atorvastatin, compared with placebo or no treatment, on withdrawal from the study or treatment due to adverse effects?",
+  "treatment_label": "Atorvastatin",
+  "control_label": "Placebo or no treatment",
+  "outcome_description": "Number of randomized participants who withdraw from the study or discontinue assigned treatment because of adverse effects, analyzed as a dichotomous outcome using the study's reported attribution to adverse effects.",
+  "positive_direction": "A positive treatment effect means fewer withdrawals due to adverse effects with atorvastatin than with placebo or no treatment (i.e., the result favors atorvastatin).",
+  "higher_score_is_worse": true,
+  "search_queries": [
+    "atorvastatin placebo trial adverse effect withdrawal",
+    "atorvastatin controlled trial treatment discontinuation adverse events",
+    "atorvastatin randomized comparison adverse effects dropout"
+  ],
+  "inclusion_criteria": [
+    "Adults (aged 18 years or older) assigned to atorvastatin, at any dose or treatment duration, versus placebo or no treatment.",
+    "Randomized controlled trials (individually randomized, cluster-randomized, or cross-over) and quasi-randomized trials are eligible.",
+    "Studies reporting, or providing sufficient quantitative information to derive, the number or proportion of participants withdrawing or discontinuing because of adverse effects in each comparison group."
+  ],
+  "exclusion_criteria": [
+    "Not an original empirical study; systematic reviews, meta-analyses, editorials, opinion pieces, theoretical papers, protocols without results, and narrative reviews are excluded.",
+    "No comparison between atorvastatin and a placebo or no-treatment control condition.",
+    "No quantitative outcome data capable of producing an effect size; studies lacking usable event counts or proportions, means and standard deviations, t/F-values, or reported odds ratios are excluded.",
+    "Completely unrelated to atorvastatin use, adverse effects, or withdrawal/discontinuation outcomes in adults."
+  ],
+  "moderators_to_extract": [
+    "Atorvastatin dose",
+    "Treatment duration and outcome ascertainment time",
+    "Participant clinical population or indication",
+    "Mean participant age",
+    "Type of control condition (placebo versus no treatment)",
+    "Trial design (individual, cluster, cross-over, or quasi-randomized)"
+  ],
+  "search_start_year": 1985,
+  "effect_size_note": "Pool odds ratios for withdrawal due to adverse effects, orienting effects so that values favoring atorvastatin are treated as positive in the review's direction convention. Prefer intention-to-treat denominators based on all randomized participants where available. For multi-arm trials, combine eligible atorvastatin arms when clinically appropriate or split the shared control to avoid double counting. Address zero-event cells with a prespecified continuity-correction method and report sensitivity analyses for sparse data.",
+  "target_effect_measure": "OR",
+  "methodology_effect_measure_hint": null,
+  "split_by_timepoint": false,
+  "single_outcome_target": "withdrawal due to adverse effects"
+}

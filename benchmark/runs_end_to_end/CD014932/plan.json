@@ -1,0 +1,38 @@
+{
+  "research_question": "Among people with a dermatological condition, what is the effect of group educational interventions, compared with standard care only, on dermatology-specific quality of life measured by the prespecified DLQI outcome family (DLQI or its eligible infant, child, and family variants)?",
+  "treatment_label": "Group educational interventions",
+  "control_label": "Standard care only",
+  "outcome_description": "Dermatology-specific quality of life measured only as the prespecified \u201call scales, infants, children, and family\u201d DLQI-family outcome, including the applicable DLQI and eligible infant/child/family variants. Exclude alternative quality-of-life constructs, noneligible scales, subscales, or respondent-defined outcomes that belong to a different outcome definition in the review. Extract final values and/or change scores with their dispersion data at the reported follow-up. For Liang 2017, extract the children and infant age-stratified DLQI results as two separate rows and retain them as distinct comparisons rather than selecting one or averaging them.",
+  "positive_direction": "A positive pooled effect means that group education improves dermatology-specific quality of life relative to standard care only (that is, it produces lower DLQI-family scores after direction harmonisation).",
+  "higher_score_is_worse": true,
+  "search_queries": [
+    "dermatology group education DLQI controlled trial",
+    "skin disease group educational intervention quality of life trial",
+    "eczema dermatitis psoriasis group education DLQI randomized"
+  ],
+  "inclusion_criteria": [
+    "Participants of any age with any dermatological condition who receive a group-based educational intervention compared with standard care only.",
+    "Randomised controlled trials (individually randomised, cluster-randomised, or cross-over) and quasi-randomised trials are eligible.",
+    "Studies reporting quantitative data for the prespecified DLQI-family \u201call scales, infants, children, and family\u201d quality-of-life outcome, including applicable infant-, child-, or family-version results; eligible age-stratified results may be retained as separate comparisons."
+  ],
+  "exclusion_criteria": [
+    "Not an original empirical study; systematic reviews, meta-analyses, editorials, opinion pieces, and theoretical papers are excluded.",
+    "No comparison between a group educational intervention and a standard-care-only control condition.",
+    "No quantitative outcome data capable of producing an effect size; usable means and SDs, t/F-values, proportions, or odds ratios (or data permitting their derivation) are required.",
+    "Completely unrelated to group education for dermatological conditions or not reporting the prespecified DLQI-family \u201call scales, infants, children, and family\u201d outcome definition (including studies reporting only another quality-of-life scale, a different DLQI subscale, or a differently defined respondent outcome)."
+  ],
+  "moderators_to_extract": [
+    "Dermatological diagnosis",
+    "Participant age group (adult, child, infant)",
+    "DLQI-family instrument or variant and respondent",
+    "Educational programme content, intensity, and number of sessions",
+    "Follow-up duration",
+    "Randomisation unit and trial design (individual, cluster, cross-over, or quasi-randomised)"
+  ],
+  "search_start_year": 1994,
+  "effect_size_note": "Pool results as mean differences (MDs), oriented so positive values favour group education even though higher raw DLQI-family scores indicate worse quality of life. Confirm that scores are on a directly compatible metric before combining MDs; document any permitted score conversion. Prefer comparable post-intervention values, or compatible change scores where necessary, and record the follow-up selected under a prespecified rule. Liang 2017 must contribute separate child and infant rows; preserve both comparisons and account for their shared-study/shared-control dependence using an appropriate method (for example, splitting a shared control for pairwise synthesis or using a multilevel/robust model), rather than averaging or selecting one subgroup. Adjust cluster-randomised trials for design effects and use appropriate paired-data methods for cross-over trials where required. Use a random-effects model, report 95% CIs and prediction intervals when estimable, assess heterogeneity with tau-squared and I-squared, conduct sensitivity analyses for risk of bias and dependence assumptions, assess small-study effects when sufficiently many studies are available, and document study selection with a PRISMA 2020 flow diagram.",
+  "target_effect_measure": "MD",
+  "methodology_effect_measure_hint": null,
+  "split_by_timepoint": false,
+  "single_outcome_target": "dermatology-specific quality of life (DLQI family)"
+}

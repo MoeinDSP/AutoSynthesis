@@ -906,6 +906,32 @@ def _convert_row(row: Dict[str, Any]) -> Dict[str, Any]:
     group_2_events = _safe_float(row.get("group_2_events"))
     group_2_total = _safe_float(row.get("group_2_total"))
 
+    # ── Event counts from a reported percentage and group size (Cochrane
+    # Handbook 6.4.1: "the number of events can be calculated from the
+    # percentage and the group size"). Only when config.HANDBOOK_CONVERSIONS is
+    # on, only when the extractor recorded no counts, and only for rows the
+    # extractor labelled as proportions -- a continuous mean is never read as
+    # a percentage here. The reconstruction is written to the row's Comment.
+    import config as _cfg_hb
+    _handbook_notes = []
+    if (getattr(_cfg_hb, "HANDBOOK_CONVERSIONS", False)
+            and group_1_events is None and group_2_events is None
+            and _norm_text(statistic_type or "") in {"proportion", "proportions", "chi_square", "chi-square",
+                                                     "fisher_exact", "descriptive", "descriptive_only"}):
+        p1 = _safe_float(row.get("group_1_mean_perc"))
+        p2 = _safe_float(row.get("group_2_mean_perc"))
+        t1 = group_1_total or _safe_float(row.get("group_1_n"))
+        t2 = group_2_total or _safe_float(row.get("group_2_n"))
+        if p1 is not None and p2 is not None and t1 and t2 and 0 <= p1 <= 100 and 0 <= p2 <= 100:
+            f1 = p1 / 100.0 if p1 > 1 or p2 > 1 else p1
+            f2 = p2 / 100.0 if p1 > 1 or p2 > 1 else p2
+            group_1_events, group_1_total = float(round(f1 * t1)), float(t1)
+            group_2_events, group_2_total = float(round(f2 * t2)), float(t2)
+            _handbook_notes.append(
+                f"event counts reconstructed from reported percentages and group sizes "
+                f"({p1}% of {int(t1)} -> {int(group_1_events)}; {p2}% of {int(t2)} -> {int(group_2_events)}; "
+                f"Cochrane Handbook 6.4.1)")
+
     # ── Median/IQR or median/range (continuous outcomes reported without
     # means/SDs) -- see utils/wan2014.py. Both arms must report the SAME
     # shape to be usable (checked below, at the point of use). ─────────────
@@ -964,7 +990,7 @@ def _convert_row(row: Dict[str, Any]) -> Dict[str, Any]:
     # ── df→n inference (t-test only) ────────────────────────────────────────
     # For independent-samples t-test: df = n1 + n2 − 2  ⟹  n_total = df + 2.
     # When both group Ns are missing but df is reported, recover them.
-    _extra_notes = []
+    _extra_notes = list(_handbook_notes)
     _df1_raw = _safe_int(row.get("df1"))
     if (
         statistic_type == "t_test"
@@ -991,6 +1017,13 @@ def _convert_row(row: Dict[str, Any]) -> Dict[str, Any]:
         statistic_type in {"t_test", "descriptive", "descriptive_only"}
         or (statistic_type == "anova" and (_df1_raw is None or _df1_raw == 1))
     )
+    # With HANDBOOK_CONVERSIONS on, the same equal-split assumption is also used for a
+    # two-arm row that reports means and SDs but only the total N, whatever its
+    # statistic_type label -- logged in the row's Comment like the other assumptions.
+    if (getattr(_cfg_hb, "HANDBOOK_CONVERSIONS", False) and not _is_two_group_design
+            and m_t is not None and m_c is not None and sd_t is not None and sd_c is not None
+            and not row.get("additional_group_ns")):
+        _is_two_group_design = True
     if not n_t and not n_c and n_total and _is_two_group_design:
         n_t = n_total // 2
         n_c = n_total - n_t
@@ -1513,6 +1546,7 @@ def _convert_row(row: Dict[str, Any]) -> Dict[str, Any]:
             exclusion_reason = (
                 "excluded by outcome classification: does not match the requested "
                 "outcome/timepoint (meta_analysis_candidate=False)"
+                + (f" -- {row['mapping_exclusion_reason']}" if row.get("mapping_exclusion_reason") else "")
             )
     else:
         include_exclude = "Include" if effect_size_ready else "Exclude"

@@ -1,0 +1,51 @@
+[
+  {
+    "outcome_group_key": "bmi in kg/m\u00b2",
+    "outcome_family": "BMI in kg/m\u00b2",
+    "comparison_family": null,
+    "follow_up_timepoint": "Later short-term post-intervention (>3 to 12 months)",
+    "label": "BMI in kg/m\u00b2",
+    "k": 7,
+    "n_total": 1635,
+    "study_ids": [
+      "study_6",
+      "study_12",
+      "study_13",
+      "study_14",
+      "study_15",
+      "study_18",
+      "study_19"
+    ],
+    "insufficient_data": false,
+    "single_effect_g": null,
+    "result": {
+      "pooled_g": -0.2607810891882723,
+      "pooled_effect": -0.2607810891882723,
+      "pooled_se": 0.017867976591177292,
+      "ci_lower": -0.29580167978358457,
+      "ci_upper": -0.22576049859296005,
+      "z_value": -14.594886435940303,
+      "p_value": 3.0271637116755154e-48,
+      "tau_squared": 0.0,
+      "tau": 0.0,
+      "i_squared": 0.0,
+      "h_squared": 1.0,
+      "q_statistic": 4.821,
+      "q_df": 5,
+      "q_p_value": 0.4381,
+      "k": 6,
+      "n_total": 1186,
+      "method": "REML",
+      "effect_measure": "MD",
+      "computation_scale": "MD",
+      "effect_measure_source": "explicit_user_request",
+      "effect_measure_conflict": "paper(s) explicitly report mean difference, but rows in this group do not share a common outcome_units value -- MD is scale-dependent (unlike RR/OR/HR), so this signal is not trusted alone; falling through to standardized-effect pooling; 1 row(s) excluded from native MD pooling for lacking raw inputs: ['study_18']",
+      "favors_treatment": true
+    },
+    "effect_measure": "MD",
+    "computation_scale": "MD",
+    "effect_measure_source": "explicit_user_request",
+    "effect_measure_conflict": "paper(s) explicitly report mean difference, but rows in this group do not share a common outcome_units value -- MD is scale-dependent (unlike RR/OR/HR), so this signal is not trusted alone; falling through to standardized-effect pooling; 1 row(s) excluded from native MD pooling for lacking raw inputs: ['study_18']",
+    "split_reason": null
+  }
+]

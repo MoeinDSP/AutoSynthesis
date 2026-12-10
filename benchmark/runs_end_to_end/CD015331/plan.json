@@ -1,0 +1,38 @@
+{
+  "research_question": "In people with first-episode or recent-onset psychosis, what is the effect of adding cognitive behavioural therapy (CBT) to standard care, compared with standard care alone or another psychosocial intervention plus standard care, on negative symptoms of schizophrenia at one endpoint per study, preferentially the medium-term assessment occurring within 12 months?",
+  "treatment_label": "CBT plus standard care",
+  "control_label": "Standard care alone or another psychosocial intervention plus standard care",
+  "outcome_description": "Severity of negative symptoms of schizophrenia measured with a validated clinician-rated or self-report scale, including PANSS Negative Syndrome Scale, SANS, or an equivalent negative-symptom measure. Extract one endpoint per study; prefer the medium-term assessment within 12 months. If multiple eligible assessments within that period are available, use the assessment closest to 12 months; if no medium-term assessment is available, use the study's principal eligible post-treatment endpoint and document the decision. When several eligible negative-symptom instruments are reported at the selected endpoint, prioritize a prespecified primary negative-symptom measure, then PANSS-negative, then SANS, then another validated measure, avoiding duplicate inclusion of the same participants.",
+  "positive_direction": "A positive Hedges' g means that CBT plus standard care produced fewer or less severe negative symptoms than the control condition.",
+  "higher_score_is_worse": true,
+  "search_queries": [
+    "first episode psychosis cognitive behavioral therapy randomized trial negative symptoms",
+    "recent onset schizophrenia CBT controlled trial PANSS negative SANS",
+    "early psychosis cognitive behavioural therapy psychosocial comparison negative symptom outcome"
+  ],
+  "inclusion_criteria": [
+    "Participants have first-episode or recent-onset psychosis or schizophrenia-spectrum psychosis; mixed samples are eligible when results for the relevant early-psychosis subgroup can be extracted separately.",
+    "Randomised controlled trials (individually randomised, cluster-randomised, or cross-over) and quasi-randomised trials comparing CBT plus standard care with standard care alone or another psychosocial intervention plus standard care.",
+    "The study reports a quantitative measure of negative-symptom severity at an eligible post-baseline endpoint, with sufficient information to calculate or recover a standardised mean difference."
+  ],
+  "exclusion_criteria": [
+    "Not an original empirical study; systematic reviews, meta-analyses, editorials, opinion pieces, protocols without results, and theoretical papers are excluded.",
+    "No comparison between CBT plus standard care and a control condition consisting of standard care alone or another psychosocial intervention plus standard care.",
+    "No quantitative negative-symptom outcome data capable of producing an effect size; extractable means and SDs, change-score statistics, t/F-values, proportions, odds ratios, or equivalent convertible data are required.",
+    "Completely unrelated to first-episode/recent-onset psychosis, CBT, or negative symptoms."
+  ],
+  "moderators_to_extract": [
+    "Comparator type (standard care alone versus active psychosocial intervention plus standard care)",
+    "Definition and duration of first-episode/recent-onset psychosis",
+    "Negative-symptom instrument used (e.g., PANSS-negative, SANS, other validated scale)",
+    "Timing of the selected endpoint in months",
+    "CBT format, intensity, and number of sessions",
+    "Risk-of-bias indicators, including randomisation, allocation concealment, masking of outcome assessors, and attrition"
+  ],
+  "search_start_year": 1990,
+  "effect_size_note": "Pool standardised mean differences using Hedges' g and orient effects so positive values favor CBT. Use one statistically independent endpoint per study, preferring a medium-term assessment within 12 months and, when several are available, the assessment closest to 12 months. Prefer endpoint means adjusted for baseline when appropriately reported; otherwise use post-treatment or change scores with compatible variance data. For multi-arm studies, combine eligible CBT arms or eligible control arms when clinically appropriate, or split the shared comparator to avoid double counting. Account for cluster or cross-over designs using appropriate effective-sample-size or paired-data corrections. Use a random-effects model, report 95% confidence intervals, tau-squared and I-squared, assess influence/outliers, conduct sensitivity analyses by risk of bias and endpoint-selection decisions, and assess small-study effects when at least 10 studies are available.",
+  "target_effect_measure": "SMD",
+  "methodology_effect_measure_hint": null,
+  "split_by_timepoint": false,
+  "single_outcome_target": "negative symptoms of schizophrenia"
+}
