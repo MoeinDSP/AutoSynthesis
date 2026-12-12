@@ -69,7 +69,8 @@ def breakdown_year_topic(T=T2, fname="unitfree_breakdown_year_topic_025.pdf"):
     lab = f"Other topics ({len(small)} topics)"
     tp = {i: (lab if cnt[t] < MIN_N else t) for i, t in topic.items()}
     tg = sorted(set(tp.values()), key=lambda g: (g.startswith("Other topics"), -sum(v == g for v in tp.values()), g))
-    panels = [("Year of first publication", ERAS, lambda r: r["era"] or "Year unknown"), ("Cochrane topic", tg, lambda r: tp[r["id"]])]
+    eras = [g for g in ERAS if any((r["era"] or "Year unknown") == g for r in rows)]   # drop empty groups (e.g. no unknown year)
+    panels = [("Year of first publication", eras, lambda r: r["era"] or "Year unknown"), ("Cochrane topic", tg, lambda r: tp[r["id"]])]
     fig, axes = plt.subplots(1, 2, figsize=(14, 5.4), gridspec_kw={"width_ratios": [1, 1.35]})
     for ax, (title, groups, f) in zip(axes, panels):
         ns = []
