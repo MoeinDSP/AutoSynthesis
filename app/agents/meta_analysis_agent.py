@@ -47,6 +47,7 @@ from utils.effect_measures import (
 )
 from utils.effect_measure_text import normalize_effect_measure_text
 from core_utils import save_json
+from utils import r_script_export
 
 logger = logging.getLogger(__name__)
 
@@ -540,6 +541,7 @@ def _build_group(
     is_primary: bool,
     split_reason: Optional[str] = None,
     validation_flags: Optional[List[ValidationFlag]] = None,
+    r_collect: Optional[list] = None,
 ) -> Tuple[MetaAnalysisGroupResult, Dict[str, str], Optional[str]]:
     """Build one group's pooled result (or an insufficient-data placeholder),
     its plots, and its LLM interpretation."""
@@ -624,6 +626,10 @@ def _build_group(
             None,
         )
 
+    if r_collect is not None:
+        # the exact rows/values just pooled, for the standalone R script (analysis.R)
+        r_collect.append((group_key, label, effect_measure, computation_scale, list(usable), values, variances))
+
     # favors_treatment: only meaningful for a difference-type scale (SMD/HEDGES_G/MD/GENERIC),
     # where 0 = no effect and plan.higher_score_is_worse tells us which side of 0 is
     # favourable. A ratio measure (RR/OR/HR/PETO_OR) has "no effect" at 1, not 0, AND
@@ -698,6 +704,23 @@ def _build_group(
     )
 
 
+def _write_r_script(output_dir, plan, engine_info, r_collect, primary_key, not_pooled) -> None:
+    path = r_script_export.script_path(output_dir)
+    if not r_collect:
+        if os.path.exists(path):
+            os.remove(path)
+        return
+    method = _pooling_method(plan)
+    ordered = sorted(r_collect, key=lambda t: t[0] != primary_key)  # primary first, then build order
+    text = r_script_export.header(method, engine_info, getattr(plan, "research_question", "") if plan else "")
+    for i, (key, label, measure, scale, rows, values, variances) in enumerate(ordered, 1):
+        text += r_script_export.group_section(i, label, key, measure, scale, method, rows, values, variances,
+                                              is_primary=(key == primary_key))
+    text += r_script_export.not_pooled_section(not_pooled)
+    r_script_export.write(output_dir, text)
+    logger.info(f"[MetaAnalysis] Wrote {path} ({len(ordered)} pooled group(s))")
+
+
 def meta_analysis_node(state: dict) -> dict:
     logger.info("=== STAGE 6: Meta-Analysis ===")
     effect_sizes: List[EffectSizeRecord] = state.get("effect_sizes", [])
@@ -720,6 +743,8 @@ def meta_analysis_node(state: dict) -> dict:
         # prior run's result for a completely different review/outcome.
         save_json({}, os.path.join(output_dir, "meta_analysis_result.json"))
         save_json([], os.path.join(output_dir, "meta_analysis_results_by_group.json"))
+        if os.path.exists(r_script_export.script_path(output_dir)):
+            os.remove(r_script_export.script_path(output_dir))
         return {
             "meta_result": None, "meta_plots": {}, "meta_interpretation": {},
             "meta_results": [], "meta_group_plots": {}, "meta_group_interpretation": {},
@@ -778,6 +803,7 @@ def meta_analysis_node(state: dict) -> dict:
     group_plots: Dict[str, Dict[str, str]] = {}
     group_interpretation: Dict[str, str] = {}
     primary_key: Optional[str] = None
+    r_collect: list = []
 
     for i, key in enumerate(ordered_keys):
         is_primary_candidate = (i == 0)
@@ -785,6 +811,7 @@ def meta_analysis_node(state: dict) -> dict:
             key, groups[key], output_dir, plan, is_primary_candidate,
             split_reason=split_reasons.get(key),
             validation_flags=validation_flags,
+            r_collect=r_collect,
         )
         all_group_results.append(group_result)
         if plots:
@@ -839,6 +866,14 @@ def meta_analysis_node(state: dict) -> dict:
     engine_info = metafor_engine.engine_info() if meta_result else None
     if engine_info:
         save_json(engine_info, os.path.join(output_dir, "stats_engine_info.json"))
+
+    # Standalone R script reproducing these analyses (text output only; bias_node
+    # appends its section). Never allowed to break the run.
+    try:
+        _write_r_script(output_dir, plan, engine_info, r_collect, primary_key,
+                        [g for g in all_group_results if g.insufficient_data])
+    except Exception as exc:
+        logger.warning(f"[MetaAnalysis] Could not write {r_script_export.SCRIPT_NAME}: {exc}")
 
     return {
         "meta_result":         meta_result,

@@ -18,6 +18,7 @@ from statistics.publication_bias import eggers_test, rank_test, trim_and_fill, p
 from statistics.metafor_engine import normalize_pooling_model
 from statistics.plots import funnel_plot
 from utils.effect_measures import RATIO_MEASURES, measure_label
+from utils import r_script_export
 from core_utils import save_json
 
 logger = logging.getLogger(__name__)
@@ -165,6 +166,17 @@ def bias_node(state: dict) -> dict:
     except Exception as exc:
         logger.warning(f"[Bias] PET-PEESE failed: {exc}")
         pp = {}
+
+    # Append these tests, with the exact data used, to the run's standalone R script
+    # (written by meta_analysis_node). Text output only.
+    if os.path.exists(r_script_export.script_path(output_dir)):
+        try:
+            r_script_export.write(output_dir, r_script_export.bias_section(
+                method, test_effects, test_variances,
+                [f"{es.study_id}_{es.report_id}" for es in funnel_effect_sizes],
+                test_scale, is_ratio and not funnel_unavailable), append=True)
+        except Exception as exc:
+            logger.warning(f"[Bias] Could not append to {r_script_export.SCRIPT_NAME}: {exc}")
 
     funnel_path = ""
     try:
